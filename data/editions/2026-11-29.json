@@ -1,0 +1,661 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-11-29",
+  "updated_at": "2026-11-29T06:49:50Z",
+  "status": "published",
+  "title": "הון | מהדורת הכלכלה",
+  "subtitle": "מהדורת יום ראשון — חדשות כלכלה, חברות, מדיניות ושווקים",
+  "featured_story_id": "us-bank-failure",
+  "stories": [
+    {
+      "id": "us-bank-failure",
+      "slug": "united-fidelity-bank-closure",
+      "title": "הרגולטורים סגרו את United Fidelity Bank; First Citizens יקלוט את הפיקדונות והנכסים",
+      "dek": "הבנק מאינדיאנה נסגר לאחר שנקבע כי אינו במצב בטוח; ה-FDIC העביר את עיקר פעילותו לבנק אחר.",
+      "category": "עולם",
+      "type": "news",
+      "importance": 5,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "הרגולטורים בארה״ב סגרו ביום שישי את United Fidelity Bank מאינדיאנה והעבירו את הבנק לניהול ה-FDIC, לאחר שהרשות המפקחת על הבנקים קבעה כי מצבו אינו בטוח וכי הוא עלול להתקשות לעמוד בהתחייבויותיו. First Citizens Bank נבחר במכרז לקבל את מרבית הנכסים והפיקדונות."
+        },
+        {
+          "type": "paragraph",
+          "text": "לפי נתוני הבנק ל-30 בספטמבר, העסקה כוללת כ-5.9 מיליארד דולר בנכסים, 4.5 מיליארד דולר בפיקדונות ו-3.1 מיליארד דולר בהלוואות. ה-FDIC מעריך כי כשל הבנק יעלה לקרן ביטוח הפיקדונות כ-1.83 מיליארד דולר."
+        },
+        {
+          "type": "paragraph",
+          "text": "לקוחות שהפיקדונות שלהם הועברו ימשיכו לקבל שירות במסגרת First Citizens, בלי צורך לפתוח חשבון חדש. מדובר בכשל הבנק הגדול ביותר בארה״ב מאז 2024 לפי היקף הנכסים, אך הרשויות לא פרסמו עדיין את פירוט הגורמים שהובילו לקריסה."
+        }
+      ],
+      "context": "העסקה נעשתה באמצעות הליך של ה-FDIC, ולא חילוץ של הבנק באמצעות הזרמת הון ממשלתית.",
+      "significance": "הכשל הוא אירוע נקודתי ולא ראיה בפני עצמו למשבר מערכתי, אך עלות הביטוח והסיבה לקריסה ייבחנו בהמשך.",
+      "source_ids": [
+        "us_bank_ap",
+        "us_bank_fdic",
+        "us_bank_firstcitizens"
+      ]
+    },
+    {
+      "id": "blackfriday-record",
+      "slug": "black-friday-online-record-2026",
+      "title": "הקניות המקוונות בבלק פריידיי בארה״ב הגיעו ל-13.1 מיליארד דולר",
+      "dek": "Adobe מדווחת על שיא חדש; Mastercard מצאה עלייה גם בקניות בחנויות, אך נתוני תנועה מצביעים על פחות מבקרים.",
+      "category": "צרכנות",
+      "type": "news",
+      "importance": 5,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "הצרכנים בארה״ב הוציאו 13.1 מיליארד דולר ברכישות מקוונות בבלק פריידיי, עלייה של כ-11% לעומת השנה שעברה, לפי Adobe Analytics. התוצאה עלתה על תחזית החברה ליום הקניות."
+        },
+        {
+          "type": "paragraph",
+          "text": "נתוני Mastercard SpendingPulse מצביעים על עלייה של 5.8% בסך המכירות הקמעונאיות, ללא דלק ומכוניות, ועל גידול של 3.8% במכירות בחנויות ושל 13.4% באינטרנט. הנתונים אינם מתואמים לאינפלציה. AP דיווחה כי מדדי תנועת קונים של RetailNext ו-Sensormatic הצביעו על ירידה במספר המבקרים בחנויות, למרות הגידול בהוצאות."
+        },
+        {
+          "type": "paragraph",
+          "text": "הפער בין גידול בהוצאות לבין ירידה בתנועת הקונים מדגיש את ההבדל בין מדידת סכומי רכישה, מספר עסקאות ומספר ביקורים. גם Adobe, Mastercard ו-Salesforce משתמשות במדגמים ובמתודולוגיות שונות, ולכן אין לחבר או להשוות את הנתונים ישירות."
+        }
+      ],
+      "significance": "הנתונים מספקים אינדיקציה לתחילת עונת הקניות, אך אינם מדד מלא לבריאות הצרכן: חלק מהצמיחה עשוי לנבוע ממחירים, ממעבר לערוצים דיגיטליים ומפיזור הקניות לאורך זמן.",
+      "source_ids": [
+        "blackfriday_ap",
+        "blackfriday_mastercard",
+        "blackfriday_reuters"
+      ]
+    },
+    {
+      "id": "israel-industry",
+      "slug": "israel-industrial-output-q3",
+      "title": "התפוקה התעשייתית בישראל עלתה 7.1% ברבעון השלישי, אך היצוא נחלש",
+      "dek": "נתוני מגמה מצביעים על צמיחה בתפוקה ובשעות העבודה לצד ירידה בהכנסות מיצוא.",
+      "category": "ישראל",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "התפוקה בענפי התעשייה, הכרייה והחציבה בישראל עלתה ב-7.1% במונחים שנתיים ברבעון השלישי של 2026, לפי דיווח TPS המבוסס על נתוני מגמה רשמיים. מספר המשרות השכירות בענף גדל ב-0.8% ושעות העבודה ב-3.2%."
+        },
+        {
+          "type": "paragraph",
+          "text": "התפוקה בענפי ההיי-טק התעשייתי גדלה ב-4.4%, ובתעשייה המסורתית, ללא כרייה, חציבה והיי-טק, נרשמה עלייה של 4.2%. הנתונים מצביעים על התרחבות של הפעילות, אך לא על שיפור אחיד בכל מרכיביה."
+        },
+        {
+          "type": "paragraph",
+          "text": "במחירים קבועים, ההכנסות ממכירות לשוק המקומי עלו ב-4.4% לעומת השנה הקודמת, בעוד ההכנסות מיצוא ירדו ב-11%. הפער עשוי לשקף ביקוש מקומי יציב יותר מול חולשה בביקוש או בתנאי הסחר בחו״ל."
+        }
+      ],
+      "significance": "התמונה התעשייתית משלבת צמיחה בתפוקה עם חולשה ביצוא, ולכן היא אינה מעידה על התאוששות אחידה של כלל הענפים או השווקים.",
+      "source_ids": [
+        "israel_industry_tps"
+      ]
+    },
+    {
+      "id": "china-market-support",
+      "slug": "china-market-stabilization",
+      "title": "בייג׳ינג מאותתת על תמיכה נוספת בשוק המניות הסיני",
+      "dek": "הממשלה מבקשת להרחיב את תפקיד הקרנות הממשלתיות ולעודד משקיעים מוסדיים לטווח ארוך.",
+      "category": "שווקים",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "מועצת המדינה בסין קראה להעמיק את רפורמות המימון וההשקעה בשוק ההון ולהפעיל מדיניות קיימת לצד צעדים נוספים לתמיכה בשוק. ההודעה נמסרה לאחר ישיבת ממשלה ביום שישי, והשווקים המקומיים הגיבו בעליות חדות."
+        },
+        {
+          "type": "paragraph",
+          "text": "לפי Xinhua, יותר מ-5,000 מניות נסחרו בעליות. מדד שנגחאי עלה ב-3.73% ומדד שנזן ב-7.24%. הממשלה הדגישה את תפקידן של קרנות הנתמכות על ידי המדינה, ובפרט Central Huijin, לצד עידוד השקעה של קרנות ביטוח, פנסיה ומשקיעים ארוכי טווח."
+        },
+        {
+          "type": "paragraph",
+          "text": "הצעדים מתווספים לרכישות עצמיות ולהגדלת החזקות של חברות ציבוריות מאז תחילת אוקטובר. המהלך נועד לתמוך באמון ובמימון חברות, אך אינו מבטיח שיפור בתנאים הכלכליים הרחבים או בביקוש הצרכני."
+        }
+      ],
+      "significance": "המדיניות משקפת את החשיבות שמייחס הממשל ליציבות שוק ההון, אך תמיכה במחירים אינה תחליף לשיפור ברווחיות ובביקוש.",
+      "source_ids": [
+        "china_market_xinhua",
+        "china_market_gov"
+      ]
+    },
+    {
+      "id": "china-profits",
+      "slug": "china-industrial-profits-october",
+      "title": "רווחי התעשייה בסין עלו 20.1% באוקטובר, אך הצמיחה מתרכזת בענפי הטכנולוגיה",
+      "dek": "הנתון החודשי האיץ; מתחילת השנה נרשמה עלייה של 16%, עם פערים גדולים בין הענפים.",
+      "category": "עולם",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "רווחי חברות התעשייה הגדולות בסין עלו באוקטובר ב-20.1% לעומת שנה קודם לכן, לפי נתוני הלשכה הלאומית לסטטיסטיקה שפורסמו ביום שישי. מתחילת השנה ועד אוקטובר גדלו הרווחים ב-16%, קצב גבוה ב-0.5 נקודת אחוז מהתקופה עד ספטמבר."
+        },
+        {
+          "type": "paragraph",
+          "text": "האלקטרוניקה וייצור ציוד מחשוב בלטו במיוחד, על רקע ביקוש לרכיבי מחשוב ולתשתיות בינה מלאכותית. רווחי ענף האלקטרוניקה הוכפלו בתקופה של עשרת החודשים, לפי Xinhua, והענפים הקשורים לייצור מתקדם הציגו קצב צמיחה גבוה מהתעשייה כולה."
+        },
+        {
+          "type": "paragraph",
+          "text": "הנתון אינו משקף התאוששות רחבה בכל התעשייה. ענפי צריכה מסוימים ממשיכים להתמודד עם חולשה, בעוד רווחיות בתחומים הקשורים לטכנולוגיה ולחומרי גלם נהנית מביקוש חיצוני וממחזור השקעות."
+        }
+      ],
+      "significance": "הפער בין ענפי הטכנולוגיה לבין ענפי הצריכה מדגיש שההתאוששות ברווחי התעשייה הסינית תלויה במספר מנועים ולא בהכרח משקפת ביקוש מקומי חזק.",
+      "source_ids": [
+        "china_profit_xinhua",
+        "china_profit_gov"
+      ]
+    },
+    {
+      "id": "meituan-results",
+      "slug": "meituan-q3-2026",
+      "title": "Meituan חזרה לרווח ברבעון השלישי, על רקע האטה במלחמת המחירים",
+      "dek": "הכנסות החברה גדלו ב-21.6%; הרווח המתואם נותר מתחת לתחזיות האנליסטים.",
+      "category": "חברות",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Meituan, חברת משלוחי המזון והמסחר המקומי הסינית, דיווחה על הכנסות של 115.56 מיליארד יואן ברבעון השלישי, עלייה של 21.6% לעומת השנה שעברה. החברה רשמה רווח של כ-2.07 מיליארד יואן, לאחר הפסד של 18.63 מיליארד יואן בתקופה המקבילה."
+        },
+        {
+          "type": "paragraph",
+          "text": "הפעילות המסחרית המקומית המרכזית גדלה ב-16.8% והגיעה להכנסות של 78.28 מיליארד יואן, בעוד הרווח התפעולי של המגזר הסתכם ב-5.7 מיליארד יואן. החברה ציינה כי התחרות והסבסוד בענף משלוחי המזון נעשו מתונים יותר, והזמנות במחירים נמוכים תפסו חלק קטן יותר."
+        },
+        {
+          "type": "paragraph",
+          "text": "הרווח הנקי המתואם הסתכם ב-1.85 מיליארד יואן, מתחת לתחזיות שנמסרו בדיווח Investing.com. פעילות היוזמות החדשות גדלה, אך עדיין רשמה הפסד תפעולי, כך שהשיפור ברווחיות אינו אחיד בכל הפעילויות."
+        }
+      ],
+      "significance": "הנתונים מצביעים על שיפור ברווחיות אחרי תקופה של תחרות חריפה, אך גם על תלות החברה בשינויי התנהגות צרכנים ובמשמעת סבסוד.",
+      "source_ids": [
+        "meituan_investing",
+        "meituan_reuters",
+        "meituan_ir"
+      ]
+    },
+    {
+      "id": "canada-fdi",
+      "slug": "canada-fdi-q3-2026",
+      "title": "ההשקעות הישירות בקנדה הגיעו ל-33.7 מיליארד דולר קנדי ברבעון השלישי",
+      "dek": "ההשקעות גדלו לעומת הרבעון הקודם; אנרגיה וכרייה משכו יותר מ-60% מהסכום.",
+      "category": "עולם",
+      "type": "news",
+      "importance": 3,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "השקעות ישירות זרות בקנדה הסתכמו ב-33.7 מיליארד דולר קנדי ברבעון השלישי של 2026, לעומת 29.8 מיליארד ברבעון השני, לפי Statistics Canada. רכישות ומיזוגים לצד רווחים שהושקעו מחדש היו מרכיבים מרכזיים בתנועה."
+        },
+        {
+          "type": "paragraph",
+          "text": "אנרגיה וכרייה קיבלו 20.7 מיליארד דולר קנדי, כ-61% מסך ההשקעות. רוב ההשקעה נבעה ממיזוגים ורכישות ולא בהכרח מהקמת מפעלים או הרחבת כושר ייצור חדש."
+        },
+        {
+          "type": "paragraph",
+          "text": "הנתונים מצביעים על עניין של משקיעים זרים בנכסים קנדיים, במיוחד בתחומי משאבים, אך יש להבחין בין רכישת נכסים קיימים לבין השקעה שמייצרת פעילות, תעסוקה או תפוקה חדשה."
+        }
+      ],
+      "significance": "היקף ההשקעות מדגיש את משיכת ההון לענפי משאבים, אך הרכב העסקאות חשוב לא פחות מהסכום הכולל.",
+      "source_ids": [
+        "canada_statscan",
+        "canada_fdi_report"
+      ]
+    },
+    {
+      "id": "india-review",
+      "slug": "india-inflation-risks-november-review",
+      "title": "משרד האוצר בהודו מזהיר מסיכוני אינפלציה לצד המשך הצמיחה",
+      "dek": "הביקוש המקומי והפעילות העסקית נותרו חזקים, אך מזג האוויר, האנרגיה והביקוש העונתי עלולים להעלות מחירים.",
+      "category": "עולם",
+      "type": "news",
+      "importance": 3,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "משרד האוצר ההודי העריך כי הפעילות הכלכלית ממשיכה להתרחב וכי המומנטום צפוי להימשך ברבעון אוקטובר–דצמבר, אך הזהיר מפני סיכוני אינפלציה. הסקירה החודשית שפורסמה בשבת הצביעה על תמיכה מצד הזמנות חדשות, מכירות כלי רכב וצריכה באזורים כפריים."
+        },
+        {
+          "type": "paragraph",
+          "text": "הסיכונים כוללים את השפעת הסכסוך במערב אסיה על נתיבי הובלה ומחירי האנרגיה, תנאי מזג האוויר והביקוש בתקופת החגים ותחילת עונת החתונות. במשרד ציינו כי תנודות במחירי נפט ובתעריפי הובלה עשויות לעבור למדדי המחירים."
+        },
+        {
+          "type": "paragraph",
+          "text": "הסקירה גם מציינת כי השקעות זרות נטו יצאו מהודו בספטמבר, לפי נתוני RBI, אך מציגה תמונה של ביקוש מקומי ותנאי פעילות שעדיין תומכים בצמיחה. נתוני התוצר לרבעון יולי–ספטמבר צפויים להתפרסם ביום שני."
+        }
+      ],
+      "significance": "הודו מתמודדת עם שילוב של צמיחה וחשש ללחצי מחירים; החלטות ריבית ותנאי סחר יושפעו מהתפתחות הסיכונים.",
+      "source_ids": [
+        "india_review_ie",
+        "india_review_bs"
+      ]
+    },
+    {
+      "id": "pboc-rules",
+      "slug": "pboc-deposit-certificate-rules",
+      "title": "הבנק המרכזי בסין משנה את כללי תעודות הפיקדון וריבית הפיגורים",
+      "dek": "הסף לתעודות פיקדון גדולות יופחת, וריבית פיגורים בהלוואות תעבור למסגרת של הסכמה בין הצדדים.",
+      "category": "מדיניות",
+      "type": "news",
+      "importance": 3,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "הבנק המרכזי של סין פרסם שינויי רגולציה בתעודות פיקדון גדולות ובכללי ריבית על פיקדונות והלוואות. לפי דיווחים המתבססים על הודעות PBOC, הסף לרכישת תעודת פיקדון גדולה ליחידים יורד מ-200 אלף ל-100 אלף יואן, ולמוסדות מ-10 מיליון ל-5 מיליון יואן."
+        },
+        {
+          "type": "paragraph",
+          "text": "השינוי השני מאפשר לקבוע את ריבית הפיגורים ואת מנגנון החישוב באמצעות הסכמה בין המלווה ללווה, במקום טווח תוספת קבוע שנקבע בתקנות. הכללים צפויים להיכנס לתוקף לאחר תקופת מעבר."
+        },
+        {
+          "type": "paragraph",
+          "text": "המהלך עשוי להרחיב את נגישות תעודות הפיקדון ולהפחית את העלות של פיגורים בחלק מההלוואות, אך לא ניתן להסיק ממנו על שינוי מיידי בריבית הבסיסית או על היקף ההשפעה בפועל."
+        }
+      ],
+      "significance": "הרגולציה מקדמת גמישות ותמחור שוק במוצרים פיננסיים, תוך שינוי כללים למפקידים וללווים.",
+      "source_ids": [
+        "pboc_rules_asiadaily",
+        "pboc_rules_kilambi"
+      ]
+    },
+    {
+      "id": "temu-eu",
+      "slug": "temu-eu-consumer-commitments",
+      "title": "Temu התחייבה לשנות פרקטיקות מסחר בעקבות פעולה של רשויות הצרכנות באיחוד האירופי",
+      "dek": "ההתחייבויות נוגעות להנחות, ביקורות, לחץ לקנייה, מידע על מוצרים והחזרות.",
+      "category": "מדיניות",
+      "type": "news",
+      "importance": 3,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Temu התחייבה להתאים חלק מהפרקטיקות המסחריות שלה לדיני הגנת הצרכן באיחוד האירופי, בעקבות פעולה מתואמת של הנציבות האירופית ורשת רשויות הצרכנות. ההתחייבויות התקבלו ב-26 בנובמבר."
+        },
+        {
+          "type": "paragraph",
+          "text": "התחומים שנבדקו כוללים הצגת הנחות וביקורות, מסרים המעודדים רכישה בלחץ, משחקים שמכוונים את המשתמשים לרכוש, מידע חסר או מטעה והליך החזרות. החברה התחייבה להציג מידע ברור יותר על שירות לקוחות, מחיר, טענות סביבתיות ותהליך התשלום."
+        },
+        {
+          "type": "paragraph",
+          "text": "רשויות המדינות באיחוד יפקחו על יישום ההתחייבויות. הפרסום אינו קביעה שכל הפרקטיקות שנבדקו הופסקו בפועל, אלא תיאור של התחייבויות שהתקבלו במסגרת הליך צרכני."
+        }
+      ],
+      "significance": "ההליך ממחיש את התרחבות האכיפה האירופית על פלטפורמות מסחר מקוונות ואת ההשפעה האפשרית על תהליכי מכירה, שקיפות ושירות.",
+      "source_ids": [
+        "temu_eu_commission",
+        "temu_reuters"
+      ]
+    },
+    {
+      "id": "bayer-china",
+      "slug": "bayer-beijing-investment",
+      "title": "Bayer תשקיע עד 500 מיליון אירו בהרחבת מפעל תרופות בבייג׳ינג",
+      "dek": "הרחבה מתוכננת תוסיף כושר ייצור לתרופות קרדיווסקולריות ולמוצרים עתידיים בתחום האונקולוגיה.",
+      "category": "חברות",
+      "type": "news",
+      "importance": 3,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Bayer הודיעה כי תשקיע עד 500 מיליון אירו בהרחבת מרכז אספקת התרופות שלה בבייג׳ינג. החברה מתכננת להוסיף כושר ייצור גמיש לתרופות בתחום מחלות לב וכלי דם ולמוצרים עתידיים בתחום האונקולוגיה, בעיקר לשוק הסיני."
+        },
+        {
+          "type": "paragraph",
+          "text": "לפי הודעת החברה, ההרחבה עשויה להוסיף עד 300 משרות, והייצור צפוי להתחיל לא לפני 2032. Bayer תיארה את המהלך כהשקעה הפרמצבטית היחידה הגדולה ביותר שלה בסין עד כה."
+        },
+        {
+          "type": "paragraph",
+          "text": "ההשקעה היא תוכנית עתידית, ולא פעילות שכבר הושלמה. היא מדגישה את חשיבות השוק הסיני לחטיבת התרופות של החברה ואת התחרות על כושר ייצור מקומי."
+        }
+      ],
+      "significance": "ההחלטה מצביעה על השקעה ארוכת טווח בייצור תרופות בסין, אך מועד ההפעלה הרחוק מגביל את השפעתה המיידית על התוצאות.",
+      "source_ids": [
+        "bayer_release"
+      ]
+    },
+    {
+      "id": "opec-quota-talks",
+      "slug": "opec-2027-quota-review",
+      "title": "OPEC+ צפויה לדון במכסות 2027, בעוד עיראק וקזחסטן מערערות על אומדן כושר הייצור",
+      "dek": "הישיבה המתוכננת ליום ראשון מתמקדת גם בבדיקת כושר הייצור; אין עדיין החלטה חדשה על התפוקה.",
+      "category": "אנרגיה",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "שרי OPEC+ צפויים לדון ביום ראשון במדיניות תפוקה ל-2027 ובבדיקה ראשונה של כושר הייצור בר קיימא של חברות הקבוצה. דיווחי Reuters מצביעים על סיכוי שהיעדים הקיימים יישארו ללא שינוי לפחות ברבעון הראשון של 2027, אך טרם התקבלה החלטה."
+        },
+        {
+          "type": "paragraph",
+          "text": "עיראק מבקשת להעלות את אומדן כושר הייצור שלה, שנקבע בבדיקה ראשונית סביב 4.9 מיליון חביות ביום, בעוד קזחסטן מבקשת גם היא הערכה גבוהה יותר. הבדיקה נועדה לסייע בקביעת בסיסי מכסות לשנה הבאה, אך הפכה לנושא מחלוקת בין חברות."
+        },
+        {
+          "type": "paragraph",
+          "text": "הדיון מתקיים על רקע אי-ודאות סביב היצע הנפט, סיכוני תשתיות ונתיבי הובלה והציפיות לעודף היצע בשנה הבאה. נכון למועד הכנת המהדורה, הישיבה טרם הסתיימה והפריט מתאר את סדר היום והציפיות בלבד."
+        }
+      ],
+      "significance": "ההחלטות על מכסות וכושר ייצור עשויות להשפיע על ציפיות היצע, אך אין להציג את התחזיות או המחלוקות כתוצאה שהתקבלה.",
+      "source_ids": [
+        "opec_reuters_preview",
+        "opec_schedule"
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "id": "brief-china-pmi",
+      "title": "מדד מנהלי הרכש בסין צפוי להתפרסם ביום שני",
+      "summary": "סקר Reuters צופה PMI תעשייתי של 49.4 בנובמבר, לאחר 49.3 באוקטובר. מדובר בתחזית לפני פרסום הנתון.",
+      "category": "עולם",
+      "url": "https://finance.yahoo.com/economy/articles/chinas-factory-slump-likely-extends-071500659.html",
+      "source_ids": [
+        "china_pmi_reuters"
+      ]
+    },
+    {
+      "id": "brief-india-gdp",
+      "title": "נתוני התוצר של הודו לרבעון יולי–ספטמבר צפויים להתפרסם מחר",
+      "summary": "הסקירה הממשלתית מציינת כי כלכלנים צופים צמיחה סביב 8%, אך הנתון הרשמי טרם פורסם.",
+      "category": "עולם",
+      "url": "https://indianexpress.com/article/business/ministry-of-finance-monthly-economic-review-november-2026-growth-resilient-inflation-risks-west-asia-el-nino-gdp-10982724/",
+      "source_ids": [
+        "india_review_ie"
+      ]
+    },
+    {
+      "id": "brief-opec-targets",
+      "title": "מקורות מעריכים כי OPEC+ תשאיר את יעדי התפוקה ללא שינוי ברבעון הראשון",
+      "summary": "הערכה שפורסמה לפני הישיבה; ההחלטה עצמה טרם התקבלה.",
+      "category": "אנרגיה",
+      "url": "https://www.reuters.com/business/energy/opec-may-roll-over-current-oil-output-targets-sunday-meeting-sources-say-2026-11-26/",
+      "source_ids": [
+        "opec_reuters_preview"
+      ]
+    },
+    {
+      "id": "brief-salesforce",
+      "title": "Salesforce מעריכה את המכירות המקוונות בבלק פריידיי בארה״ב ב-19.1 מיליארד דולר",
+      "summary": "החברה העריכה גם מכירות מקוונות גלובליות של 82.7 מיליארד דולר; המתודולוגיה שונה מזו של Adobe.",
+      "category": "צרכנות",
+      "url": "https://apnews.com/article/black-friday-shopping-data-202af21d2cc7899131eaf7ecbf171b1b",
+      "source_ids": [
+        "blackfriday_ap"
+      ]
+    },
+    {
+      "id": "brief-store-traffic",
+      "title": "מדדי תנועת הקונים מצביעים על ירידה במספר המבקרים בחנויות",
+      "summary": "RetailNext דיווחה על ירידה ראשונית של 2.9% ו-Sensormatic על 4.2%; מדדי תנועה אינם זהים לנתוני הוצאות.",
+      "category": "צרכנות",
+      "url": "https://apnews.com/article/black-friday-shopping-data-202af21d2cc7899131eaf7ecbf171b1b",
+      "source_ids": [
+        "blackfriday_ap"
+      ]
+    },
+    {
+      "id": "brief-ai-retail",
+      "title": "תנועה מאתרי AI לחנויות מקוונות גדלה וההמרה השתפרה",
+      "summary": "Adobe דיווחה כי תנועה מכלי AI ומדפדפנים מבוססי AI הפכה לרכישות בשיעור גבוה ב-68% לעומת שנה קודם; הנתון הוא מדד של החברה.",
+      "category": "טכנולוגיה",
+      "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/",
+      "source_ids": [
+        "blackfriday_reuters"
+      ]
+    },
+    {
+      "id": "brief-india-fdi",
+      "title": "הודו רשמה יציאת השקעות ישירות נטו של 4.95 מיליארד דולר בספטמבר",
+      "summary": "הנתון, לפי RBI כפי שהובא בסקירה הכלכלית, נחשב חריג; הוא אינו מבטל את התמונה החיובית של הביקוש המקומי.",
+      "category": "שווקים",
+      "url": "https://indianexpress.com/article/business/ministry-of-finance-monthly-economic-review-november-2026-growth-resilient-inflation-risks-west-asia-el-nino-gdp-10982724/",
+      "source_ids": [
+        "india_review_ie"
+      ]
+    },
+    {
+      "id": "brief-canada-outward",
+      "title": "ההשקעות הישירות של חברות קנדיות בחו״ל גדלו ל-31.5 מיליארד דולר קנדי",
+      "summary": "הנתון עלה מ-20.2 מיליארד ברבעון השני; הוא נכלל במאזן ההשקעות של Statistics Canada.",
+      "category": "עולם",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261127/dq261127a-eng.htm",
+      "source_ids": [
+        "canada_statscan"
+      ]
+    },
+    {
+      "id": "brief-china-consumer",
+      "title": "הצמיחה ברווחי התעשייה בסין אינה אחידה: ענפי הצריכה נותרו חלשים",
+      "summary": "נתונים שפורסמו לצד רווחי התעשייה מצביעים על ירידות חדות ברווחים בענפי ריהוט ורכב, בניגוד לענפי טכנולוגיה.",
+      "category": "עולם",
+      "url": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/weekend-buzz-28-29-november-2026-env0wl3m",
+      "source_ids": [
+        "china_profit_citynews"
+      ]
+    },
+    {
+      "id": "brief-canada-trade",
+      "title": "היצוא והיבוא של קנדה גדלו מעט ברבעון השלישי",
+      "summary": "Statistics Canada דיווחה על עלייה של 0.2% ביצוא סחורות ושל 0.3% ביבוא, לצד עודף סחר בסחורות.",
+      "category": "עולם",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261127/dq261127a-eng.htm",
+      "source_ids": [
+        "canada_statscan"
+      ]
+    }
+  ],
+  "watchlist": [
+    "29 בנובמבר: החלטת OPEC+ על מדיניות התפוקה והדיון במכסות 2027",
+    "30 בנובמבר: מדד PMI הרשמי בסין לחודש נובמבר",
+    "30 בנובמבר: נתוני התוצר של הודו לרבעון יולי–ספטמבר",
+    "4 בדצמבר: דוח התעסוקה בארה״ב",
+    "9 בדצמבר: החלטת הריבית של הבנק המרכזי בקנדה"
+  ],
+  "source_registry": [
+    {
+      "id": "us_bank_ap",
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/united-fidelity-bank-a01d066d778855d919761cc77e1b0b00",
+      "kind": "media",
+      "checked_at": "2026-11-29T06:49:50Z"
+    },
+    {
+      "id": "us_bank_fdic",
+      "name": "FDIC",
+      "url": "https://content.govdelivery.com/accounts/USFDIC/bulletins/4345523",
+      "kind": "institution",
+      "checked_at": "2026-11-29T06:49:50Z"
+    },
+    {
+      "id": "us_bank_firstcitizens",
+      "name": "First Citizens",
+      "url": "https://ir.firstcitizens.com/news-and-events/newsroom/news-details/2026/First-Citizens-Bank-Enters-into-Whole-Bank-Purchase-of-United-Fidelity-Bank-fsb/default.aspx",
+      "kind": "primary",
+      "checked_at": "2026-11-29T06:49:50Z"
+    },
+    {
+      "id": "blackfriday_ap",
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/black-friday-shopping-data-202af21d2cc7899131eaf7ecbf171b1b",
+      "kind": "media",
+      "checked_at": "2026-11-29T06:49:50Z",
+      "note": "נתונים מבוססים על AP, Mastercard, Adobe ו-Salesforce"
+    },
+    {
+      "id": "blackfriday_mastercard",
+      "name": "Mastercard SpendingPulse",
+      "url": "https://investor.mastercard.com/investor-news/investor-news-details/2026/Tech-Takes-Center-Stage-This-Black-Friday-as-U-S--Retail-Sales-Rise-5-8-YOY/default.aspx",
+      "kind": "primary",
+      "checked_at": "2026-11-29T06:49:50Z"
+    },
+    {
+      "id": "blackfriday_reuters",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/",
+      "kind": "media",
+      "checked_at": "2026-11-29T06:49:50Z",
+      "note": "Reuters נגיש בחלקו דרך תוצאות חיפוש; אין עקיפת חסימה"
+    },
+    {
+      "id": "israel_industry_tps",
+      "name": "TPS-IL via IsraelFM",
+      "url": "https://israel.fm/economy/israeli-industrial-production-climbs-7-1-annually-third-quarter-2026/",
+      "kind": "media",
+      "checked_at": "2026-11-29T06:49:50Z",
+      "note": "דיווח סוכנות המבוסס על נתוני מגמה רשמיים; לא נמצא קישור ישיר לפרסום CBS"
+    },
+    {
+      "id": "china_market_xinhua",
+      "name": "Xinhua",
+      "url": "https://www.thestar.com.my/news/world/2026/11/28/economic-watch-china-sends-key-signals-to-steady-capital-market",
+      "kind": "media",
+      "checked_at": "2026-11-29T06:49:50Z"
+    },
+    {
+      "id": "china_market_gov",
+      "name": "ממשלת סין / Xinhua",
+      "url": "https://english.www.gov.cn/policies/policywatch/202611/28/content_WS6b0a251dc6d00ca5f9a0ea4b.html",
+      "kind": "institution",
+      "checked_at": "2026-11-29T06:49:50Z"
+    },
+    {
+      "id": "china_profit_xinhua",
+      "name": "Xinhua",
+      "url": "https://english.www.gov.cn/archive/statistics/202611/27/content_WS6b0970e3c6d00ca5f9a0ea3a.html",
+      "kind": "institution",
+      "checked_at": "2026-11-29T06:49:50Z"
+    },
+    {
+      "id": "china_profit_gov",
+      "name": "ממשלת סין / NBS",
+      "url": "https://english.scio.gov.cn/pressroom/2026-11/27/content_118791859.html",
+      "kind": "institution",
+      "checked_at": "2026-11-29T06:49:50Z"
+    },
+    {
+      "id": "china_profit_citynews",
+      "name": "City News Service",
+      "url": "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/weekend-buzz-28-29-november-2026-env0wl3m",
+      "kind": "media",
+      "checked_at": "2026-11-29T06:49:50Z",
+      "note": "הפרטים בענפי צריכה הובאו מתוך סיכום חדשות משני"
+    },
+    {
+      "id": "meituan_investing",
+      "name": "Investing.com",
+      "url": "https://www.investing.com/news/earnings/meituan-swings-to-q3-profit-as-revenue-beats-adjusted-profit-misses-5053341",
+      "kind": "media",
+      "checked_at": "2026-11-29T06:49:50Z"
+    },
+    {
+      "id": "meituan_reuters",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/chinas-meituan-reports-q3-revenue-1737-billion-2026-11-27/",
+      "kind": "media",
+      "checked_at": "2026-11-29T06:49:50Z",
+      "note": "הכתבה נגישה חלקית דרך תוצאות חיפוש"
+    },
+    {
+      "id": "meituan_ir",
+      "name": "Meituan Investor Relations",
+      "url": "https://www.meituan.com/en-US/investor-relations",
+      "kind": "primary",
+      "checked_at": "2026-11-29T06:49:50Z"
+    },
+    {
+      "id": "canada_statscan",
+      "name": "Statistics Canada",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261127/dq261127a-eng.htm",
+      "kind": "primary",
+      "checked_at": "2026-11-29T06:49:50Z"
+    },
+    {
+      "id": "canada_fdi_report",
+      "name": "CEO Magazine",
+      "url": "https://ceo.com.pl/en/canada-foreign-investment-energy-mining-q3-2026/",
+      "kind": "media",
+      "checked_at": "2026-11-29T06:49:50Z",
+      "note": "סיכום משני; נתוני ה-FDI הוצלבו מול Statistics Canada"
+    },
+    {
+      "id": "india_review_ie",
+      "name": "The Indian Express",
+      "url": "https://indianexpress.com/article/business/ministry-of-finance-monthly-economic-review-november-2026-growth-resilient-inflation-risks-west-asia-el-nino-gdp-10982724/",
+      "kind": "media",
+      "checked_at": "2026-11-29T06:49:50Z"
+    },
+    {
+      "id": "india_review_bs",
+      "name": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/finance-ministry-monthly-economic-review-november-2026-q3-growth-inflation-risks-126112800506_1.html",
+      "kind": "media",
+      "checked_at": "2026-11-29T06:49:50Z"
+    },
+    {
+      "id": "pboc_rules_asiadaily",
+      "name": "Asia Daily",
+      "url": "https://asiadaily.org/news/20737/",
+      "kind": "media",
+      "checked_at": "2026-11-29T06:49:50Z",
+      "note": "סיכום משני של הודעות PBOC; לא הצלחנו לפתוח את נוסח ההודעות המקורי"
+    },
+    {
+      "id": "pboc_rules_kilambi",
+      "name": "Kilambi News",
+      "url": "https://news.kilambi.com/stories/2026-11-27-pboc-lowers-cd-thresholds-frees-penalty-rates/",
+      "kind": "media",
+      "checked_at": "2026-11-29T06:49:50Z",
+      "note": "סיכום משני; נתוני הכללים הוצלבו בין שני דיווחים"
+    },
+    {
+      "id": "temu_eu_commission",
+      "name": "European Commission",
+      "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2594/IP_26_2594_EN.pdf",
+      "kind": "institution",
+      "checked_at": "2026-11-29T06:49:50Z"
+    },
+    {
+      "id": "temu_reuters",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/temu-commits-changing-some-its-commercial-practices-eu-commission-says-2026-11-26/",
+      "kind": "media",
+      "checked_at": "2026-11-29T06:49:50Z"
+    },
+    {
+      "id": "bayer_release",
+      "name": "Bayer",
+      "url": "https://www.bayer.com/media/en-us/bayer-to-invest-up-to-500-million-euros-in-beijing-production-site/",
+      "kind": "primary",
+      "checked_at": "2026-11-29T06:49:50Z"
+    },
+    {
+      "id": "opec_reuters_preview",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/energy/opec-may-roll-over-current-oil-output-targets-sunday-meeting-say-2026-11-26/",
+      "kind": "media",
+      "checked_at": "2026-11-29T06:49:50Z",
+      "note": "דיווח מקדים; הכתבה נגישה חלקית דרך תוצאות חיפוש"
+    },
+    {
+      "id": "opec_schedule",
+      "name": "OPEC",
+      "url": "https://www.opec.org/pr-detail/605-7-june-2026.html",
+      "kind": "institution",
+      "checked_at": "2026-11-29T06:49:50Z",
+      "note": "המסמך הרשמי קבע את הישיבה ל-29 בנובמבר"
+    },
+    {
+      "id": "china_pmi_reuters",
+      "name": "Reuters via Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/chinas-factory-slump-likely-extends-071500659.html",
+      "kind": "media",
+      "checked_at": "2026-11-29T06:49:50Z",
+      "note": "תחזית PMI בלבד; הנתון הרשמי צפוי להתפרסם ב-30 בנובמבר"
+    }
+  ],
+  "editor_note": "מהדורת יום ראשון 29.11.2026. היקף המחקר התמקד בפרסומים מסוף השבוע ובנתונים עדכניים. נתוני ישראל התעשייתיים הגיעו דרך TPS-IL ולא נמצא קישור ישיר לנתון CBS. בנושאים מסוימים (PBOC, Meituan, OPEC, Reuters) נצרכו סיכומים או תוצאות חיפוש בשל חסימות; לא נעשה ניסיון לעקוף אותן. לא פורסם snapshot שוק משום שהשווקים המרכזיים סגורים ביום ראשון והנתונים הזמינים אינם מספקים תמונת זמן אחידה. ישיבת OPEC+ ונתוני PMI בסין/תוצר הודו עדיין צפויים, ולא הוצגו כתוצאות."
+}
