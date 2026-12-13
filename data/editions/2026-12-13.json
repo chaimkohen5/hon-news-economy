@@ -1,0 +1,517 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-13",
+  "updated_at": "2026-12-13T18:58:05+02:00",
+  "status": "published",
+  "title": "הון | מהדורת הכלכלה",
+  "subtitle": "ההתפתחויות הכלכליות החשובות בישראל ובעולם",
+  "featured_story_id": "israel-defense-budget",
+  "stories": [
+    {
+      "id": "israel-finance-minister",
+      "title": "שרת האוצר החדשה מציבה יעד של רפורמות ופתיחת המשק להשקעות",
+      "category": "ישראל",
+      "type": "news",
+      "importance": 5,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "לירן אבישר בן־חורין נכנסה היום לתפקיד שרת האוצר והציגה כיוון כלכלי המבקש להתרחק מבידוד כלכלי ולהפוך את ישראל למוקד אזורי בתחומי האנרגיה, התחבורה, הטכנולוגיה והבינה המלאכותית. היא הדגישה כי הציבור העובד והמשרת יהיה במרכז מדיניות המשרד."
+        },
+        {
+          "type": "paragraph",
+          "text": "המשימה הראשונה היא הכנת תקציב דו־שנתי וחוק הסדרים. השרה התחייבה להפחית את יוקר המחיה, לצמצם חסמים רגולטוריים ולהרחיב תשתיות, אך הדגישה שהמהלכים ייעשו תחת מגבלות תקציביות. ההצהרות אינן עדיין תוכנית תקציבית מפורטת; מימושן תלוי בהיקף ההוצאות הביטחוניות ובמרחב שייוותר בתקציב."
+        }
+      ],
+      "source_ids": [
+        "globes_finance",
+        "toi_finance"
+      ],
+      "significance": "הפער בין הצהרות על רפורמות לבין מגבלות התקציב יהיה מבחן מרכזי לממשלה החדשה."
+    },
+    {
+      "id": "israel-defense-budget",
+      "title": "ההסכם הקואליציוני קובע בסיס של 185 מיליארד שקל לתקציב הביטחון ב-2027",
+      "category": "מדיניות",
+      "type": "analysis",
+      "importance": 5,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "ההסכם בין ראש הממשלה גדי איזנקוט לשר הביטחון אביגדור ליברמן קובע תקציב ביטחון בסיסי של 185 מיליארד שקל לשנת 2027 ומסגרת רב־שנתית של כ-1.1 טריליון שקל עד 2032. לפי גלובס, הסכום מוגן מפני קיצוצים רוחביים ואינו מותנה בהתחייבות מפורשת להתייעלות."
+        },
+        {
+          "type": "paragraph",
+          "text": "לפי הדיווחים, למערכת הביטחון התחייבויות של כ-20 מיליארד שקל שטרם נמצא להן מקור מימון. אם ההסכם ייושם במלואו, הוא עלול לצמצם את מרחב ההוצאה האזרחית ולהקשות על הפחתת הגירעון והחוב. העלות בפועל תלויה בתקציב שיאושר ובמקורות המימון."
+        }
+      ],
+      "source_ids": [
+        "globes_defense",
+        "ctech_defense"
+      ],
+      "significance": "היקף ההתחייבות הביטחונית עשוי להכתיב את מרחב הפעולה של תקציב המדינה לשנים הקרובות."
+    },
+    {
+      "id": "elbit-germany-munitions",
+      "title": "אלביט עשויה להשתתף ברכש תחמושת גרמני בהיקף 8 מיליארד אירו",
+      "category": "חברות",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "גרמניה מתכננת לרכוש תחמושת בהיקף של כ-8 מיליארד אירו מחברות Rheinmetall, Diehl ואלביט מערכות, לפי דיווח של אתר הביטחון הגרמני Hartpunkt שהובא בגלובס. ועדת התקציב של הבונדסטאג צפויה לדון ברכש במהלך השבוע."
+        },
+        {
+          "type": "paragraph",
+          "text": "לפי הדיווח, חלקה האפשרי של אלביט קשור להזמנה גדולה של רקטות EXTRA-S, כאשר פעילות החברה-הבת שלה בגרמניה עשויה לאפשר לסווג את הרכש כרכש מקומי. מדובר בתוכנית רכש צפויה, ולא בחוזה שהושלם או בהזמנה שאושרה סופית."
+        }
+      ],
+      "source_ids": [
+        "globes_elbit"
+      ],
+      "significance": "יש להבחין בין תוכנית רכש שדווח עליה לבין חוזה חתום והכנסה מוכרת."
+    },
+    {
+      "id": "quantumx-postquantum",
+      "title": "Quantum X Labs מדווחת על התקדמות בהצפנה קוונטית לאחר אזהרת ה-NSA",
+      "category": "טכנולוגיה",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Quantum X Labs, חברה ישראלית הנסחרת בנאסד״ק, הודיעה על התקדמות במחקר בתחום ההצפנה הקוונטית ועל הגשת בקשת פטנט בארה״ב. החברה מסרה כי צוות המחקר שלה קבע כמה עותקים זהים של הודעה קוונטית ניתן להצפין באמצעות מפתח סודי יחיד תוך שמירה על סודיות מלאה."
+        },
+        {
+          "type": "paragraph",
+          "text": "ההודעה מגיעה לאחר שה-NSA קרא להאיץ את המעבר להצפנה עמידה בפני מחשבים קוונטיים. לפי גלובס, מניית החברה זינקה בכ-140% במהלך שני ימי מסחר לאחר ההודעה, אך בהמשך נסוגה. המחקר והפטנט נמצאים בשלבי פיתוח ואינם מעידים על מוצר מסחרי מוכח או על איום קוונטי מיידי."
+        }
+      ],
+      "source_ids": [
+        "globes_quantumx"
+      ],
+      "significance": "יש להבחין בין התקדמות מחקרית לבין מוצר מסחרי מאומת."
+    },
+    {
+      "id": "israel-space-program",
+      "title": "תוכנית ממשלתית של 60 מיליון שקל תסבסד שיגור טכנולוגיות ישראליות לחלל",
+      "category": "טכנולוגיה",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "רשות החדשנות וסוכנות החלל הישראלית השיקו תוכנית בהיקף 60 מיליון שקל שתסייע ל-15 חברות ישראליות להדגים טכנולוגיות בחלל. התוכנית, המופעלת באמצעות Creation Space, תעניק סבסוד של 35% מעלויות השיגור וסיוע טכני ולוגיסטי."
+        },
+        {
+          "type": "paragraph",
+          "text": "המסלול מיועד גם לחברות מתחומי אגירת אנרגיה, חקלאות, חומרים מתקדמים, בריאות וסייבר. הגשת הבקשות פתוחה עד 24 בדצמבר, והבחירה בחברות צפויה ב-27 בינואר 2027. מדובר בתוכנית תמיכה חדשה, ולא במענקים שכבר חולקו."
+        }
+      ],
+      "source_ids": [
+        "jpost_space"
+      ],
+      "significance": "הסבסוד נועד להפחית חסם כניסה יקר עבור חברות טכנולוגיה שאינן חברות חלל מסורתיות."
+    },
+    {
+      "id": "ecb-rate-hike-outlook",
+      "title": "האינפלציה בגוש האירו מחזקת את הציפיות להעלאת ריבית נוספת של ה-ECB",
+      "category": "עולם",
+      "type": "news",
+      "importance": 5,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "הבנק המרכזי האירופי צפוי להעלות ביום חמישי את הריבית ברבע אחוז, להערכת כלכלנים שצוטטו ב-AFP. אם המהלך ייצא לפועל, הריבית המרכזית תעלה ל-2.75%, על רקע אינפלציה שנתית של 3.7% בגוש האירו בנובמבר, לעומת יעד של 2%."
+        },
+        {
+          "type": "paragraph",
+          "text": "עלויות האנרגיה הגבוהות מוסיפות לחץ על משקי הבית והעסקים. העלאת ריבית עשויה לצנן ביקושים וציפיות אינפלציה, אך גם לייקר משכנתאות ואשראי. ההחלטה טרם התקבלה, והמשקיעים יעקבו גם אחר התחזיות המעודכנות של הבנק."
+        }
+      ],
+      "source_ids": [
+        "afp_ecb"
+      ],
+      "significance": "מדובר בציפיות לקראת החלטה עתידית ולא בהחלטה שהתקבלה."
+    },
+    {
+      "id": "europe-energy-startups",
+      "title": "אירופה מפנה הון לסטארט-אפים של אגירת אנרגיה כדי לצמצם תלות באסיה",
+      "category": "אנרגיה",
+      "type": "analysis",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "חברות הזנק אירופיות בתחומי סוללות, אגירת חשמל ודלקים חלופיים מושכות השקעות, על רקע רצון להפחית תלות בשרשראות אספקה אסייתיות ולספק חשמל לביקוש הגובר של מרכזי נתונים ובינה מלאכותית. לפי נתונים שהובאו ב-CNBC, מימון ההון המצטבר לחברות אירופיות בתחום חומרת אגירת האנרגיה הגיע ל-2.14 מיליארד אירו."
+        },
+        {
+          "type": "paragraph",
+          "text": "הכתבה מציינת את הדומיננטיות הסינית בייצור רכיבים מרכזיים לאנרגיה נקייה, ובפרט יותר מ-80% מכושר ייצור סוללות הליתיום-יון העולמי. באירופה מקודמות חלופות כמו סוללות ברזל-אוויר ואגירה ארוכת טווח, אך חלק מהטכנולוגיות עדיין בשלבי פיתוח והדגמה."
+        }
+      ],
+      "source_ids": [
+        "cnbc_europe_energy"
+      ],
+      "significance": "המרוץ לתשתיות AI מגדיל את החשיבות האסטרטגית של אגירת חשמל ושרשראות אספקה מקומיות."
+    },
+    {
+      "id": "canada-india-trade-deal",
+      "title": "קנדה והודו השלימו מו״מ על הסכם סחר שיפחית מכסים על יותר מ-95% מהסחר",
+      "category": "עולם",
+      "type": "news",
+      "importance": 5,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "קנדה והודו הודיעו כי השלימו את המשא ומתן על הסכם שותפות כלכלית מקיף, שאמור להפחית או לבטל מכסים על יותר מ-95% מהסחר בין המדינות. ההודעה נמסרה לאחר ביקורו של ראש ממשלת הודו נרנדרה מודי באוטווה ופגישתו עם ראש ממשלת קנדה מארק קרני."
+        },
+        {
+          "type": "paragraph",
+          "text": "לפי Reuters, ההסכם כולל מכסות יבוא פטורות ממכס לגידולים קנדיים מסוימים והתחייבויות להרחבת השקעות של קרנות פנסיה קנדיות בהודו. AP דיווחה כי הצדדים מכוונים לחתימה רשמית בשנה הבאה ולגידול הסחר ל-70 מיליארד דולר קנדי עד 2030. ההסכם עדיין דורש הליכים משפטיים ואשרור."
+        }
+      ],
+      "source_ids": [
+        "reuters_canada_india",
+        "ap_canada_india"
+      ],
+      "significance": "ההסכם הוא חלק מניסיון קנדי לגוון את קשרי הסחר מעבר לארה״ב."
+    },
+    {
+      "id": "vietnam-us-trade",
+      "title": "וייטנאם צפויה לבטל מכסים על מוצרים תעשייתיים מארה״ב במסגרת הסכם סחר חדש",
+      "category": "עולם",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "נציג הסחר האמריקאי ג׳יימיסון גריר אמר כי וייטנאם תבטל מכסים על כל המוצרים התעשייתיים מארה״ב ותסיר מכסים על כמעט כל מוצרי החקלאות האמריקאיים, במסגרת הסכם שאמור להיחתם בפסגת G20 השבוע. הדברים דווחו ב-Reuters."
+        },
+        {
+          "type": "paragraph",
+          "text": "לפי הדיווח, הממשל האמריקאי הציג בעבר אפשרות למכס של 20% על מוצרים וייטנאמיים אם יושג הסכם, לעומת 35% אם השיחות ייכשלו; שיעור המכס הסופי והפרטים המלאים עדיין לא הובהרו. וייטנאם היא מרכז ייצור ויצוא משמעותי של אלקטרוניקה, ביגוד והנעלה לארה״ב."
+        }
+      ],
+      "source_ids": [
+        "reuters_vietnam"
+      ],
+      "significance": "היקף ההקלות והנוסח הסופי של ההסכם עדיין אינם ברורים."
+    },
+    {
+      "id": "korea-chip-market-share",
+      "title": "משקל סמסונג ו-SK hynix במדד הקוספי ירד לשפל של שבעה חודשים",
+      "category": "שווקים",
+      "type": "analysis",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "משקלן המשותף של Samsung Electronics ו-SK hynix בשווי השוק של מדד KOSPI בדרום קוריאה ירד ל-44.6%, הרמה הנמוכה ביותר מאז מאי. לפי Aju Press, שווי שתי החברות הסתכם ב-1,851.78 טריליון וון מתוך שווי מדד כולל של 4,152.3 טריליון וון."
+        },
+        {
+          "type": "paragraph",
+          "text": "הירידה משקפת חולשה במניות השבבים על רקע חששות מהיקף ההשקעות בבינה מלאכותית ומהיכולת להפוך אותן לרווחיות. לפי נתוני הבורסה הקוריאנית שצוטטו בדיווח, משקיעים זרים מכרו נטו מניות SK hynix בשווי 44.65 טריליון וון ומניות Samsung בשווי 17.97 טריליון וון מאז יולי."
+        }
+      ],
+      "source_ids": [
+        "aju_kospi"
+      ],
+      "significance": "הנתונים מצביעים על שינוי בסנטימנט המשקיעים ולא על נתון תפעולי של החברות."
+    },
+    {
+      "id": "korea-wealth-tax-share",
+      "title": "דרום קוריאה מובילה ב-OECD בשיעור ההכנסות ממסים על רכוש ונכסים פיננסיים",
+      "category": "עולם",
+      "type": "news",
+      "importance": 3,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "מסים הקשורים לרכוש ולנכסים פיננסיים היוו 11.5% מכלל הכנסות המס בדרום קוריאה, השיעור הגבוה ביותר מבין מדינות ה-OECD, לפי נתונים ראשוניים מדוח Revenue Statistics שהובאו ב-Aju Press."
+        },
+        {
+          "type": "paragraph",
+          "text": "מסי עסקאות, ובהם מסי רכישה ומס על עסקאות בניירות ערך, הניבו 38.26 טריליון וון והיוו 5.9% מהכנסות המס — כמעט פי חמישה מהממוצע ב-OECD. מסי ירושה ומתנות הוסיפו 15.3 טריליון וון. הנתונים משקפים מבנה מס הנשען במידה רבה על עסקאות והעברת נכסים."
+        }
+      ],
+      "source_ids": [
+        "aju_korea_tax"
+      ],
+      "significance": "מבנה המס הקוריאני בולט בהשוואה בינלאומית, בעיקר במיסוי עסקאות והעברת עושר."
+    },
+    {
+      "id": "korea-wealth-inequality",
+      "title": "שני העשירונים העליונים בדרום קוריאה מחזיקים ב-65.5% מהעושר של משקי הבית",
+      "category": "עולם",
+      "type": "news",
+      "importance": 3,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "20% ממשקי הבית העשירים בדרום קוריאה החזיקו השנה ב-65.5% מההון הנקי של משקי הבית במדינה, לעומת 60% ב-2017, לפי ניתוח נתונים של משרד הנתונים והסטטיסטיקה שפורסם ב-Aju Press."
+        },
+        {
+          "type": "paragraph",
+          "text": "השווי הנקי הממוצע של משק בית בעשירון העליון הגיע ל-1.63 מיליארד וון, לעומת 946.7 מיליון וון ב-2017. במקביל, חלקו של החמישון התחתון בעושר הכולל ירד מ-0.6% ל-0.5%. הדיווח מייחס חלק מרכזי מהפער לעליית ערכי הנדל״ן."
+        }
+      ],
+      "source_ids": [
+        "aju_korea_wealth"
+      ],
+      "significance": "הפער בעושר קשור במידה רבה לעליית מחירי הנדל״ן ולפערי בעלות על דירות."
+    },
+    {
+      "id": "bangladesh-banking-reform",
+      "title": "הבנק העולמי מזהיר: הלוואות בעייתיות בבנגלדש הגיעו ל-33%–34% מתיק האשראי",
+      "category": "עולם",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "מייקל קרמר, הכלכלן הראשי של הבנק העולמי וחתן פרס נובל, מנה שלושה אתגרים מרכזיים לכלכלת בנגלדש: ייצוב המערכת הבנקאית, תיקון מבנה משק האנרגיה והגדלת גביית המסים. הדברים נאמרו בכנס בדאקה ב-12 בדצמבר ודווחו ב-The Business Standard."
+        },
+        {
+          "type": "paragraph",
+          "text": "לפי הנתונים שהוצגו בדיווח, שיעור ההלוואות שאינן מתפקדות הגיע ל-33%–34% בסוף ספטמבר 2026. קרמר קרא לבצע בדיקות איכות נכסים עצמאיות בכל בנק, לשקם בנקים שניתן להציל ולסגור מוסדות שאינם בני-שיקום. הוא הזהיר כי דחיות חוזרות בהחזרי הלוואות עלולות להסתיר הפסדים ולהעביר את העלות למשלמי המסים."
+        }
+      ],
+      "source_ids": [
+        "tbs_bangladesh"
+      ],
+      "significance": "שיעור החובות הבעייתיים החריג מדגיש את הקשר בין יציבות בנקאית, השקעות ותעסוקה."
+    },
+    {
+      "id": "ai-leveraged-etf-losses",
+      "title": "קרן ממונפת על מניית SK hynix זינקה ואז איבדה יותר מ-80% מערכה",
+      "category": "שווקים",
+      "type": "analysis",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "מוצר השקעה ממונף יומי שעקב אחר מניית SK hynix הדרום-קוריאנית זינק ביותר מ-1,300% בתוך שישה חודשים, צבר נכסים של כמעט 17 מיליארד דולר והפך לקרן הממונפת הגדולה בעולם על מניה יחידה — לפני שצנח ביותר מ-80%, לפי Bloomberg."
+        },
+        {
+          "type": "paragraph",
+          "text": "המוצר, CSOP SK Hynix Daily Max 2x Leveraged Product, הפך לסמל של הגאות בהשקעות הקשורות לבינה מלאכותית ולאחר מכן של ההפסדים שנגרמו למשקיעים קמעונאיים כשהמניה התהפכה. מוצרים ממונפים יומיים מכפילים את התשואה היומית, לא את התשואה המצטברת, ולכן תנודתיות ושחיקה לאורך זמן עלולות לגרום להפסדים גדולים."
+        }
+      ],
+      "source_ids": [
+        "bloomberg_leveraged_etf"
+      ],
+      "significance": "הסיפור מדגים את הסיכון שבחשיפה ממונפת לנושא השקעה פופולרי."
+    }
+  ],
+  "briefs": [
+    {
+      "id": "brief-fed-kashkari-ai",
+      "title": "בכיר בפד: אינו מזהה כרגע בועת AI מלאה",
+      "summary": "ניל קשקרי, נשיא הפד של מיניאפוליס, אמר ל-Reuters כי חברות כבר מפיקות שימושים ויתרונות פריון מ-AI, אף שייתכנו השקעות שגויות בטווח הקצר.",
+      "category": "שווקים",
+      "url": "https://ca.marketscreener.com/news/fed-s-kashkari-says-he-is-not-seeing-signs-ai-industry-is-a-bubble-ce7850d9da8dff2d",
+      "source_ids": [
+        "reuters_kashkari"
+      ]
+    },
+    {
+      "id": "brief-astrazeneca-rhythm",
+      "title": "AstraZeneca מתקרבת לרכישת Rhythm Pharmaceuticals בכ-10 מיליארד דולר",
+      "summary": "לפי דיווח Financial Times שהובא ב-CNBC, הצדדים דנים בהצעה משופרת. אין ודאות שהשיחות יבשילו לעסקה.",
+      "category": "חברות",
+      "url": "https://www.cnbc.com/2026/12/13/astrazeneca-nears-deal-to-buy-obesity-drugmaker-for-10-billion-ft.html",
+      "source_ids": [
+        "cnbc_astrazeneca"
+      ]
+    },
+    {
+      "id": "brief-korea-g20",
+      "title": "נשיא דרום קוריאה יצא למיאמי לפסגת G20",
+      "summary": "לי ג׳ה-מיונג צפוי להשתתף בדיונים על צמיחה, אנרגיה וחדשנות; פגישה נפרדת עם נשיא ארה״ב דונלד טראמפ טרם אושרה.",
+      "category": "עולם",
+      "url": "https://www.ajupress.com/view/20261213145513266",
+      "source_ids": [
+        "aju_g20"
+      ]
+    },
+    {
+      "id": "brief-india-market",
+      "title": "הבורסה בהודו מתקרבת למחיקת ההפסדים השנתיים",
+      "summary": "לפי Bloomberg, מדד Nifty 50 נמצא במרחק של כ-1.5% ממחיקת הירידות מתחילת השנה, לאחר התאוששות במחצית השנייה. המשך המגמה ב-2027 אינו מובטח.",
+      "category": "שווקים",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/india-s-814-billion-comeback-faces-a-test-beyond-ai-in-2027",
+      "source_ids": [
+        "bloomberg_india_market"
+      ]
+    },
+    {
+      "id": "brief-us-vietnam-g20",
+      "title": "הסכם הסחר בין ארה״ב לווייטנאם צפוי להיחתם בפסגת G20",
+      "summary": "נציג הסחר האמריקאי אמר כי ההסכם יכלול ביטול מכסים ופתיחת שוק למוצרים אמריקאיים; פרטי המכס שיחול על יצוא וייטנאמי עדיין לא פורסמו.",
+      "category": "עולם",
+      "url": "https://www.investing.com/news/world-news/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says-5084018",
+      "source_ids": [
+        "reuters_vietnam"
+      ]
+    }
+  ],
+  "watchlist": [
+    "14–16 בדצמבר: פסגת G20 במיאמי והודעות אפשריות על הסכמי סחר.",
+    "17 בדצמבר: החלטת הריבית של הבנק המרכזי האירופי ותחזיותיו המעודכנות.",
+    "17 בדצמבר: החלטת הריבית של הבנק המרכזי באנגליה.",
+    "18 בדצמבר: החלטת הריבית של הבנק המרכזי של יפן.",
+    "24 בדצמבר: מועד אחרון להגשת בקשות לתוכנית הסיוע הישראלית לטכנולוגיות חלל."
+  ],
+  "source_registry": [
+    {
+      "id": "globes_finance",
+      "name": "גלובס",
+      "url": "https://en.globes.co.il/en/article-new-finance-minister-promises-sweeping-reforms-1001567208",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    },
+    {
+      "id": "toi_finance",
+      "name": "The Times of Israel",
+      "url": "https://timesofisrael.com/new-finance-minister-says-israel-wont-follow-netanyahus-spartan-vision-of-isolation",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    },
+    {
+      "id": "globes_defense",
+      "name": "גלובס",
+      "url": "https://en.globes.co.il/en/article-treasury-stunned-by-coalition-military-spending-pact-1001567176",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    },
+    {
+      "id": "ctech_defense",
+      "name": "CTech",
+      "url": "https://www.calcalistech.com/ctechnews/article/w33u447um",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    },
+    {
+      "id": "globes_elbit",
+      "name": "גלובס",
+      "url": "https://en.globes.co.il/en/article-elbit-in-line-for-slice-of-1001567181",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    },
+    {
+      "id": "globes_quantumx",
+      "name": "גלובס",
+      "url": "https://en.globes.co.il/en/article-israels-quantumx-labs-poised-to-deal-with-encryption-threat-1001567210",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    },
+    {
+      "id": "jpost_space",
+      "name": "The Jerusalem Post",
+      "url": "https://www.jpost.com/business-and-innovation/tech-and-start-ups/article-918029",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    },
+    {
+      "id": "afp_ecb",
+      "name": "AFP via France 24",
+      "url": "https://www.france24.com/en/live-news/20261213-ecb-set-to-close-tumultuous-year-with-third-rate-hike",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    },
+    {
+      "id": "cnbc_europe_energy",
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    },
+    {
+      "id": "reuters_canada_india",
+      "name": "Reuters via Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/canada-clinches-india-trade-deal-010531918.html",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    },
+    {
+      "id": "ap_canada_india",
+      "name": "Associated Press via PBS",
+      "url": "https://www.pbs.org/newshour/world/canada-and-india-conclude-trade-talks-to-cut-or-eliminate-tariffs-on-over-95-of-trade-carney-says",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    },
+    {
+      "id": "reuters_vietnam",
+      "name": "Reuters via Investing.com",
+      "url": "https://www.investing.com/news/world-news/vietnam-to-cut-tariffs-on-us-industrial-goods-to-zero-us-trade-chief-says-5084018",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    },
+    {
+      "id": "aju_kospi",
+      "name": "Aju Press",
+      "url": "https://www.ajupress.com/view/20261213114303136",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    },
+    {
+      "id": "aju_korea_tax",
+      "name": "Aju Press",
+      "url": "https://www.ajupress.com/view/20261213131407169",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    },
+    {
+      "id": "aju_korea_wealth",
+      "name": "Aju Press",
+      "url": "https://www.ajupress.com/view/20261213095221053",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    },
+    {
+      "id": "tbs_bangladesh",
+      "name": "The Business Standard",
+      "url": "https://www.tbsnews.net/economy/banking-energy-revenue-mobilisation-top-bangladeshs-challenges-nobel-laureate-kremer-1630961",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    },
+    {
+      "id": "bloomberg_leveraged_etf",
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    },
+    {
+      "id": "reuters_kashkari",
+      "name": "Reuters via MarketScreener",
+      "url": "https://ca.marketscreener.com/news/fed-s-kashkari-says-he-is-not-seeing-signs-ai-industry-is-a-bubble-ce7850d9da8dff2d",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    },
+    {
+      "id": "cnbc_astrazeneca",
+      "name": "CNBC (FT report)",
+      "url": "https://www.cnbc.com/2026/12/13/astrazeneca-nears-deal-to-buy-obesity-drugmaker-for-10-billion-ft.html",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    },
+    {
+      "id": "aju_g20",
+      "name": "Aju Press",
+      "url": "https://www.ajupress.com/view/20261213145513266",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    },
+    {
+      "id": "bloomberg_india_market",
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/india-s-814-billion-comeback-faces-a-test-beyond-ai-in-2027",
+      "kind": "media",
+      "checked_at": "2026-12-13T18:58:05+02:00"
+    }
+  ],
+  "editor_note": "מהדורת 13.12.2026. המחקר התמקד בפרסומים מהחלון האחרון ובידיעות מאוחרות משמעותיות. פורסמו 14 כתבות ו-5 מבזקים לאחר סינון לפי חשיבות ואיכות; לא מולאה מכסת המבזקים באופן מלאכותי. אין snapshot שוק: יום ראשון, והמקורות שנבדקו לא סיפקו סדרת נתונים אחידה עם חותמת זמן. פריטי ה-ECB, אלביט-גרמניה והסכם ארה״ב-וייטנאם מתארים ציפיות או תוכניות שטרם הושלמו. פרטי Reuters נקראו דרך סינדיקציה נגישה; לא נעשה ניסיון לעקוף חסימות. אין להציג את תוכנית החלל כמענקים שכבר חולקו, את הסכם קנדה-הודו כהסכם שנכנס לתוקף, או את רכישת Rhythm כעסקה חתומה."
+}
