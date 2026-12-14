@@ -2,6 +2,14 @@
   "schema_version": "1.0",
   "editions": [
     {
+      "date": "2026-12-14",
+      "title": "הון | מהדורת הכלכלה",
+      "url": "data/editions/2026-12-14.json",
+      "featured_story_id": "israel-goods-trade-november",
+      "story_count": 14,
+      "brief_count": 8
+    },
+    {
       "date": "2026-12-13",
       "title": "הון | מהדורת הכלכלה",
       "url": "data/editions/2026-12-13.json",
