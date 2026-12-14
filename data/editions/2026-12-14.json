@@ -1,0 +1,598 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-14",
+  "updated_at": "2026-12-14T08:46:50+02:00",
+  "status": "published",
+  "title": "הון | מהדורת הכלכלה",
+  "subtitle": "ההתפתחויות הכלכליות החשובות בישראל ובעולם",
+  "featured_story_id": "israel-goods-trade-november",
+  "stories": [
+    {
+      "id": "israel-goods-trade-november",
+      "title": "הגירעון בסחר הסחורות של ישראל התרחב ל-20.7 מיליארד שקל בנובמבר",
+      "category": "ישראל",
+      "type": "news",
+      "importance": 5,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "יצוא הסחורות של ישראל הסתכם בנובמבר ב-19.7 מיליארד שקל, לעומת יבוא של 40.4 מיליארד שקל. כך עולה מנתוני הלמ״ס שפורסמו אתמול; הגירעון בסחר הסחורות הגיע ל-20.7 מיליארד שקל."
+        },
+        {
+          "type": "paragraph",
+          "text": "הנתונים מתייחסים לסחורות בלבד ואינם כוללים יצוא ויבוא שירותים, ובהם שירותי תוכנה, או רכיבים מסוימים של סחר ביטחוני. לכן אין לראות בגירעון הזה את מלוא מאזן הסחר של המשק."
+        }
+      ],
+      "source_ids": [
+        "cbs_trade"
+      ],
+      "significance": "הנתון מצביע על פער גדול בין יבוא ליצוא סחורות, אך אינו משקף לבדו את מאזן הסחר הכולל."
+    },
+    {
+      "id": "tel-aviv-market-week-open",
+      "title": "הבורסה בתל אביב פותחת שבוע על רקע עליות באסיה והמתנה למדד המחירים",
+      "category": "שווקים",
+      "type": "market",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "שבוע המסחר בתל אביב נפתח על רקע עליות בבורסות אסיה ועליות מתונות בחוזים על המדדים בניו יורק. לפי כלכליסט, המשקיעים המקומיים עוקבים גם אחר מחירי הנפט ופערי הארביטראז׳ במניות הדואליות."
+        },
+        {
+          "type": "paragraph",
+          "text": "מדד המחירים לצרכן בישראל לנובמבר צפוי להתפרסם מחר לאחר נעילת המסחר. זהו נתון מרכזי לקראת הערכת מסלול הריבית של בנק ישראל, אך בשעת פרסום המהדורה הנתון טרם פורסם. מדובר בתמונת פתיחה מוקדמת ולא בסיכום נעילה."
+        }
+      ],
+      "source_ids": [
+        "calcalist_market",
+        "cbs_calendar"
+      ],
+      "significance": "נתוני האינפלציה שיתפרסמו מחר עשויים לשנות את ציפיות השוק לריבית ולתשואות האג״ח."
+    },
+    {
+      "id": "central-banks-week",
+      "title": "שלושה בנקים מרכזיים צפויים להעלות ריבית השבוע; המסר להמשך חשוב לא פחות",
+      "category": "שווקים",
+      "type": "analysis",
+      "importance": 5,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "הבנק המרכזי האירופי, הבנק המרכזי של יפן והבנק המרכזי של אנגליה צפויים לדון השבוע בהעלאת ריבית של רבע נקודת אחוז, לפי Reuters. בשוודיה ובנורווגיה הציפייה היא להותרת הריבית ללא שינוי."
+        },
+        {
+          "type": "paragraph",
+          "text": "ביפן השווקים מתמחרים העלאה לרמה של 1.5%, לאחר שסקר Tankan הצביע על שיפור בסנטימנט היצרני לרמה הגבוהה ביותר זה 35 שנה. באירופה ההחלטה נחשבת צפויה יחסית, ולכן תשומת הלב תופנה לדברי כריסטין לגארד ולרמזים לגבי נקודת השיא של מחזור ההידוק."
+        },
+        {
+          "type": "paragraph",
+          "text": "החלטות הריבית אינן אחידות: באירופה וביפן פועלים לחצים שונים על האינפלציה, הצמיחה ושערי החליפין. גם אם ההעלאות יתממשו, אין בכך התחייבות להמשך מסלול זהה ב-2027."
+        }
+      ],
+      "source_ids": [
+        "reuters_central_banks"
+      ],
+      "significance": "השווקים ינסו להבין אם העלאות הריבית הן מהלך אחרון במחזור או תחילתו של הידוק ממושך יותר."
+    },
+    {
+      "id": "asia-markets-rebound",
+      "title": "הבורסות באסיה התאוששו לאחר שוול סטריט עצרה את גל הירידות",
+      "category": "שווקים",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "מדדי המניות באסיה עלו הבוקר לאחר שוול סטריט סיימה את השבוע בתנודתיות מתונה יותר. ניקיי בטוקיו עלה ב-2.1% לרמה של 58,771.65 נקודות, הקוספי בדרום קוריאה הוסיף 1.9%, ומדד טאיוואן עלה ב-1.2%, לפי AP."
+        },
+        {
+          "type": "paragraph",
+          "text": "סקר Tankan הרבעוני של הבנק המרכזי היפני הצביע על שיפור בסנטימנט העסקי בקרב יצרנים. במקביל, מניות הקשורות לבינה מלאכותית הפסיקו לרדת בחדות בסוף השבוע, אך המשקיעים עדיין ממתינים לדוחות Oracle ו-Micron ולדיון האמריקאי על יצוא שבבים לסין."
+        },
+        {
+          "type": "paragraph",
+          "text": "מדובר בעליות של בוקר המסחר באסיה, ולא באיתות מוכח שהלחץ על מניות הטכנולוגיה הסתיים."
+        }
+      ],
+      "source_ids": [
+        "ap_asia_markets",
+        "reuters_central_banks"
+      ],
+      "significance": "ההתאוששות מדגישה עד כמה מדדי אסיה רגישים למניות שבבים ולציפיות סביב השקעות AI."
+    },
+    {
+      "id": "dollar-central-bank-week",
+      "title": "הדולר נותר סמוך לשיא של 21 חודשים לקראת גל החלטות ריבית",
+      "category": "שווקים",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "הדולר נסחר סמוך לשיא של 21 חודשים מול סל המטבעות, על רקע ביקוש לנכסים שנתפסים בטוחים וציפיות לכך שהפדרל ריזרב ישמור על קו ניצי. מדד הדולר עמד על 105.50 לאחר שבעה שבועות רצופים של התחזקות, לפי Reuters."
+        },
+        {
+          "type": "paragraph",
+          "text": "האירו נותר סמוך לשפל של יותר מ-20 חודשים והליש״ט קרובה לרמתה החלשה ביותר זה יותר משנה. הין נסחר סביב 161.4 ין לדולר, רמה שמחזירה לשוק את החשש מהתערבות יפנית. החלטות הריבית באירופה, בבריטניה וביפן עשויות לשנות את פערי התשואות ואת כיווני המטבעות."
+        },
+        {
+          "type": "paragraph",
+          "text": "נתוני השערים הם תמונת מצב של יום המסחר ואינם תחזית. פערי ריבית הם רק אחד הגורמים המשפיעים על המטבעות."
+        }
+      ],
+      "source_ids": [
+        "reuters_dollar"
+      ],
+      "significance": "פערי הריבית והביקוש לנכסי מקלט עומדים במרכז תנועת המטבעות לקראת החלטות הבנקים המרכזיים."
+    },
+    {
+      "id": "china-eu-trade-friction",
+      "title": "שי מזהיר את אירופה מפני הפיכת גיוון הסחר לניתוק מסין",
+      "category": "עולם",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "נשיא סין שי ג׳ינפינג אמר למנהיגי האיחוד האירופי כי מדיניות גיוון שרשראות האספקה של אירופה אינה צריכה להפוך להדרה של סין. הדברים נאמרו בפגישתו עם נשיא המועצה האירופית אנטוניו קושטה ונשיאת הנציבות אורסולה פון דר ליין במיאמי, לקראת פסגת G20."
+        },
+        {
+          "type": "paragraph",
+          "text": "לפי Reuters, לסין עודף סחר מול האיחוד האירופי של יותר ממיליארד אירו ביום, והפער המסחרי הוא אחד ממוקדי המחלוקת. בהודעת האיחוד נאמר כי שותפות מאוזנת יותר חיונית לעוצמת היחסים בטווח הארוך. הפגישה לא הניבה הודעה על פתרון למחלוקות."
+        }
+      ],
+      "source_ids": [
+        "reuters_xi_eu"
+      ],
+      "significance": "הוויכוח ממחיש את המתח בין ביטחון שרשראות אספקה לבין העלות הכלכלית של התרחקות משוק סיני."
+    },
+    {
+      "id": "bp-north-sea-sale",
+      "title": "BP מוכרת את פעילותה בים הצפוני ל-Serica בעסקה של עד 3.6 מיליארד דולר",
+      "category": "אנרגיה",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "BP הסכימה למכור ל-Serica Energy את פעילותה בים הצפוני הבריטי בעסקה ששווייה עשוי להגיע ל-3.6 מיליארד דולר. התמורה כוללת כ-2.45 מיליארד דולר בתשלום בסיסי ועד 1.15 מיליארד דולר נוספים, שתלויים בתפוקה ובאבני דרך בפרויקטים."
+        },
+        {
+          "type": "paragraph",
+          "text": "העסקה כוללת ארבעה נכסי הפקה, ובהם מתחם ETAP ונכסי Glen Lyon, Clair ו-Clair Ridge. לפי BP, גם התחייבויות הפירוק יעברו לרוכשת. השלמת העסקה צפויה עד סוף 2027, בכפוף לאישורים."
+        },
+        {
+          "type": "paragraph",
+          "text": "המכירה משתלבת במהלך של BP לצמצום תיק הנכסים והתמקדות בפעילויות שהיא רואה כבעלות תשואה טובה יותר. היא מעבירה לידי Serica פעילות משמעותית ומחויבויות סביבתיות ותפעוליות ארוכות טווח."
+        }
+      ],
+      "source_ids": [
+        "bp_release",
+        "reuters_bp_sale"
+      ],
+      "significance": "העסקה מדגימה שינוי בהקצאת ההון של חברות אנרגיה ותיקות לצד העברת אחריות לנכסי הפקה בוגרים."
+    },
+    {
+      "id": "baker-hughes-expro-deal",
+      "title": "Baker Hughes תמכור את פעילות מערכות הלחץ ל-Expro ב-3.5 מיליארד דולר",
+      "category": "חברות",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Baker Hughes הסכימה למכור ל-Expro את חטיבת Subsea & Surface Pressure Systems בעסקה המוערכת ב-3.5 מיליארד דולר. התמורה כוללת כ-1.925 מיליארד דולר במזומן, מניות בכורה ומניות רגילות, ובסיום העסקה תחזיק Baker Hughes בכ-47% מהחברה הממוזגת."
+        },
+        {
+          "type": "paragraph",
+          "text": "Expro מעריכה כי המיזוג יאפשר חיסכון שנתי של כ-150 מיליון דולר. לפי אומדני 2026 שהציגו החברות, הכנסות הגוף הממוזג עשויות להגיע לכ-4.4 מיליארד דולר וה-EBITDA המתואם לכ-835 מיליון דולר. השלמת העסקה צפויה במחצית השנייה של 2027."
+        },
+        {
+          "type": "paragraph",
+          "text": "Baker Hughes ציינה כי התמורה במזומן תסייע לה להתקדם ליעד מינוף של פי 1.5 או פחות עד המחצית השנייה של 2028. תחזיות הסינרגיות הן הערכות החברות, לא תוצאות שכבר הושגו."
+        }
+      ],
+      "source_ids": [
+        "reuters_baker_hughes"
+      ],
+      "significance": "העסקה משלבת מימוש נכס, שמירה על חשיפה להצלחתו העתידית וצמצום חוב."
+    },
+    {
+      "id": "rio-tinto-capital-release",
+      "title": "Rio Tinto מתכננת לשחרר 12 מיליארד דולר באמצעות מכירת נכסים ומימוש תשתיות",
+      "category": "חברות",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "ענקית הכרייה Rio Tinto הודיעה על תוכנית לשחרר כ-12 מיליארד דולר מההון המושקע שלה. המהלך כולל מכירת אחזקה בעסקי הבורטים, שתי עסקאות למימוש ערך מנכסי תשתית והתקדמות בעסקת תמלוגי הכסף עם Franco-Nevada."
+        },
+        {
+          "type": "paragraph",
+          "text": "חלק מהמהלכים כבר הוכרזו בעבר, ולכן הסכום הכולל מתאר תוכנית לשחרור הון ולא תזרים מזומנים שכבר התקבל. החברה לא הציגה בהודעה את כל פרטי העסקאות ואת לוחות הזמנים להשלמתן."
+        },
+        {
+          "type": "paragraph",
+          "text": "בחברות כרייה עתירות הון, מימוש תשתיות ואחזקות עשוי לאפשר מימון השקעות חדשות, הפחתת חוב או החזרת הון לבעלי מניות. ההשפעה תלויה במחירי המכירה ובתנאי העסקאות."
+        }
+      ],
+      "source_ids": [
+        "reuters_rio_tinto"
+      ],
+      "significance": "המשקיעים יעקבו אחר הפער בין יעד מימוש ההון לבין הסכומים שיתקבלו בפועל."
+    },
+    {
+      "id": "india-volkswagen-tax-court",
+      "title": "בית המשפט בהודו דחה את ערעור פולקסווגן על דרישת מס של 1.2 מיליארד דולר",
+      "category": "עולם",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "בית המשפט הגבוה בבומביי דחה את עתירת פולקסווגן נגד דרישת מס בהיקף 1.2 מיליארד דולר, הנוגעת לטענה כי החברה הציגה יבוא של רכיבי רכב באופן שהפחית את המכס ששולם. זו ההכרעה המשמעותית הראשונה במחלוקת מול רשויות המס ההודיות."
+        },
+        {
+          "type": "paragraph",
+          "text": "בית המשפט קבע שעל רשויות המס להמשיך בהליך בהתאם לכללים, והעניק לחברה שישה שבועות להגיב. ההחלטה אינה פסק דין סופי הקובע את חבות המס, אך היא מקשה על ניסיונה לבטל את הדרישה בשלב זה."
+        },
+        {
+          "type": "paragraph",
+          "text": "המקרה מדגיש את הסיכון הרגולטורי והמשפטי שחברות רב-לאומיות נוטלות בשווקים שבהם סיווג יבוא ומיסוי רכיבים שנויים במחלוקת."
+        }
+      ],
+      "source_ids": [
+        "reuters_vw_india"
+      ],
+      "significance": "ההליך עשוי להשפיע על הערכת הסיכון של יצרניות זרות המשקיעות בייצור ובהרכבה בהודו."
+    },
+    {
+      "id": "kenya-abc-bank-receivership",
+      "title": "הבנק המרכזי של קניה העביר את ABC Bank לכינוס נכסים למשך שנה",
+      "category": "עולם",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "הבנק המרכזי של קניה העביר את African Banking Corporation, המוכר כ-ABC Bank, לכינוס נכסים למשך 12 חודשים ומינה את התאגיד לביטוח פיקדונות במדינה לנהל את פעילותו. המהלך נכנס לתוקף היום."
+        },
+        {
+          "type": "paragraph",
+          "text": "הרגולטור מסר כי הבנק לא הצליח לעמוד בהתחייבויותיו במהלך העסקים הרגיל מאז 11 בדצמבר, לאחר לחץ נזילות שהחל בסוף נובמבר. ניסיונות הבנק, בעלי מניותיו ומשקיעים אסטרטגיים להזרים נזילות לא הצליחו לייצב את מצבו."
+        },
+        {
+          "type": "paragraph",
+          "text": "הבנק המרכזי הדגיש כי הוא רואה במערכת הבנקאית הרחבה מערכת עמידה וכי הוא מוכן לתמוך בה במידת הצורך. בשלב זה לא נמסרו פרטים מלאים על היקף החשיפה של מפקידים ונושים."
+        }
+      ],
+      "source_ids": [
+        "reuters_kenya_bank"
+      ],
+      "significance": "האירוע מדגיש את חשיבות ניהול הנזילות והפיקוח גם במערכת בנקאית שנחשבת יציבה יחסית."
+    },
+    {
+      "id": "us-bank-capital-rules",
+      "title": "הרגולטורים בארה״ב השלימו שינוי בכללי ההון לבנקים; דרישות ההון צפויות לרדת",
+      "category": "עולם",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "הפדרל ריזרב, התאגיד הפדרלי לביטוח פיקדונות ומשרד מבקר המטבע בארה״ב פרסמו כללים סופיים לעדכון מסגרת ההון הרגולטורית של הבנקים. לפי הרגולטורים, השינויים נועדו להפוך את חישוב הסיכונים לרגיש יותר ולפשט חלק מדרישות Basel III."
+        },
+        {
+          "type": "paragraph",
+          "text": "הרשויות צופות כי דרישות ההון יפחתו במידה מתונה בבנקים הגדולים ובמידה בינונית בבנקים קטנים יותר. בנקים עם נכסים של 100 מיליארד דולר ומעלה יידרשו לשקלל בהון הרגולטורי רווחים והפסדים לא ממומשים בניירות ערך מסוימים, בכפוף לתקופת מעבר."
+        },
+        {
+          "type": "paragraph",
+          "text": "הכללים ייכנסו לתוקף ב-1 בינואר 2028. השינוי עשוי להקל על עלויות ההון והאשראי, אך גם מעורר דיון בשאלה אם הפחתת דרישות ההון מצמצמת כריות ביטחון."
+        }
+      ],
+      "source_ids": [
+        "occ_final_capital"
+      ],
+      "significance": "הכללים משנים את האיזון בין עידוד אשראי לבין שמירה על כריות הון במערכת הבנקאית."
+    },
+    {
+      "id": "wto-trade-barometer",
+      "title": "מדד הסחר של WTO מצביע על המשך צמיחה בסחר העולמי ברבעון הרביעי",
+      "category": "עולם",
+      "type": "analysis",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "מדד סחר הסחורות של ארגון הסחר העולמי עלה ל-103.2, מעל רמת הבסיס 100, ומצביע על כך שנפח הסחר העולמי צפוי להישאר עמיד ברבעון הרביעי של 2026. המדד פורסם ב-11 בדצמבר."
+        },
+        {
+          "type": "paragraph",
+          "text": "רמת המדד נתמכת בעלייה בהזמנות יצוא, בהתאוששות בהובלה במכולות ובביקוש לרכיבים אלקטרוניים הקשורים להשקעות בבינה מלאכותית. מדד המכולות עמד על 104.0 ומדד הרכיבים האלקטרוניים על 103.3. מנגד, מדד הזמנות היצוא נותר מעל המגמה אך נחלש מאז יולי."
+        },
+        {
+          "type": "paragraph",
+          "text": "זהו מדד מוביל ולא נתון סופי של היקף הסחר. WTO מציינת כי הביקוש למוצרים התומכים בתשתיות AI מסייע לקזז חלק מהלחצים הגיאופוליטיים."
+        }
+      ],
+      "source_ids": [
+        "wto_trade_barometer"
+      ],
+      "significance": "השקעות ב-AI תומכות לא רק בענף הטכנולוגיה אלא גם בשרשראות אספקה ובסחר בסחורות."
+    },
+    {
+      "id": "vietnam-us-g20-deals",
+      "title": "וייטנאם מציגה עסקאות תעופה ותשתיות אמריקאיות לקראת חתימת הסכם סחר",
+      "category": "עולם",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "וייטנאם הודיעה על עסקאות לרכישת מטוסי Boeing ועל אישור לקידום מגדל ממותג טראמפ בהאנוי, במקביל להתקדמות בשיחות הסחר עם ארה״ב. לפי Reuters, הצדדים הודיעו כי הסכם הסחר ייחתם במהלך השבוע, אך לא ברור אם מדובר בהסכם סופי או במסגרת ראשונית."
+        },
+        {
+          "type": "paragraph",
+          "text": "Sun PhuQuoc Airways הזמינה עד 20 מטוסי Boeing 777-9, ו-Vietnam Airlines הסכימה לחכור 19 מטוסי 737 MAX 8 בהיקף של כ-3.3 מיליארד דולר. וייטנאם גם אישרה מגדל בן 86 קומות שהשקעתו מוערכת בכ-900 מיליון דולר; הבנייה צפויה להתחיל בשנה הבאה."
+        },
+        {
+          "type": "paragraph",
+          "text": "המהלכים מתקיימים על רקע עודף הסחר הגדול של וייטנאם מול ארה״ב והאיום האמריקאי במכסים גבוהים יותר אם לא יושג הסכם. היקף המכס הסופי שיוטל על מוצרים וייטנאמיים עדיין אינו ברור."
+        }
+      ],
+      "source_ids": [
+        "reuters_vietnam_boeing",
+        "reuters_vietnam_trade"
+      ],
+      "significance": "העסקאות ממחישות כיצד מדינות מנסות לאזן יחסי סחר באמצעות רכש, השקעות והתחייבויות מסחריות."
+    }
+  ],
+  "briefs": [
+    {
+      "id": "brief-zafran-funding",
+      "title": "Zafran Security מגייסת לפי שווי של כמיליארד דולר",
+      "summary": "לפי דיווח גלובס, חברת הסייבר הישראלית בוחנת גיוס של 100–130 מיליון דולר. מדובר בשיחות גיוס שדווחו ממקורות, ולא בסבב שהושלם.",
+      "category": "טכנולוגיה",
+      "source_ids": [
+        "globes_zafran"
+      ]
+    },
+    {
+      "id": "brief-haleon-ceo",
+      "title": "Haleon בוחנת החלפת מנכ״ל על רקע האטה בצמיחה",
+      "summary": "לפי Financial Times שצוטט ב-Reuters, יו״ר החברה בוחן מועמדים פנימיים וחיצוניים לקראת 2027. החברה לא הגיבה לדיווח.",
+      "category": "חברות",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/haleon-explores-replacing-ceo-brian-mcnamara-ft-reports-2026-12-14/",
+      "source_ids": [
+        "reuters_haleon"
+      ]
+    },
+    {
+      "id": "brief-bp-socar",
+      "title": "BP ו-SOCAR חתמו על הסכמות לנכסי גז בארה״ב",
+      "summary": "ההסכמות כוללות רכישת אחזקה לא-מפעילה בפיתוח גז בלואיזיאנה ומסגרת לבחינת נכסים נוספים בטקסס. לא פורסמו תנאים כספיים.",
+      "category": "אנרגיה",
+      "url": "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/",
+      "source_ids": [
+        "reuters_bp_socar"
+      ]
+    },
+    {
+      "id": "brief-israel-cpi",
+      "title": "מדד המחירים בישראל לנובמבר יתפרסם מחר",
+      "summary": "לפי לוח הפרסומים של הלמ״ס, מדד המחירים לצרכן לנובמבר יפורסם ב-15 בדצמבר. במקביל צפויים להתפרסם נתוני משרות פנויות ומחירי דירות.",
+      "category": "ישראל",
+      "url": "https://www.cbs.gov.il/en/Pages/Release-Calendar.aspx",
+      "source_ids": [
+        "cbs_calendar"
+      ]
+    },
+    {
+      "id": "brief-retail-sales-israel",
+      "title": "פדיון רשתות השיווק עלה ב-1.7% באוגוסט–אוקטובר",
+      "summary": "נתוני המגמה של הלמ״ס מצביעים על עלייה של 1.7% במחירים קבועים בסך פדיון רשתות השיווק, לאחר עלייה של 5.8% בשלושת החודשים הקודמים.",
+      "category": "צרכנות",
+      "url": "https://www.cbs.gov.il/he/Pages/search/PressReleases.aspx",
+      "source_ids": [
+        "cbs_retail"
+      ]
+    },
+    {
+      "id": "brief-oil-rebound",
+      "title": "מחירי הנפט התאוששו לאחר ירידה שבועית חדה",
+      "summary": "Brent ירד בשבוע שעבר לשפל של ארבעה חודשים ובהמשך התאושש במסחר המוקדם. AP דיווחה על מחיר של 83.62 דולר לחבית בבוקר יום שני; זהו נתון תוך-יומי.",
+      "category": "אנרגיה",
+      "url": "https://apnews.com/article/stocks-markets-rates-ai-oil-12f8d875dd55c856d37575647ac9437c",
+      "source_ids": [
+        "ap_asia_markets"
+      ]
+    },
+    {
+      "id": "brief-oracle-micron",
+      "title": "דוחות Oracle ו-Micron יעמדו במבחן ציפיות ההשקעה ב-AI",
+      "summary": "הדוחות הצפויים השבוע יהיו מבחן ליכולת של חברות תשתיות ושבבים לתרגם את ההשקעות בבינה מלאכותית להכנסות ולתזרים.",
+      "category": "טכנולוגיה",
+      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-14/",
+      "source_ids": [
+        "reuters_central_banks"
+      ]
+    },
+    {
+      "id": "brief-g20-agenda",
+      "title": "פסגת G20 במיאמי תעסוק גם בסחר ובסיכוני AI",
+      "summary": "לפי Reuters, מנהיגים צפויים לדון בהארכת הפסקת האש המסחרית בין ארה״ב לסין, במכסים ובסיכוני מתקפות סייבר שמסתייעות בבינה מלאכותית.",
+      "category": "עולם",
+      "url": "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/",
+      "source_ids": [
+        "reuters_g20"
+      ]
+    }
+  ],
+  "watchlist": [
+    "14 בדצמבר: פסגת G20 במיאמי והצהרות על הסכמי סחר בין ארה״ב, וייטנאם וסין.",
+    "15 בדצמבר: מדד המחירים לצרכן בישראל לנובמבר; נתוני משרות פנויות ומחירי דירות.",
+    "15–18 בדצמבר: דוחות Oracle ו-Micron ודיון בקונגרס האמריקאי על פיקוח יצוא שבבים.",
+    "17 בדצמבר: החלטות הריבית של הבנק המרכזי האירופי ושל הבנק המרכזי של אנגליה.",
+    "18 בדצמבר: החלטת הריבית של הבנק המרכזי של יפן."
+  ],
+  "source_registry": [
+    {
+      "id": "cbs_trade",
+      "name": "הלשכה המרכזית לסטטיסטיקה",
+      "url": "https://www.cbs.gov.il/he/Pages/search/PressReleases.aspx",
+      "kind": "primary",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "calcalist_market",
+      "name": "כלכליסט",
+      "url": "https://www.calcalist.co.il/market/article/lbattkhzl",
+      "kind": "media",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "cbs_calendar",
+      "name": "הלשכה המרכזית לסטטיסטיקה – לוח פרסומים",
+      "url": "https://www.cbs.gov.il/en/Pages/Release-Calendar.aspx",
+      "kind": "primary",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "reuters_central_banks",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-view-europe-2026-12-14/",
+      "kind": "media",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "ap_asia_markets",
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/stocks-markets-rates-ai-oil-12f8d875dd55c856d37575647ac9437c",
+      "kind": "media",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "reuters_dollar",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/africa/dollar-firms-traders-await-slew-key-central-bank-decisions-2026-12-14/",
+      "kind": "media",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "reuters_xi_eu",
+      "name": "Reuters",
+      "url": "https://www.investing.com/news/economic-indicators/chinas-xi-says-eus-trade-diversification-push-should-not-mean-excluding-china-5084244",
+      "kind": "media",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "bp_release",
+      "name": "BP",
+      "url": "https://www.bp.com/press-and-publications/press-releases/bp-agrees-sale-of-north-sea-business-to-serica-energy",
+      "kind": "primary",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "reuters_bp_sale",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/bp-nearing-deal-sell-its-north-sea-operations-serica-energy-sky-news-reports-2026-12-13/",
+      "kind": "media",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "reuters_baker_hughes",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/baker-hughes-sell-pressure-systems-business-expro-35-billion-deal-2026-12-14/",
+      "kind": "media",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "reuters_rio_tinto",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/rio-tinto-announces-plans-unlock-12-billion-capital-2026-12-14/",
+      "kind": "media",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "reuters_vw_india",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/china/india-court-dismisses-volkswagen-appeal-against-12-billion-tax-demand-2026-12-14/",
+      "kind": "media",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "reuters_kenya_bank",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/africa/kenyas-abc-bank-placed-receivership-12-months-2026-12-14/",
+      "kind": "media",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "occ_final_capital",
+      "name": "OCC, Federal Reserve and FDIC",
+      "url": "https://occ.treas.gov/news-issuances/news-releases/2026/nr-ia-2026-112.html",
+      "kind": "primary",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "wto_trade_barometer",
+      "name": "World Trade Organization",
+      "url": "https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm",
+      "kind": "primary",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "reuters_vietnam_boeing",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/vietnam-announces-boeing-deals-approval-trump-tower-ahead-us-trade-agreement-2026-12-14/",
+      "kind": "media",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "reuters_vietnam_trade",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/vietnam-cut-tariffs-us-industrial-goods-zero-us-trade-chief-says-2026-12-13/",
+      "kind": "media",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "globes_zafran",
+      "name": "גלובס",
+      "url": "https://en.globes.co.il/en/news/",
+      "kind": "media",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "reuters_haleon",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/haleon-explores-replacing-ceo-brian-mcnamara-ft-reports-2026-12-14/",
+      "kind": "media",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "reuters_bp_socar",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/litigation/bps-us-shale-unit-reaches-agreement-with-socar-natural-gas-assets-2026-12-13/",
+      "kind": "media",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "cbs_retail",
+      "name": "הלשכה המרכזית לסטטיסטיקה",
+      "url": "https://www.cbs.gov.il/he/Pages/search/PressReleases.aspx",
+      "kind": "primary",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    },
+    {
+      "id": "reuters_g20",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/",
+      "kind": "media",
+      "checked_at": "2026-12-14T08:46:50+02:00"
+    }
+  ],
+  "editor_note": "מהדורת 14.12.2026, נכון ל-08:46 שעון ישראל. נכללו 14 כתבות ו-8 מבזקים לאחר סינון; לא הושלמה מכסת המבזקים בכוח. נתוני הסחר הישראלי הם נתוני סחורות בלבד ואינם כוללים שירותים. נתוני השוק בתל אביב הם תמונת פתיחה מוקדמת ולא שערי נעילה. חלק מהכתבות נשענות על דיווח יחיד; הדבר מצוין בגוף הטקסט או בהבחנה בין דיווח, תחזית והודעה רשמית. נתוני WTO, BP והרגולטורים האמריקאיים נלקחו ממקורות ראשוניים. אין market_snapshot נפרד משום שלא נאסף סט מלא של ערכים עם זמן אחיד. לא נעקפו חסימות או paywalls."
+}
