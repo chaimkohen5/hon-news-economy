@@ -2,6 +2,14 @@
   "schema_version": "1.0",
   "editions": [
     {
+      "date": "2026-12-15",
+      "title": "הון | מהדורת הכלכלה",
+      "url": "data/editions/2026-12-15.json",
+      "featured_story_id": "china-november-economy",
+      "story_count": 14,
+      "brief_count": 10
+    },
+    {
       "date": "2026-12-14",
       "title": "הון | מהדורת הכלכלה",
       "url": "data/editions/2026-12-14.json",
