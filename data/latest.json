@@ -352,11 +352,11 @@
       ]
     },
     {
-      "id": "brief-india-us-trade",
-      "title": "ארה״ב והודו הציגו התקדמות להסכם סחר ביניים",
-      "summary": "המסמך שנחתם בפסגת G20 מציין התקדמות משמעותית במגעים, אך אין מדובר עדיין בהסכם סופי.",
+      "id": "brief-india-exporters",
+      "title": "יצואניות הודיות זינקו לאחר הסכם הסחר עם ארה״ב",
+      "summary": "מניות יצואניות הודיות עלו לאחר חתימת מסמך הסחר עם ארה״ב; לפי Reuters, התועלת האפשרית בולטת בענפי הטקסטיל, ההלבשה, העור, ההנעלה והרכיבים לרכב.",
       "category": "סחר",
-      "url": "https://www.reuters.com/world/",
+      "url": "https://www.reuters.com/world/india/india-exporter-shares-gain-after-us-india-trade-deal-2026-12-15/",
       "source_ids": [
         "reuters_india_trade"
       ]
@@ -369,16 +369,6 @@
       "url": "https://www.gov.uk/government/news/made-in-derby-nuclear-reactors-get-600-million-boost--2",
       "source_ids": [
         "uk_mod_rolls"
-      ]
-    },
-    {
-      "id": "brief-korea-m2",
-      "title": "היצע הכסף בדרום קוריאה עלה ב-0.1% באוקטובר",
-      "summary": "נתוני הבנק המרכזי שפורסמו היום מצביעים על עלייה חודשית מתונה ב-M2 המתואם עונתית.",
-      "category": "מאקרו",
-      "url": "https://www.bok.or.kr/eng/main/main.do",
-      "source_ids": [
-        "bok_monetary"
       ]
     },
     {
@@ -521,50 +511,43 @@
     {
       "id": "reuters_oil",
       "name": "Reuters",
-      "url": "https://www.globalbankingandfinance.com/author/reuters/",
+      "url": "https://www.investing.com/news/commodities-news/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output-5086101",
       "kind": "media",
       "checked_at": "2026-12-15T08:21:39+02:00"
     },
     {
       "id": "reuters_apple",
       "name": "Reuters",
-      "url": "https://www.globalbankingandfinance.com/author/reuters/",
+      "url": "https://www.marketscreener.com/news/apple-delays-some-ai-smartwatch-features-over-privacy-concerns-bloomberg-news-reports-ce7850dedd80f327",
       "kind": "media",
       "checked_at": "2026-12-15T08:21:39+02:00"
     },
     {
       "id": "reuters_nokia",
       "name": "Reuters",
-      "url": "https://www.globalbankingandfinance.com/author/reuters/",
+      "url": "https://live.euronext.com/en/financial-news/nokia-cuts-205-jobs-finland",
       "kind": "media",
       "checked_at": "2026-12-15T08:21:39+02:00"
     },
     {
       "id": "reuters_eu_sanctions",
       "name": "Reuters",
-      "url": "https://www.globalbankingandfinance.com/author/reuters/",
+      "url": "https://www.reuters.com/business/aerospace-defense/eu-states-agree-new-sanctions-against-russia-target-moscows-answer-starlink-2026-12-14/",
       "kind": "media",
       "checked_at": "2026-12-15T08:21:39+02:00"
     },
     {
       "id": "reuters_nscale",
       "name": "Reuters",
-      "url": "https://www.globalbankingandfinance.com/author/reuters/",
+      "url": "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/",
       "kind": "media",
       "checked_at": "2026-12-15T08:21:39+02:00"
     },
     {
       "id": "reuters_india_trade",
       "name": "Reuters",
-      "url": "https://www.reuters.com/world/",
+      "url": "https://www.reuters.com/world/india/india-exporter-shares-gain-after-us-india-trade-deal-2026-12-15/",
       "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
-    },
-    {
-      "id": "bok_monetary",
-      "name": "Bank of Korea",
-      "url": "https://www.bok.or.kr/eng/main/main.do",
-      "kind": "primary",
       "checked_at": "2026-12-15T08:21:39+02:00"
     },
     {
