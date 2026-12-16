@@ -1,146 +1,110 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-15",
-  "updated_at": "2026-12-15T08:21:39+02:00",
+  "date": "2026-12-16",
+  "updated_at": "2026-12-16T08:21:36+02:00",
   "status": "published",
   "title": "הון | מהדורת הכלכלה",
   "subtitle": "ההתפתחויות הכלכליות החשובות בישראל ובעולם",
-  "featured_story_id": "china-november-economy",
+  "featured_story_id": "israel-cpi",
   "stories": [
     {
-      "id": "israel-study-fund-loans",
-      "title": "ההלוואות מקרנות ההשתלמות זינקו ב-22% בתוך שנה",
+      "id": "israel-cpi",
+      "title": "האינפלציה בישראל עלתה ל-1.4%, אך המדד ירד ב-0.2% בנובמבר",
       "category": "ישראל",
       "type": "news",
       "importance": 5,
       "body": [
         {
           "type": "paragraph",
-          "text": "יתרת ההלוואות לעמיתים כנגד קרנות ההשתלמות גדלה ב-21.9% בתוך שנה, מ-8.64 מיליארד שקל באוקטובר 2025 ל-10.54 מיליארד שקל באוקטובר 2026. הבדיקה שפורסמה בכלכליסט מבוססת על נתוני 11 גופים מנהלים."
+          "text": "מדד המחירים לצרכן ירד בנובמבר ב-0.2% לעומת אוקטובר, וקצב האינפלציה השנתי עלה ל-1.4% מ-1.1%. הנתונים תאמו את תחזיות השוק והותירו את האינפלציה בתוך יעד בנק ישראל, 1%–3%, לפי הלמ״ס ו-Reuters."
         },
         {
           "type": "paragraph",
-          "text": "גם משקל ההלוואות מתוך נכסי המסלולים עלה מ-3.96% ל-4.51%. ההלוואות זולות לרוב מאשראי צרכני רגיל משום שהחיסכון משמש בטוחה, אך הן מגדילות את מינוף משקי הבית."
+          "text": "בנק ישראל הותיר בנובמבר את הריבית על 3.25% וציין אי-ודאות מקומית וגיאופוליטית. ההחלטה הבאה צפויה ב-4 בינואר. מדד מחירי הדירות עלה ב-0.2% בהשוואת העסקאות ספטמבר–אוקטובר לעומת אוגוסט–ספטמבר."
         }
       ],
       "source_ids": [
-        "calcalist_loans"
+        "cbs_cpi",
+        "reuters_israel_cpi",
+        "cbs_housing"
       ]
     },
     {
-      "id": "nvidia-israel-ai-security",
-      "title": "אנבידיה מקימה בישראל קבוצת מחקר להגנת סוכני בינה מלאכותית",
-      "category": "טכנולוגיה",
-      "type": "news",
-      "importance": 4,
-      "body": [
-        {
-          "type": "paragraph",
-          "text": "אנבידיה מקימה בישראל קבוצת מחקר ופיתוח להגנת סייבר על סוכני AI אוטונומיים, לפי כלכליסט. הקבוצה צפויה להעסיק עשרות עובדים ולהשתלב בחטיבת הנדסת הסוכנים הגלובלית."
-        },
-        {
-          "type": "paragraph",
-          "text": "החברה החלה בגיוס מנהל שיקים את הצוות. היקף הקבוצה ותקציבה לא פורסמו."
-        }
-      ],
-      "source_ids": [
-        "calcalist_nvidia_israel"
-      ]
-    },
-    {
-      "id": "crowdstrike-novee-talks",
-      "title": "קראודסטרייק במגעים לרכישת Novee Security הישראלית ב-350–400 מיליון דולר",
+      "id": "masav-tase",
+      "title": "הבורסה רוכשת את החזקות לאומי ומזרחי במס״ב ב-146 מיליון שקל",
       "category": "חברות",
       "type": "news",
       "importance": 4,
       "body": [
         {
           "type": "paragraph",
-          "text": "CrowdStrike מנהלת מגעים מתקדמים לרכישת Novee Security הישראלית לפי שווי מוערך של 350–400 מיליון דולר, כך דיווח כלכליסט. החברה הוקמה ב-2025 וגייסה עד כה 51.5 מיליון דולר."
+          "text": "הבורסה בתל אביב חתמה על הסכמים לרכישת 37.5% מחברת מרכז סליקה בנקאי (מס״ב), המוחזקים בידי לאומי ומזרחי טפחות, תמורת כ-146 מיליון שקל. העסקה משקפת למס״ב שווי של כ-390 מיליון שקל."
         },
         {
           "type": "paragraph",
-          "text": "Novee מפתחת בדיקות חדירה אוטומטיות בסיוע AI. מדובר במגעים שדווחו ולא בעסקה חתומה; החברה סירבה להגיב."
+          "text": "הבורסה מבקשת להגיע להחזקה של לפחות 50.01% כדי לקבל שליטה. ההסכם מאפשר לה לבטל את העסקה אם לא תצליח לרכוש מניות נוספות, והיא כפופה לאישורים. מס״ב מפעילה תשתית מרכזית להעברת תשלומים בין בנקים וגופים פיננסיים."
         }
       ],
       "source_ids": [
-        "calcalist_novee"
+        "globes_masav",
+        "israelhayom_masav"
       ]
     },
     {
-      "id": "carrefour-sapir-investment",
-      "title": "סופר ספיר צפויה להזרים 150 מיליון שקל לקרפור תמורת כ-17% מהמניות",
-      "category": "צרכנות",
-      "type": "news",
+      "id": "junk-bonds-israel",
+      "title": "החוב של חברות נדל״ן נסחר בתשואות דו-ספרתיות ומגדיל את שוק אג״ח הזבל",
+      "category": "שווקים",
+      "type": "analysis",
       "importance": 4,
       "body": [
         {
           "type": "paragraph",
-          "text": "אלקטרה צריכה וסופר ספיר סיכמו עקרונית על השקעה של 150 מיליון שקל בקרפור ישראל תמורת כ-17% ממניותיה, לפי כלכליסט. הצדדים עדיין מגבשים מבנה עסקה שיתאים לדרישות רשות התחרות."
+          "text": "קשיי מימון בענף הנדל״ן הגדילו את היקף איגרות החוב בתשואות דו-ספרתיות בבורסה בתל אביב, לפי סקירת גלובס. חלק ניכר מהחוב בסיכון מיוחס לחברות נדל״ן, ובהן ג׳י סיטי וחברות יזמיות נוספות."
         },
         {
           "type": "paragraph",
-          "text": "קרפור מתמודדת עם צורך בהון ועם חוב משמעותי לספקים. ההתקשרות טרם הושלמה ואישור הרגולטור נדרש."
+          "text": "תשואה גבוהה משקפת דרישת פיצוי על סיכון אשראי, ולא בהכרח הזדמנות. עלויות מימון גבוהות ושווי נכסים נתון ללחץ עלולים להקשות על מחזור חוב."
         }
       ],
       "source_ids": [
-        "calcalist_carrefour"
+        "globes_junk_bonds"
       ]
     },
     {
-      "id": "israel-tat-us-acquisition",
-      "title": "תאת רוכשת חברת תחזוקת תעופה אמריקאית בעסקה של 264 מיליון דולר",
+      "id": "caesarstone-ch11",
+      "title": "אבן קיסר נערכת להליך Chapter 11 בארה״ב בעקבות תביעות הסיליקה",
       "category": "חברות",
       "type": "news",
-      "importance": 4,
+      "importance": 5,
       "body": [
         {
           "type": "paragraph",
-          "text": "קבוצת תאת רוכשת חברה אמריקאית בתחום תחזוקת המטוסים בעסקה של כ-264 מיליון דולר, לפי דיווח כלכליסט. הרכישה נועדה להרחיב את פעילות התחזוקה והשירותים בשוק התעופה האמריקאי."
+          "text": "יצרנית משטחי הקוורץ אבן קיסר צפויה להגיש בקשה להגנה מפני נושים לפי Chapter 11 בארה״ב, לאחר שורה של תביעות הקשורות לחשיפה לאבק סיליקה, כך דיווח כלכליסט."
         },
         {
           "type": "paragraph",
-          "text": "השפעת העסקה תלויה במימון, בתנאי ההשלמה וביכולת לשלב את הפעילות. פרטים מלאים על תרומתה לרווחיות לא נכללו בסקירה שנבדקה."
+          "text": "בדוחות הרבעון השלישי דיווחה החברה על כ-870 תביעות, מהן כ-670 בארה״ב, ועל הפרשה של 105.5 מיליון דולר להפסדים משפטיים שניתנים לאמידה. החברה ציינה כי פסק דין בקליפורניה והיקף התביעות יצרו ספק משמעותי ביכולתה להמשיך לפעול. מדובר בכוונה להגיש בקשה, ולא באישור בית משפט להליך."
         }
       ],
       "source_ids": [
-        "calcalist_tat"
+        "calcalist_caesarstone",
+        "caesarstone_q3"
       ]
     },
     {
-      "id": "elbit-israel-defense-contract",
-      "title": "אלביט תספק למשרד הביטחון מערכות הגנה בחצי מיליארד דולר",
-      "category": "חברות",
-      "type": "news",
-      "importance": 4,
-      "body": [
-        {
-          "type": "paragraph",
-          "text": "אלביט מערכות דיווחה על חוזה בהיקף של כחצי מיליארד דולר לאספקת מערכות הגנה למשרד הביטחון, לפי דיווח כלכליסט."
-        },
-        {
-          "type": "paragraph",
-          "text": "היקף החוזה אינו הכנסה מיידית: ההכרה בהכנסות תתפרס בהתאם ללוחות האספקה ולאבני הדרך. פרטי המערכות לא אומתו מעבר לדיווח שנבדק."
-        }
-      ],
-      "source_ids": [
-        "calcalist_elbit"
-      ]
-    },
-    {
-      "id": "china-november-economy",
-      "title": "הצריכה בסין נותרה חלשה: המכירות הקמעונאיות עלו ב-0.5% בלבד בנובמבר",
+      "id": "china-demand",
+      "title": "הצריכה בסין ממשיכה לדשדש וההשקעה הפרטית מתכווצת",
       "category": "עולם",
       "type": "news",
       "importance": 5,
       "body": [
         {
           "type": "paragraph",
-          "text": "המכירות הקמעונאיות בסין עלו בנובמבר ב-0.5% לעומת השנה הקודמת, פחות מהתחזיות; צמיחת הייצור התעשייתי האטה ל-4.6%. ההשקעה בנכסים קבועים ירדה ב-8.9% בינואר–נובמבר, לפי נתונים רשמיים שדווחו ב-Reuters."
+          "text": "המכירות הקמעונאיות בסין עלו בנובמבר ב-0.5% בלבד לעומת השנה הקודמת, צמיחת הייצור התעשייתי האטה ל-4.6%, וההשקעה בנכסים קבועים ירדה ב-8.9% בינואר–נובמבר. ההשקעה הפרטית ירדה ב-12.1%, לפי נתוני הלשכה הלאומית לסטטיסטיקה שדווחו ב-Reuters."
         },
         {
           "type": "paragraph",
-          "text": "הנתונים מצביעים על כלכלה הנשענת יותר על יצוא בזמן שהצריכה וההשקעות המקומיות מתקשות להתאושש. משבר הנדל״ן וחולשה בתעסוקה מכבידים על משקי הבית, והמתיחות המסחרית עלולה להקשות על היצוא ב-2027."
+          "text": "הנתונים מצביעים על תלות גוברת ביצוא בזמן שהצריכה המקומית וההשקעות נותרות חלשות. המשך הירידה בנדל״ן פוגע בתחושת העושר של משקי הבית, והאטה בהשקעות AI בעולם עלולה להוסיף סיכון לביקוש החיצוני."
         }
       ],
       "source_ids": [
@@ -148,39 +112,39 @@
       ]
     },
     {
-      "id": "nvidia-china-chip-pause",
-      "title": "אנבידיה עצרה משלוחים של כמה שבבי AI ללקוחות בסין",
-      "category": "טכנולוגיה",
+      "id": "hsbc-accounting",
+      "title": "HSBC תרשום הפחתה של 8.5 מיליארד דולר בהון בעקבות שינוי חשבונאי",
+      "category": "פיננסים",
       "type": "news",
       "importance": 5,
       "body": [
         {
           "type": "paragraph",
-          "text": "אנבידיה הודיעה ללקוחות בסין על השעיית משלוחים של כמה מוצרי שבבים העומדים בכללי היצוא האמריקאיים, לפי שני מקורות ששוחחו עם Reuters. בין המוצרים L20, RTX Pro 5000 ו-RTX Pro 6000D; משלוחים מתוכננים של RTX Pro 5500 בוטלו."
+          "text": "HSBC תמדוד החל מ-1 בינואר 2027 את החזקתה בבנק הסיני Bank of Communications לפי שווי הוגן. הבנק מעריך שהמעבר יפחית את ההון העצמי המאוחד שלו ב-8.5 מיליארד דולר, אך לא ישפיע באופן מהותי על יחס ההון הרגולטורי או על חלוקת הדיבידנדים."
         },
         {
           "type": "paragraph",
-          "text": "המקורות לא מסרו מדוע הוחלט לעצור את המשלוחים או לכמה זמן. אנבידיה לא השיבה מיד לבקשת תגובה. לפי Reuters, חברות סיניות הזמינו יותר משלושה מיליון כרטיסי RTX Pro 5500 במחירון כולל של יותר מ-35 מיליארד דולר; ההזמנות אינן הכנסה שהוכרה."
+          "text": "ההפחתה תירשם ישירות בהון המאזני ולא דרך דוח הרווח וההפסד. HSBC מסרה כי הדיבידנדים לשנים 2027 ו-2028 והיעדים הפיננסיים הנוכחיים אינם משתנים."
         }
       ],
       "source_ids": [
-        "reuters_nvidia_china"
+        "reuters_hsbc"
       ]
     },
     {
-      "id": "asia-ai-market-selloff",
-      "title": "מניות אסיה ירדו לשפל של שלושה שבועות על רקע חששות מהשקעות ה-AI",
+      "id": "asia-ai-stocks",
+      "title": "מניות אסיה ירדו לשפל של שמונה חודשים על רקע חששות מהשקעות AI",
       "category": "שווקים",
-      "type": "news",
-      "importance": 4,
+      "type": "analysis",
+      "importance": 5,
       "body": [
         {
           "type": "paragraph",
-          "text": "מדד המניות של אסיה והפסיפיק ללא יפן ירד בכ-1.4% והגיע לרמתו הנמוכה מאז 25 בנובמבר, לאחר שמניות הטכנולוגיה הובילו ירידות בוול סטריט ובאסיה, לפי Reuters."
+          "text": "מדד המניות הרחב של אסיה והפסיפיק ירד במהלך המסחר עד 2% לרמתו הנמוכה מאז אפריל, לפני שמחק חלק ניכר מהירידות. המשקיעים חוששים שההשקעות העצומות בתשתיות AI, שחלקן ממומנות בחוב, לא יניבו רווחים בקצב המצדיק את השווי בשוק."
         },
         {
           "type": "paragraph",
-          "text": "גם תוצאות Oracle, שהיו טובות מתחזיות ההכנסות, לא הסירו חששות לגבי היקף ההשקעות בתשתיות AI, המימון שלהן והיכולת להפוך אותן להכנסות ורווחים."
+          "text": "מניות טכנולוגיה בקוריאה ובטייוואן התאוששו בהמשך המסחר, אך הדולר נותר סמוך לשיא של 21 חודשים. ברקע ציפיות להעלאות ריבית באירופה, בבריטניה וביפן ולעלייה נוספת בארה״ב בתחילת 2027."
         }
       ],
       "source_ids": [
@@ -189,374 +153,335 @@
       ]
     },
     {
-      "id": "korea-inflation-outlook",
-      "title": "הבנק המרכזי של דרום קוריאה צופה שהאינפלציה תישאר מעל היעד גם בשנה הבאה",
-      "category": "שווקים",
-      "type": "news",
-      "importance": 4,
-      "body": [
-        {
-          "type": "paragraph",
-          "text": "הבנק המרכזי של דרום קוריאה מעריך שהאינפלציה תישאר מעל יעדו של 2% במשך תקופה ניכרת, אף שקצב עליית המחירים צפוי להתמתן בשנה הבאה."
-        },
-        {
-          "type": "paragraph",
-          "text": "האינפלציה ירדה בנובמבר ל-2.7%, שפל של שבעה חודשים. עם זאת, אינפלציית הליבה צפויה להישאר גבוהה על רקע העברת עלויות ולחצי ביקוש. הבנק העלה את הריבית בנובמבר בפעם השלישית במחזור ההידוק שהחל ביולי."
-        }
-      ],
-      "source_ids": [
-        "reuters_bok"
-      ]
-    },
-    {
-      "id": "vietnam-us-trade-document",
-      "title": "ארה״ב ווייטנאם חתמו על מסמך סחר, אך שיעור המכס האמריקאי עדיין לא נקבע",
-      "category": "עולם",
-      "type": "news",
-      "importance": 4,
-      "body": [
-        {
-          "type": "paragraph",
-          "text": "דונלד טראמפ ונשיא וייטנאם טו לאם חתמו בפסגת G20 על מסמך שלפיו המשא ומתן על הסכם סחר הגיע לסיכום מהותי. טראמפ אמר כי וייטנאם תבטל מכסים על מוצרים אמריקאיים ותרכוש תוצרת חקלאית אמריקאית ב-2.6 מיליארד דולר."
-        },
-        {
-          "type": "paragraph",
-          "text": "המסמך אינו קובע מה יהיה שיעור המכס האמריקאי על מוצרים מווייטנאם. לפי Reuters, קביעת השיעור תלויה בהשלמת בדיקה אמריקאית בנוגע לעודף כושר ייצור תעשייתי. המדינות יידרשו להליכים פנימיים לפני כניסה לתוקף."
-        }
-      ],
-      "source_ids": [
-        "reuters_vietnam_g20"
-      ]
-    },
-    {
-      "id": "uk-meta-whatsapp-ai-competition",
-      "title": "רשות התחרות בבריטניה מחייבת את מטא לאפשר לסוכני AI מתחרים לפעול בוואטסאפ",
+      "id": "nvidia-china",
+      "title": "אנבידיה השעתה משלוחים של כמה שבבי AI ללקוחות בסין",
       "category": "טכנולוגיה",
       "type": "news",
       "importance": 4,
       "body": [
         {
           "type": "paragraph",
-          "text": "רשות התחרות הבריטית הטילה על Meta צעדי ביניים המחייבים אותה לאפשר לסוכני AI של חברות אחרות לפעול ב-WhatsApp בבריטניה בתנאים שאינם נחותים מאלה שניתנו לעסקים אחרים בפלטפורמה."
+          "text": "אנבידיה הודיעה ללקוחות בסין על השעיית משלוחים של כמה שבבים המותאמים לכללי היצוא האמריקאיים, לפי דיווח Reuters המבוסס על מקורות המעורים בנושא."
         },
         {
           "type": "paragraph",
-          "text": "הרשות חוששת שמטא מקדמת את הסוכן שלה, Muse, ובמקביל מגבילה שירותים מתחרים. החקירה נמשכת וההוראה הזמנית אינה קובעת שהחברה הפרה את דיני התחרות."
+          "text": "לא נמסר כמה זמן תימשך ההשהיה או מה היקף ההזמנות שיושפע. אין לראות בשווי ההזמנות שדווחו כהכנסה מוכרת או להסיק מהדיווח לבדו על שינוי קבוע במדיניות היצוא."
         }
       ],
       "source_ids": [
-        "uk_cma_meta"
+        "reuters_nvidia_china"
       ]
     },
     {
-      "id": "eu-made-in-europe-rules",
-      "title": "ועדות הפרלמנט האירופי תמכו בהרחבת הגדרת Made in Europe לרכב ולרכיבים ממדינות שותפות",
-      "category": "מדיניות",
-      "type": "news",
-      "importance": 3,
-      "body": [
-        {
-          "type": "paragraph",
-          "text": "שלוש ועדות בפרלמנט האירופי אישרו טיוטת חקיקה שתקבע כללי תוכן מקומי למוצרים שיוכלו ליהנות מרכש ציבורי ומתמריצים. לפי הנוסח, כלי רכב חשמליים מבריטניה, נורווגיה ושווייץ ורכיבים מיפן ומדרום קוריאה יוכלו להיחשב זכאים."
-        },
-        {
-          "type": "paragraph",
-          "text": "ההצבעה קובעת את עמדת הפרלמנט לקראת משא ומתן עם ממשלות האיחוד, ולא את נוסח החוק הסופי."
-        }
-      ],
-      "source_ids": [
-        "reuters_eu_industry"
-      ]
-    },
-    {
-      "id": "rolls-royce-uk-submarine-investment",
-      "title": "בריטניה העניקה לרולס-רויס חוזה של 600 מיליון ליש״ט להרחבת ייצור כורים לצוללות",
+      "id": "inwit-buyout",
+      "title": "בעלי השליטה ב-INWIT מציעים לרכוש את יתרת מניות חברת מגדלי התקשורת ב-1.83 מיליארד אירו",
       "category": "חברות",
       "type": "news",
       "importance": 4,
       "body": [
         {
           "type": "paragraph",
-          "text": "בריטניה העניקה ל-Rolls-Royce Submarines חוזה של 600 מיליון ליש״ט לתכנון מתקני ייצור חדשים בדרבי, כחלק מהרחבת היכולת לייצר כורים לצוללות בריטיות ואוסטרליות."
+          "text": "בעלי המניות המרכזיים של INWIT, מפעילת מגדלי התקשורת הסלולרית הגדולה באיטליה, הודיעו על הצעת רכש שעשויה להגיע ל-1.83 מיליארד אירו. ההצעה משקפת מחיר של 7.30 אירו למניה, הנחה של יותר מ-5% לעומת מחיר הסגירה הקודם."
         },
         {
           "type": "paragraph",
-          "text": "הפרויקט צפוי לתמוך בכ-650 משרות קיימות ולאפשר יצירת 1,170 תפקידים מיומנים נוספים, לפי הודעת הממשלה. מדובר בתכנון מתקנים ובהרחבת יכולת עתידית."
+          "text": "המהלך מתבצע על רקע מחלוקת חוזית עם לקוחות מרכזיים, בהם Telecom Italia ו-Fastweb. הרוכשים מסרו כי המימון יהיה הוני ולא צפוי להגדיל את חוב החברה."
         }
       ],
       "source_ids": [
-        "uk_mod_rolls",
-        "rolls_royce_release"
+        "reuters_inwit"
+      ]
+    },
+    {
+      "id": "volvo-geely",
+      "title": "וולוו מנהלת מגעים עם ג׳ילי לגבי שני מפעלי ייצור באירופה ובסין",
+      "category": "חברות",
+      "type": "news",
+      "importance": 3,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Volvo Cars אישרה כי היא מנהלת מגעים עם בעלת השליטה Geely Holding לגבי עסקאות אפשריות הנוגעות למפעליה בגנט שבבלגיה ובצ׳נגדו שבסין. החברה הדגישה כי לא הושג הסכם סופי ולא ניתן אישור לעסקה."
+        },
+        {
+          "type": "paragraph",
+          "text": "הדיונים משתלבים בבחינת ניצול מתקני הייצור בתוך קבוצת ג׳ילי. וולוו מסרה בעבר שאין לה תוכנית לסגור מפעלים."
+        }
+      ],
+      "source_ids": [
+        "reuters_volvo",
+        "volvo_release"
+      ]
+    },
+    {
+      "id": "india-eu-fta",
+      "title": "האיחוד האירופי והודו צפויים לחתום היום על הסכם סחר רחב",
+      "category": "סחר",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "האיחוד האירופי והודו צפויים לחתום בבריסל על הסכם סחר חופשי שהמשא ומתן עליו הושלם ברמה המדינית בינואר. ההסכם נוגע לקשרי סחר בהיקף של כ-180 מיליארד אירו בשנה וצפוי להפחית או לבטל מכסים על רוב הסחר הדו-צדדי."
+        },
+        {
+          "type": "paragraph",
+          "text": "לאחר החתימה יידרש אישור הפרלמנט האירופי והשלמת הליכים בהודו. לכן ההקלות אינן נכנסות לתוקף אוטומטית ביום החתימה."
+        }
+      ],
+      "source_ids": [
+        "eu_council_fta",
+        "eu_commission_fta"
+      ]
+    },
+    {
+      "id": "us-india-trade",
+      "title": "ארה״ב והודו חתמו על מסגרת ביניים להסכם סחר, אך שיעורי המכס טרם פורסמו",
+      "category": "סחר",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "ארה״ב והודו חתמו במהלך פסגת G20 על מסגרת סחר ביניים שנועדה להפחית מתיחות בעקבות מכסי ממשל טראמפ. לפי AP, הצדדים טרם פרסמו את שיעורי המכס הסופיים ולא השלימו את ההליכים הנדרשים לכניסה לתוקף."
+        },
+        {
+          "type": "paragraph",
+          "text": "שר המסחר ההודי אמר שהמסגרת אמורה לשפר את היציבות והגישה של יצואנים הודים לשוק האמריקאי, תוך שמירה על הגנות בענפי חקלאות רגישים. פרטי ההתחייבויות ההדדיות עדיין דורשים פרסום רשמי."
+        }
+      ],
+      "source_ids": [
+        "ap_us_india_trade"
       ]
     }
   ],
   "briefs": [
     {
-      "id": "brief-dollar-high",
-      "title": "הדולר נותר סמוך לשיא של שנה לקראת החלטות ריבית",
-      "summary": "מדד הדולר נסחר סביב 105.9 במסחר באסיה לאחר התחזקות ביום שני; השווקים מתכוננים להחלטות הבנקים המרכזיים באירופה, בבריטניה וביפן.",
+      "id": "brief-dollar",
+      "title": "הדולר נותר סמוך לשיא של 21 חודשים",
+      "summary": "הדולר נסחר סביב 105.8 מול סל מטבעות, לקראת החלטות ריבית באירופה, בבריטניה וביפן.",
       "category": "שווקים",
-      "url": "https://www.reuters.com/world/africa/dollar-one-year-high-pressure-ahead-central-bank-rate-moves-2026-12-15/",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/",
       "source_ids": [
-        "reuters_dollar"
+        "reuters_asia_markets"
       ]
     },
     {
-      "id": "brief-oil-surplus",
-      "title": "הנפט יורד על רקע חשש מעודף היצע עולמי",
-      "summary": "Reuters דיווחה על ירידה קלה במחירי הנפט במסחר המוקדם, למרות צמצום תפוקה מצד סעודיה.",
+      "id": "brief-oil",
+      "title": "הנפט התאושש משפל של ארבעה חודשים לאחר ירידה במלאים בארה״ב",
+      "summary": "ירידה בלתי צפויה במלאי הנפט תמכה במחירים, אך חששות לביקוש חלש הגבילו את העלייה.",
       "category": "אנרגיה",
-      "url": "https://www.globalbankingandfinance.com/author/reuters/",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/",
       "source_ids": [
-        "reuters_oil"
+        "reuters_asia_markets"
       ]
     },
     {
-      "id": "brief-apple-ai-watch",
-      "title": "אפל דוחה חלק מתכונות ה-AI בשעון החכם",
-      "summary": "לפי דיווח Bloomberg שהובא ב-Reuters, החברה דוחה ללא מועד חדש חלק מתכונות ההאזנה והשיחה המבוססות AI בשל חששות לפרטיות.",
-      "category": "טכנולוגיה",
-      "url": "https://www.globalbankingandfinance.com/author/reuters/",
-      "source_ids": [
-        "reuters_apple"
-      ]
-    },
-    {
-      "id": "brief-nokia-jobs",
-      "title": "נוקיה תקצץ 205 משרות בפינלנד",
-      "summary": "יצרנית ציוד התקשורת מצמצמת כוח אדם במדינת הבית כחלק מהתאמות פעילות, לפי Reuters.",
-      "category": "עבודה",
-      "url": "https://www.globalbankingandfinance.com/author/reuters/",
-      "source_ids": [
-        "reuters_nokia"
-      ]
-    },
-    {
-      "id": "brief-eu-sanctions",
-      "title": "האיחוד האירופי הסכים לסנקציות חדשות נגד רוסיה",
-      "summary": "לפי Reuters, המדינות החברות הסכימו על חבילת צעדים נוספת הכוללת יעד בתחום תשתיות תקשורת לוויינית רוסיות.",
-      "category": "עולם",
-      "url": "https://www.globalbankingandfinance.com/author/reuters/",
-      "source_ids": [
-        "reuters_eu_sanctions"
-      ]
-    },
-    {
-      "id": "brief-nscale-merger",
-      "title": "חברת הענן הבריטית Nscale בחנה מיזוג עם Ionic Digital",
-      "summary": "Reuters דיווחה כי Nscale בחנה אפשרות למיזוג על רקע לחצים פיננסיים; לא דווח על הסכם מחייב.",
-      "category": "טכנולוגיה",
-      "url": "https://www.globalbankingandfinance.com/author/reuters/",
-      "source_ids": [
-        "reuters_nscale"
-      ]
-    },
-    {
-      "id": "brief-india-exporters",
-      "title": "יצואניות הודיות זינקו לאחר הסכם הסחר עם ארה״ב",
-      "summary": "מניות יצואניות הודיות עלו לאחר חתימת מסמך הסחר עם ארה״ב; לפי Reuters, התועלת האפשרית בולטת בענפי הטקסטיל, ההלבשה, העור, ההנעלה והרכיבים לרכב.",
+      "id": "brief-india-eu",
+      "title": "הסכם הסחר בין הודו לאיחוד האירופי מיועד לחתימה בבריסל",
+      "summary": "המועצה האירופית אישרה את החתימה על הסכם המכסה קשרי סחר של כ-180 מיליארד אירו בשנה; הוא עדיין יידרש לאשרורים.",
       "category": "סחר",
-      "url": "https://www.reuters.com/world/india/india-exporter-shares-gain-after-us-india-trade-deal-2026-12-15/",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/",
       "source_ids": [
-        "reuters_india_trade"
+        "eu_council_fta"
       ]
     },
     {
-      "id": "brief-rolls-jobs",
-      "title": "הרחבת אתר רולס-רויס בדרבי צפויה ליצור יותר מאלף משרות",
-      "summary": "משרד ההגנה הבריטי הודיע על חוזה של 600 מיליון ליש״ט לתכנון מתקני ייצור כורים לצוללות; הממשלה צופה 1,170 תפקידים חדשים.",
-      "category": "עבודה",
-      "url": "https://www.gov.uk/government/news/made-in-derby-nuclear-reactors-get-600-million-boost--2",
+      "id": "brief-volvo",
+      "title": "וולוו מאשרת מגעים עם ג׳ילי לגבי שני מפעלים",
+      "summary": "החברות בוחנות עסקאות אפשריות במפעלים בבלגיה ובסין; וולוו מדגישה שלא התקבלה החלטה סופית.",
+      "category": "חברות",
+      "url": "https://www.volvocars.com/intl/media/press-releases/BB59C70E5DE3232F/",
       "source_ids": [
-        "uk_mod_rolls"
+        "volvo_release"
       ]
     },
     {
-      "id": "brief-israel-cpi-release",
-      "title": "הלמ״ס תפרסם הערב את מדד המחירים של נובמבר",
-      "summary": "לוח הפרסומים הרשמי קובע כי מדד המחירים לצרכן ומדד מחירי הדירות לנובמבר יפורסמו היום ב-18:30; הנתונים טרם פורסמו בעת הכנת המהדורה.",
-      "category": "ישראל",
-      "url": "https://www.cbs.gov.il/en/Pages/Release-Calendar.aspx",
+      "id": "brief-sainsburys",
+      "title": "סיינסבורי'ס מדווחת על חשיפת מידע בעקבות מתקפת סייבר",
+      "summary": "החברה מסרה כי פרטי תשלום וסיסמאות לא נחשפו וכי ההזמנות לא נפגעו.",
+      "category": "טכנולוגיה",
+      "url": "https://live.euronext.com/en/financial-news/uks-sainsburys-says-customer-data-exposed-cyberattack",
       "source_ids": [
-        "cbs_calendar"
+        "reuters_sainsburys"
+      ]
+    },
+    {
+      "id": "brief-us-data",
+      "title": "נתוני המכירות הקמעונאיות בארה״ב צפויים להתפרסם היום",
+      "summary": "השווקים יעקבו אחר נתוני נובמבר לצד הייצור התעשייתי ומדדי מנהלי הרכש המקדמיים לדצמבר; הנתונים טרם פורסמו בעת הכנת המהדורה.",
+      "category": "מאקרו",
+      "url": "https://www.morningstar.com/markets/calendar?category=economic-releases&date=2026-12-16",
+      "source_ids": [
+        "us_economic_calendar"
+      ]
+    },
+    {
+      "id": "brief-inwit",
+      "title": "הצעת רכש של עד 1.83 מיליארד אירו למפעילת המגדלים INWIT",
+      "summary": "בעלי המניות המרכזיים מציעים לרכוש את יתרת מניות החברה במחיר של 7.30 אירו למניה.",
+      "category": "חברות",
+      "url": "https://live.euronext.com/en/financial-news/inwits-top-shareholders-launch-197-billion-buyout-offer-take-firm-private",
+      "source_ids": [
+        "reuters_inwit"
       ]
     }
   ],
   "watchlist": [
-    "15 בדצמבר, 18:30: מדד המחירים לצרכן ומדד מחירי הדירות בישראל לנובמבר — טרם פורסמו בעת הכנת המהדורה.",
-    "16 בדצמבר: האומדן השני לחשבונות הלאומיים בישראל לרבעון השלישי.",
+    "16 בדצמבר: נתוני המכירות הקמעונאיות והייצור התעשייתי בארה״ב ומדדי PMI מקדמיים לדצמבר.",
+    "16 בדצמבר: חתימת הסכם הסחר בין הודו לאיחוד האירופי — בכפוף לאישור החתימה בפועל.",
     "17 בדצמבר: החלטות הריבית של ה-ECB ושל הבנק המרכזי של אנגליה.",
-    "18 בדצמבר: החלטת הריבית של הבנק המרכזי של יפן."
+    "18 בדצמבר: החלטת הריבית של הבנק המרכזי של יפן.",
+    "4 בינואר 2027: החלטת הריבית הבאה של בנק ישראל."
   ],
   "source_registry": [
     {
-      "id": "calcalist_loans",
-      "name": "כלכליסט",
-      "url": "https://www.calcalist.co.il/local_news/article/sydztcalqe",
-      "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
+      "id": "cbs_cpi",
+      "name": "הלשכה המרכזית לסטטיסטיקה",
+      "url": "https://www.cbs.gov.il/he/Pages/search/PressReleases.aspx",
+      "kind": "primary",
+      "checked_at": "2026-12-16T08:21:36+02:00"
     },
     {
-      "id": "calcalist_nvidia_israel",
-      "name": "כלכליסט",
-      "url": "https://www.calcalist.co.il/calcalistech/article/sjzw956e7g",
+      "id": "reuters_israel_cpi",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/middle-east/israel-inflation-rate-rises-14-november-within-1-3-target-2026-12-15/",
       "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
+      "checked_at": "2026-12-16T08:21:36+02:00"
     },
     {
-      "id": "calcalist_novee",
-      "name": "כלכליסט",
-      "url": "https://www.calcalist.co.il/calcalistech/article/syrwietlmg",
-      "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
+      "id": "cbs_housing",
+      "name": "הלשכה המרכזית לסטטיסטיקה",
+      "url": "https://www.cbs.gov.il/he/Pages/search/PressReleases.aspx",
+      "kind": "primary",
+      "checked_at": "2026-12-16T08:21:36+02:00"
     },
     {
-      "id": "calcalist_carrefour",
-      "name": "כלכליסט",
-      "url": "https://www.calcalist.co.il/market/article/ja4msueuy",
+      "id": "globes_masav",
+      "name": "גלובס",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567679",
       "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
+      "checked_at": "2026-12-16T08:21:36+02:00"
     },
     {
-      "id": "calcalist_tat",
+      "id": "israelhayom_masav",
+      "name": "ישראל היום",
+      "url": "https://www.israelhayom.co.il/business/article/22074275",
+      "kind": "media",
+      "checked_at": "2026-12-16T08:21:36+02:00"
+    },
+    {
+      "id": "globes_junk_bonds",
+      "name": "גלובס",
+      "url": "https://www.globes.co.il/finance/inc/iframe_globesnews.asp",
+      "kind": "media",
+      "checked_at": "2026-12-16T08:21:36+02:00"
+    },
+    {
+      "id": "calcalist_caesarstone",
       "name": "כלכליסט",
       "url": "https://www.calcalist.co.il/home/0,7340,L-8,00.html",
       "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
+      "checked_at": "2026-12-16T08:21:36+02:00"
     },
     {
-      "id": "calcalist_elbit",
-      "name": "כלכליסט",
-      "url": "https://www.calcalist.co.il/home/0,7340,L-8,00.html",
-      "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
+      "id": "caesarstone_q3",
+      "name": "Caesarstone Investor Relations",
+      "url": "https://ir.caesarstone.com/news/news-details/2026/Caesarstone-Reports-Third-Quarter-2026-Financial-Results/default.aspx",
+      "kind": "primary",
+      "checked_at": "2026-12-16T08:21:36+02:00"
     },
     {
       "id": "reuters_china_data",
       "name": "Reuters",
       "url": "https://www.reuters.com/world/chinas-factory-output-slows-november-retail-sales-pick-up-slightly-2026-12-15/",
       "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
+      "checked_at": "2026-12-16T08:21:36+02:00"
+    },
+    {
+      "id": "reuters_hsbc",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/finance/hsbc-write-down-85-billion-equity-change-bocom-accounting-2026-12-16/",
+      "kind": "media",
+      "checked_at": "2026-12-16T08:21:36+02:00"
+    },
+    {
+      "id": "reuters_asia_markets",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-16/",
+      "kind": "media",
+      "checked_at": "2026-12-16T08:21:36+02:00"
+    },
+    {
+      "id": "ap_asia_markets",
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/d65efabbc76f71cb4bac8486137c0aaf",
+      "kind": "media",
+      "checked_at": "2026-12-16T08:21:36+02:00"
     },
     {
       "id": "reuters_nvidia_china",
       "name": "Reuters",
       "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-us-export-rules-sources-2026-12-15/",
       "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
+      "checked_at": "2026-12-16T08:21:36+02:00"
     },
     {
-      "id": "reuters_asia_markets",
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-15/",
-      "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
-    },
-    {
-      "id": "ap_asia_markets",
-      "name": "AP",
-      "url": "https://apnews.com/article/4f089a26e21e8fa2b92123be84a96381",
-      "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
-    },
-    {
-      "id": "reuters_bok",
-      "name": "Reuters",
-      "url": "https://www.reuters.com/markets/europe/bank-korea-sees-inflation-staying-above-target-before-easing-next-year-2026-12-15/",
-      "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
-    },
-    {
-      "id": "reuters_vietnam_g20",
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/trump-vietnamese-president-lam-sign-trade-agreement-2026-12-14/",
-      "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
-    },
-    {
-      "id": "uk_cma_meta",
-      "name": "UK Competition and Markets Authority",
-      "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
-      "kind": "primary",
-      "checked_at": "2026-12-15T08:21:39+02:00"
-    },
-    {
-      "id": "reuters_eu_industry",
+      "id": "reuters_inwit",
       "name": "Reuters via Euronext",
-      "url": "https://live.euronext.com/en/financial-news/eu-lawmakers-back-including-british-evs-asian-auto-parts-made-europe",
+      "url": "https://live.euronext.com/en/financial-news/inwits-top-shareholders-launch-197-billion-buyout-offer-take-firm-private",
       "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
+      "checked_at": "2026-12-16T08:21:36+02:00"
     },
     {
-      "id": "uk_mod_rolls",
-      "name": "UK Ministry of Defence",
-      "url": "https://www.gov.uk/government/news/made-in-derby-nuclear-reactors-get-600-million-boost--2",
+      "id": "reuters_volvo",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/markets/deals/volvo-cars-talks-geely-holding-two-its-plants-2026-12-15/",
+      "kind": "media",
+      "checked_at": "2026-12-16T08:21:36+02:00"
+    },
+    {
+      "id": "volvo_release",
+      "name": "Volvo Cars",
+      "url": "https://www.volvocars.com/intl/media/press-releases/BB59C70E5DE3232F/",
       "kind": "primary",
-      "checked_at": "2026-12-15T08:21:39+02:00"
+      "checked_at": "2026-12-16T08:21:36+02:00"
     },
     {
-      "id": "rolls_royce_release",
-      "name": "Rolls-Royce",
-      "url": "https://www.rolls-royce.com/media/press-releases/2026/14-12-2026-rr-awarded-site-expansion-contract-to-support-uk-and-australia-submarines-programmes.aspx",
+      "id": "eu_council_fta",
+      "name": "מועצת האיחוד האירופי",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/",
       "kind": "primary",
-      "checked_at": "2026-12-15T08:21:39+02:00"
+      "checked_at": "2026-12-16T08:21:36+02:00"
     },
     {
-      "id": "reuters_dollar",
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/africa/dollar-one-year-high-pressure-ahead-central-bank-rate-moves-2026-12-15/",
-      "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
-    },
-    {
-      "id": "reuters_oil",
-      "name": "Reuters",
-      "url": "https://www.investing.com/news/commodities-news/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output-5086101",
-      "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
-    },
-    {
-      "id": "reuters_apple",
-      "name": "Reuters",
-      "url": "https://www.marketscreener.com/news/apple-delays-some-ai-smartwatch-features-over-privacy-concerns-bloomberg-news-reports-ce7850dedd80f327",
-      "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
-    },
-    {
-      "id": "reuters_nokia",
-      "name": "Reuters",
-      "url": "https://live.euronext.com/en/financial-news/nokia-cuts-205-jobs-finland",
-      "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
-    },
-    {
-      "id": "reuters_eu_sanctions",
-      "name": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/eu-states-agree-new-sanctions-against-russia-target-moscows-answer-starlink-2026-12-14/",
-      "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
-    },
-    {
-      "id": "reuters_nscale",
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/",
-      "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
-    },
-    {
-      "id": "reuters_india_trade",
-      "name": "Reuters",
-      "url": "https://www.reuters.com/world/india/india-exporter-shares-gain-after-us-india-trade-deal-2026-12-15/",
-      "kind": "media",
-      "checked_at": "2026-12-15T08:21:39+02:00"
-    },
-    {
-      "id": "cbs_calendar",
-      "name": "הלשכה המרכזית לסטטיסטיקה",
-      "url": "https://www.cbs.gov.il/en/Pages/Release-Calendar.aspx",
+      "id": "eu_commission_fta",
+      "name": "European Commission",
+      "url": "https://commission.europa.eu/topics/trade/eu-india-trade-agreement_en",
       "kind": "primary",
-      "checked_at": "2026-12-15T08:21:39+02:00"
+      "checked_at": "2026-12-16T08:21:36+02:00"
+    },
+    {
+      "id": "ap_us_india_trade",
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/3a551a6e7372d857076c2a4fe44fa081",
+      "kind": "media",
+      "checked_at": "2026-12-16T08:21:36+02:00"
+    },
+    {
+      "id": "reuters_sainsburys",
+      "name": "Reuters via Euronext",
+      "url": "https://live.euronext.com/en/financial-news/uks-sainsburys-says-customer-data-exposed-cyberattack",
+      "kind": "media",
+      "checked_at": "2026-12-16T08:21:36+02:00"
+    },
+    {
+      "id": "us_economic_calendar",
+      "name": "Morningstar",
+      "url": "https://www.morningstar.com/markets/calendar?category=economic-releases&date=2026-12-16",
+      "kind": "data",
+      "checked_at": "2026-12-16T08:21:36+02:00"
     }
   ],
-  "editor_note": "מהדורת 15.12.2026 הוכנה בשעה 08:21 שעון ישראל. 14 כתבות ו-10 מבזקים. מדד המחירים הישראלי לנובמבר טרם פורסם בעת ההכנה. חלק מהידיעות הישראליות מבוססות על דיווחים בלעדיים של כלכליסט ללא אימות עצמאי נוסף; המגעים לרכישת Novee וההשקעה בקרפור אינם עסקאות שהושלמו. הדיווח על השעיית שבבי Nvidia נשען על שני מקורות אנונימיים של Reuters. נתוני שוק רגעיים הושמטו כשלא ניתן היה לאמת חותמת זמן אחידה."
+  "editor_note": "מהדורת 16.12.2026 הוכנה בשעה 08:21 שעון ישראל. נכללו 12 כתבות ו-7 מבזקים; המכסה לא מולאה באופן מלאכותי. הסיפור על אבן קיסר מתאר דיווח על כוונה להגיש Chapter 11, ולא אישור בית משפט. הסכם הודו-האיחוד האירופי צפוי להיחתם היום, אך לא הוצג כחתום. הצעת INWIT והדיונים של וולוו עם ג׳ילי אינם עסקאות שהושלמו. לא פורסמו נתוני שוק רגעיים ללא חותמת זמן ומקור אחידים. מסמך EDITION_SCHEMA.json לא נמצא בנתיב השורש או בנתיב editorial; התאימות נבדקה מול מבנה המהדורה הקיימת והוראות CONTENT_SCHEMA.md."
 }
