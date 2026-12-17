@@ -1,0 +1,543 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-17",
+  "updated_at": "2026-12-17T08:22:55+02:00",
+  "status": "published",
+  "title": "הון | מהדורת הכלכלה",
+  "subtitle": "ההתפתחויות הכלכליות החשובות בישראל ובעולם",
+  "featured_story_id": "cyera-funding",
+  "stories": [
+    {
+      "id": "cyera-funding",
+      "title": "סיירה גייסה מיליארד דולר לפי שווי של 20 מיליארד דולר",
+      "category": "טכנולוגיה",
+      "type": "news",
+      "importance": 5,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "חברת הסייבר הישראלית Cyera גייסה מיליארד דולר בסבב נוסף לפי שווי של 20 מיליארד דולר, כך דיווח גלובס. לפי הדיווח, החברה גייסה במהלך 2026 כ-2.4 מיליארד דולר ושוויה יותר מהכפיל את עצמו בתוך פחות משנה."
+        },
+        {
+          "type": "paragraph",
+          "text": "הגיוס מציב את סיירה בין חברות הסייבר הפרטיות בעלות השווי הגבוה בענף. שווי בגיוס פרטי אינו שווי מימוש מובטח ואינו מעיד כשלעצמו על הכנסות או רווחיות."
+        }
+      ],
+      "source_ids": [
+        "globes_cyera"
+      ]
+    },
+    {
+      "id": "founders-abroad",
+      "title": "מחקר רשות החדשנות: 27.7% ממייסדי הסטארט-אפים הישראלים עברו לחו״ל",
+      "category": "טכנולוגיה",
+      "type": "analysis",
+      "importance": 5,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "27.7% ממייסדי חברות הסטארט-אפ הישראליות שהוקמו ב-2024 עברו להתגורר בחו״ל, לפי מחקר רשות החדשנות שפורסם השבוע ודווח בגלובס. בחלק מהמקרים החברות שהקימו אינן מקיימות פעילות בישראל."
+        },
+        {
+          "type": "paragraph",
+          "text": "הנתון מחדד את ההבדל בין הצלחת חברות ישראליות בשווקים הבינלאומיים לבין השאלה היכן נוצרים התעסוקה, המיסוי והידע. נדרשים נתוני המשך על מיקום העובדים ומרכזי הפיתוח כדי להעריך את היקף התופעה."
+        }
+      ],
+      "source_ids": [
+        "globes_founders",
+        "innovation_authority"
+      ]
+    },
+    {
+      "id": "irregular-funding",
+      "title": "חברת הסייבר הישראלית Irregular גייסה 200 מיליון דולר לפי שווי של 1.5 מיליארד",
+      "category": "טכנולוגיה",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Irregular, מעבדת אבטחה ישראלית הבוחנת מודלי בינה מלאכותית, גייסה 200 מיליון דולר לפי שווי של 1.5 מיליארד דולר, לפי גלובס. החברה בוחנת מודלים של חברות מובילות לפני השקתם ומאתרת סיכונים בהתנהגותם."
+        },
+        {
+          "type": "paragraph",
+          "text": "הגיוס משקף התרחבות של שוק אבטחת מערכות AI, שבו ארגונים מבקשים לבדוק גם את התנהגות המודלים. מדובר בשווי פרטי שדווח, ולא בהערכת שווי של עסקה ציבורית."
+        }
+      ],
+      "source_ids": [
+        "globes_irregular"
+      ]
+    },
+    {
+      "id": "cellebrite-vetric",
+      "title": "סלברייט רוכשת סטארט-אפ ישראלי שהוקם ללא גיוס הון בכ-60 מיליון דולר",
+      "category": "חברות",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "Cellebrite רכשה את Vetric, סטארט-אפ ישראלי שהוקם ללא השקעות חיצוניות, בעסקה שדווחה בגלובס בהיקף של כ-60 מיליון דולר. החברה הוקמה בידי שלושה יזמים צעירים."
+        },
+        {
+          "type": "paragraph",
+          "text": "הרכישה משתלבת בהרחבת סל הטכנולוגיות של סלברייט. פרטי המוצר, מבנה התמורה והתרומה הצפויה לתוצאות החברה לא פורטו במידע שנבדק."
+        }
+      ],
+      "source_ids": [
+        "globes_vetric"
+      ]
+    },
+    {
+      "id": "elal-golden-share",
+      "title": "אל על מבקשת לשנות את תנאי מניית הזהב כדי לאפשר למשקיע מוסדי להחזיק עד 7%",
+      "category": "חברות",
+      "type": "news",
+      "importance": 3,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "אל על פנתה למדינה בבקשה לשנות את תקנון מניית הזהב, כך שמשקיע מוסדי ישראלי יוכל להחזיק עד 7% ממניות החברה ללא אישור מוקדם של המדינה, לפי גלובס."
+        },
+        {
+          "type": "paragraph",
+          "text": "מניית הזהב מעניקה למדינה זכויות מיוחדות בענייני שליטה וביטחון. הבקשה אינה שינוי שאושר והיא תלויה בהחלטת המדינה ובהשלמת ההליכים הנדרשים."
+        }
+      ],
+      "source_ids": [
+        "globes_elal"
+      ]
+    },
+    {
+      "id": "bezeq-cable",
+      "title": "בזק חתמה על הסכם עם Sparkle האיטלקית להקמת כבל תקשורת תת-ימי לאיטליה",
+      "category": "חברות",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "בזק חתמה על הסכם עם Sparkle, זרוע התקשורת הבינלאומית של Telecom Italia, להקמת תשתית כבל תת-ימי שתחבר את ישראל לאיטליה. לפי גלובס, Sparkle תהיה אחראית להקמה ולניהול המערכת ובזק למקטע היבשתי בישראל."
+        },
+        {
+          "type": "paragraph",
+          "text": "הפרויקט עשוי להוסיף נתיב תקשורת בינלאומי ולשפר יתירות וקיבולת לחיבורי נתונים. לפי הדיווח, בזק מעריכה השקעה של כ-240 מיליון שקל לאורך שלוש שנים."
+        }
+      ],
+      "source_ids": [
+        "globes_bezeq"
+      ]
+    },
+    {
+      "id": "boi-fiscal-warning",
+      "title": "נגיד בנק ישראל מזהיר: יחס החוב עלול להגיע ל-93% מהתוצר ב-2035",
+      "category": "מדיניות",
+      "type": "analysis",
+      "importance": 5,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "נגיד בנק ישראל אמיר ירון הציג סימולציה שלפיה בתרחיש של הוצאות ביטחון גבוהות וללא צעדים להאצת הצמיחה, יחס החוב הציבורי לתוצר עלול להגיע ל-93% בשנת 2035. הדברים נאמרו בכנס CFOs ודווחו בגלובס."
+        },
+        {
+          "type": "paragraph",
+          "text": "האזהרה מתייחסת לתרחיש ולא לתחזית ודאית. היא מחדדת את המתח בין מימון צורכי הביטחון לבין השקעה בתשתיות, חינוך ושירותים אזרחיים."
+        }
+      ],
+      "source_ids": [
+        "globes_boi_debt",
+        "bank_hapoalim_review"
+      ]
+    },
+    {
+      "id": "us-retail-sales",
+      "title": "המכירות הקמעונאיות בארה״ב לא צמחו בנובמבר, אך הצריכה מחוץ לתחנות הדלק התחזקה",
+      "category": "עולם",
+      "type": "news",
+      "importance": 5,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "המכירות הקמעונאיות ושירותי המזון בארה״ב הסתכמו בנובמבר ב-748.7 מיליארד דולר, ללא שינוי לעומת אוקטובר ועלייה של 6.2% לעומת נובמבר אשתקד, לפי הלשכה האמריקאית למפקד האוכלוסין. נתון אוקטובר עודכן לעלייה חודשית של 0.3%."
+        },
+        {
+          "type": "paragraph",
+          "text": "המכירות אינן מנוכות משינויי מחירים. לפי AP, בניכוי תחנות דלק נרשמה עלייה של 0.5%, בעוד ירידת מחירי הדלק גררה את הנתון הכולל."
+        }
+      ],
+      "source_ids": [
+        "us_census_retail",
+        "ap_retail_nov"
+      ]
+    },
+    {
+      "id": "ecb-rate-preview",
+      "title": "ה-ECB צפוי להעלות היום את הריבית ל-2.75%; המשקיעים מחפשים רמזים להמשך",
+      "category": "שווקים",
+      "type": "news",
+      "importance": 5,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "הבנק המרכזי האירופי צפוי להעלות היום את ריבית הפיקדונות ברבע נקודת אחוז ל-2.75%, על רקע אינפלציה שנתית של 3.7% בגוש האירו בנובמבר, לפי סקר Reuters. כל 73 הכלכלנים שהשתתפו בסקר צפו את המהלך."
+        },
+        {
+          "type": "paragraph",
+          "text": "השאלה המרכזית היא אם הבנק ירמוז על העלאה נוספת בתחילת 2027 או על עצירה, לנוכח חולשה מסוימת בצמיחה ובשוק העבודה לצד לחץ מצד מחירי האנרגיה. ההחלטה טרם פורסמה בעת הכנת המהדורה."
+        }
+      ],
+      "source_ids": [
+        "reuters_ecb_preview"
+      ]
+    },
+    {
+      "id": "boe-rate-preview",
+      "title": "הבנק המרכזי של אנגליה עומד בפני החלטת ריבית על רקע אינפלציה של 3.6%",
+      "category": "שווקים",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "האינפלציה השנתית בבריטניה נותרה בנובמבר על 3.6%, מעט מתחת לתחזיות הכלכלנים אך מעל יעד הבנק של 2%, לפי נתוני הלשכה לסטטיסטיקה שצוטטו ב-AP."
+        },
+        {
+          "type": "paragraph",
+          "text": "השוק מעריך אפשרות להעלאה נוספת מ-4% ל-4.25%, אך הנתון המתון מהצפוי מחזק גם את הטיעון להמתנה. ההחלטה והצבעות חברי הוועדה טרם פורסמו בעת כתיבת המהדורה."
+        }
+      ],
+      "source_ids": [
+        "ap_uk_inflation",
+        "boe_dates"
+      ]
+    },
+    {
+      "id": "japan-trade",
+      "title": "היבוא ליפן זינק ב-27.5% בנובמבר והעמיק את הגירעון המסחרי",
+      "category": "עולם",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "יצוא יפן עלה בנובמבר ב-11.5% לעומת השנה הקודמת, זה החודש ה-15 ברציפות של צמיחה, אך היבוא זינק ב-27.5% והגירעון המסחרי התרחב ל-1.22 טריליון ין, לפי נתוני משרד האוצר היפני."
+        },
+        {
+          "type": "paragraph",
+          "text": "הביקוש למוצרים הקשורים לשבבים תמך ביצוא, אך העלייה ביבוא האנרגיה והסחורות הכבידה על מאזן הסחר. קצב צמיחת היצוא היה נמוך מתחזיות השוק."
+        }
+      ],
+      "source_ids": [
+        "japan_mof_trade",
+        "reuters_japan_trade"
+      ]
+    },
+    {
+      "id": "ev-europe",
+      "title": "כלי רכב חשמליים הגיעו לנתח שיא של 34.4% ממכירות המכוניות באירופה בנובמבר",
+      "category": "עולם",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "רישומי כלי רכב חשמליים מלאים עלו ב-55% בנובמבר לעומת השנה הקודמת והגיעו ל-34.4% ממכירות המכוניות ב-19 שווקים באירופה, לפי נתוני ענף שצוטטו ב-Reuters."
+        },
+        {
+          "type": "paragraph",
+          "text": "בגרמניה נרשמו 99,660 מכוניות חשמליות, עלייה של 80%, ובצרפת יותר מ-70 אלף, יותר מכפול. הנתונים מתפרסמים בזמן שמוסדות האיחוד דנים בעדכון יעדי הפליטות."
+        }
+      ],
+      "source_ids": [
+        "ev_europe_data",
+        "reuters_ev_europe"
+      ]
+    },
+    {
+      "id": "asia-markets",
+      "title": "מניות אסיה התאוששו בעקבות העליות בוול סטריט, אך החשש מהשקעות AI לא נעלם",
+      "category": "שווקים",
+      "type": "analysis",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "מדדי המניות באסיה עלו הבוקר בהובלת מניות הטכנולוגיה והשבבים, לאחר שוול סטריט רשמה את העלייה היומית החזקה ביותר שלה זה שבועות. לפי AP, הניקיי עלה 2.7%, הקוספי בדרום קוריאה 1.4% והטאיקס בטייוואן 3.8%."
+        },
+        {
+          "type": "paragraph",
+          "text": "העליות נתמכו במניות שבבים, אך המשקיעים עדיין בוחנים אם הוצאות הענק על מרכזי נתונים יניבו תשואה מספקת. מחירי הנפט עלו במקביל על רקע מתיחות במזרח התיכון."
+        }
+      ],
+      "source_ids": [
+        "ap_asia_rally",
+        "reuters_morning_bid"
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "id": "brief-dollar",
+      "title": "הדולר נחלש מעט לאחר שהתקרב לשיא של 21 חודשים",
+      "summary": "נסיגה קלה בדולר נרשמה לקראת החלטות ריבית באירופה, בבריטניה וביפן.",
+      "category": "שווקים",
+      "url": "https://www.reuters.com/business/retail-consumer/global-markets-view-europe-2026-12-17/",
+      "source_ids": [
+        "reuters_morning_bid"
+      ]
+    },
+    {
+      "id": "brief-micron",
+      "title": "מיקרון צפויה לפרסם תוצאות לאחר נעילת המסחר",
+      "summary": "המשקיעים יעקבו אחר מחירי זיכרונות, ביקוש לשבבי AI והתחזית לרבעונים הבאים.",
+      "category": "חברות",
+      "url": "https://www.investing.com/news/stock-market-news/key-earnings-reports-for-the-week-of-dec-1418-2026-93CH-5085814",
+      "source_ids": [
+        "earnings_calendar"
+      ]
+    },
+    {
+      "id": "brief-accenture",
+      "title": "אקסנצ'ר מפרסמת תוצאות רבעוניות לפני פתיחת המסחר בארה״ב",
+      "summary": "הדוח עשוי לספק אינדיקציה לביקוש לשירותי ייעוץ וטכנולוגיה ולהטמעת AI.",
+      "category": "חברות",
+      "url": "https://www.investing.com/news/stock-market-news/key-earnings-reports-for-the-week-of-dec-1418-2026-93CH-5085814",
+      "source_ids": [
+        "earnings_calendar"
+      ]
+    },
+    {
+      "id": "brief-nike",
+      "title": "נייקי תדווח לאחר המסחר; המשקיעים יבדקו את התקדמות תוכנית ההתאוששות",
+      "summary": "הדוח והתחזית יעמדו במוקד על רקע תחרות ולחץ על הצרכן.",
+      "category": "חברות",
+      "url": "https://www.investing.com/news/stock-market-news/key-earnings-reports-for-the-week-of-dec-1418-2026-93CH-5085814",
+      "source_ids": [
+        "earnings_calendar"
+      ]
+    },
+    {
+      "id": "brief-decos",
+      "title": "פבלו הרננדס דה קוס יחליף את כריסטין לגארד בראשות ה-ECB בפברואר",
+      "summary": "מנהיגי האיחוד האירופי מינו את נגיד הבנק המרכזי הספרדי לשעבר; כהונתו צפויה להתחיל ב-8 בפברואר 2027.",
+      "category": "עולם",
+      "url": "https://www.reuters.com/world/eu-leaders-appoint-de-cos-next-ecb-head-2026-12-16/",
+      "source_ids": [
+        "reuters_decos"
+      ]
+    },
+    {
+      "id": "brief-uk-inflation",
+      "title": "האינפלציה בבריטניה נותרה 3.6% בנובמבר",
+      "summary": "הנתון היה מעט נמוך מתחזיות הכלכלנים אך עדיין גבוה מיעד הבנק המרכזי.",
+      "category": "עולם",
+      "url": "https://apnews.com/article/d72c49d63bb40a48406bb1b70734efc2",
+      "source_ids": [
+        "ap_uk_inflation"
+      ]
+    },
+    {
+      "id": "brief-japan-trade",
+      "title": "היצוא היפני עלה 11.5% בנובמבר, היבוא קפץ 27.5%",
+      "summary": "הגירעון המסחרי התרחב ל-1.22 טריליון ין, לפי נתוני משרד האוצר.",
+      "category": "עולם",
+      "url": "https://www.customs.go.jp/toukei/shinbun/trade-st_e/2026/2026114e.pdf",
+      "source_ids": [
+        "japan_mof_trade"
+      ]
+    },
+    {
+      "id": "brief-ev",
+      "title": "נתח המכוניות החשמליות באירופה הגיע לשיא שנתי של 34.4%",
+      "summary": "רישומי כלי רכב חשמליים עלו 55% בנובמבר ב-19 שווקים.",
+      "category": "עולם",
+      "url": "https://live.euronext.com/en/financial-news/evs-notch-record-share-new-european-car-sales-november",
+      "source_ids": [
+        "ev_europe_data"
+      ]
+    },
+    {
+      "id": "brief-us-retail",
+      "title": "המכירות הקמעונאיות בארה״ב הסתכמו ב-748.7 מיליארד דולר בנובמבר",
+      "summary": "הנתון נותר ללא שינוי חודשי ועלה 6.2% בשנה; המכירות אינן מנוכות משינויי מחירים.",
+      "category": "מאקרו",
+      "url": "https://www.census.gov/retail/sales.html",
+      "source_ids": [
+        "us_census_retail"
+      ]
+    },
+    {
+      "id": "brief-boi",
+      "title": "בנק ישראל מזהיר מהשלכות תקציב הביטחון על החוב הציבורי",
+      "summary": "בסימולציה שהציג הנגיד, יחס החוב לתוצר עשוי להגיע ל-93% ב-2035 בתרחיש של הוצאות גבוהות ללא צעדי צמיחה.",
+      "category": "מדיניות",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567434",
+      "source_ids": [
+        "globes_boi_debt"
+      ]
+    }
+  ],
+  "watchlist": [
+    "17 בדצמבר: החלטות הריבית של ה-ECB ושל הבנק המרכזי של אנגליה; לעדכן לאחר פרסום ההחלטות.",
+    "18 בדצמבר: החלטת הריבית של הבנק המרכזי של יפן.",
+    "17 בדצמבר לאחר נעילת המסחר: דוחות Micron ו-Nike.",
+    "המשך מעקב: השלכות אזהרת בנק ישראל על מסגרת תקציב 2027 והוצאות הביטחון."
+  ],
+  "source_registry": [
+    {
+      "id": "globes_cyera",
+      "name": "Globes",
+      "url": "https://en.globes.co.il/en/mador.aspx",
+      "kind": "media",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "globes_founders",
+      "name": "Globes",
+      "url": "https://en.globes.co.il/en/mador.aspx",
+      "kind": "media",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "innovation_authority",
+      "name": "רשות החדשנות",
+      "url": "https://innovationisrael.org.il/",
+      "kind": "primary",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "globes_irregular",
+      "name": "Globes",
+      "url": "https://en.globes.co.il/en/mador.aspx",
+      "kind": "media",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "globes_vetric",
+      "name": "Globes",
+      "url": "https://en.globes.co.il/en/mador.aspx",
+      "kind": "media",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "globes_elal",
+      "name": "Globes",
+      "url": "https://en.globes.co.il/en/mador.aspx",
+      "kind": "media",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "globes_bezeq",
+      "name": "Globes",
+      "url": "https://en.globes.co.il/en/mador.aspx",
+      "kind": "media",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "globes_boi_debt",
+      "name": "Globes",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001567434",
+      "kind": "media",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "bank_hapoalim_review",
+      "name": "בנק הפועלים",
+      "url": "https://www.bankhapoalim.co.il/api/media/3riccmoh/weekly_review_14122026.pdf",
+      "kind": "data",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "us_census_retail",
+      "name": "U.S. Census Bureau",
+      "url": "https://www.census.gov/retail/sales.html",
+      "kind": "primary",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "ap_retail_nov",
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/0af8eb936993c334f83d380ce24efb1c",
+      "kind": "media",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "reuters_ecb_preview",
+      "name": "Reuters via Investing.com",
+      "url": "https://www.investing.com/news/economy-news/ecb-to-hike-rates-again-as-investors-look-ahead-to-2027-5091253",
+      "kind": "media",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "ap_uk_inflation",
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/d72c49d63bb40a48406bb1b70734efc2",
+      "kind": "media",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "boe_dates",
+      "name": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
+      "kind": "primary",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "japan_mof_trade",
+      "name": "Japan Ministry of Finance",
+      "url": "https://www.customs.go.jp/toukei/shinbun/trade-st_e/2026/2026114e.pdf",
+      "kind": "primary",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "reuters_japan_trade",
+      "name": "Reuters via Investing.com",
+      "url": "https://www.investing.com/news/economy-news/japans-exports-rise-in-november-but-surging-imports-weigh-on-trade-balance-5088637",
+      "kind": "media",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "ev_europe_data",
+      "name": "E-Mobility Europe / New Automotive / Fier Automotive",
+      "url": "https://live.euronext.com/en/financial-news/evs-notch-record-share-new-european-car-sales-november",
+      "kind": "data",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "reuters_ev_europe",
+      "name": "Reuters",
+      "url": "https://live.euronext.com/en/financial-news/evs-notch-record-share-new-european-car-sales-november",
+      "kind": "media",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "ap_asia_rally",
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/6594b5c3c6efd1493441d36fc1199bab",
+      "kind": "media",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "reuters_morning_bid",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/global-markets-view-europe-2026-12-17/",
+      "kind": "media",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "earnings_calendar",
+      "name": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/key-earnings-reports-for-the-week-of-dec-1418-2026-93CH-5085814",
+      "kind": "media",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    },
+    {
+      "id": "reuters_decos",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/eu-leaders-appoint-de-cos-next-ecb-head-2026-12-16/",
+      "kind": "media",
+      "checked_at": "2026-12-17T08:22:55+02:00"
+    }
+  ],
+  "editor_note": "מהדורת 17.12.2026 הוכנה בשעה 08:22 שעון ישראל. נכללו 13 כתבות ו-10 מבזקים. החלטות הריבית של ה-ECB ושל הבנק המרכזי של אנגליה טרם פורסמו בעת הכנת המהדורה; הסיקור מנוסח כציפיות ולא כתוצאות. נתוני המכירות הקמעונאיות בארה״ב הם נומינליים ואינם מנוכים משינויי מחירים. נתוני הרכב החשמלי מבוססים על נתוני ענף כפי שצוטטו ב-Reuters. חלק מהסיפורים הישראליים מבוססים על דיווחי גלובס; לא אותר בכל המקרים מסמך חברה ראשוני פתוח, והם מסומנים כמבוססי דיווח. לא פורסמו נתוני מסחר רגעיים ללא חותמת זמן ומקור מאומת."
+}
