@@ -2,6 +2,14 @@
   "schema_version": "1.0",
   "editions": [
     {
+      "date": "2026-12-17",
+      "title": "הון | מהדורת הכלכלה",
+      "url": "data/editions/2026-12-17.json",
+      "featured_story_id": "cyera-funding",
+      "story_count": 13,
+      "brief_count": 10
+    },
+    {
       "date": "2026-12-16",
       "title": "הון | מהדורת הכלכלה",
       "url": "data/editions/2026-12-16.json",
