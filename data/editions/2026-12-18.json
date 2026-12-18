@@ -1,0 +1,627 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-18",
+  "updated_at": "2026-12-18T08:21:13+02:00",
+  "status": "published",
+  "title": "הון | מהדורת הכלכלה",
+  "subtitle": "ההתפתחויות הכלכליות החשובות בישראל ובעולם",
+  "featured_story_id": "elbit-germany-contracts",
+  "stories": [
+    {
+      "id": "elbit-germany-contracts",
+      "title": "אלביט חתמה על חוזים בהיקף 4.9 מיליארד דולר לאספקת טילים לגרמניה",
+      "category": "חברות",
+      "type": "news",
+      "importance": 5,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "אלביט מערכות הודיעה כי זכתה בשני חוזים בהיקף מצטבר של כ-4.915 מיליארד דולר, כ-4.49 מיליארד אירו, לאספקת רקטות וטילי קרקע-קרקע לצבא גרמניה ולהקמת קו ייצור מקומי. החוזה הראשון, בהיקף כ-955 מיליון דולר, נחתם במסגרת הסכם בין ממשלות ישראל וגרמניה."
+        },
+        {
+          "type": "paragraph",
+          "text": "החוזה השני, בהיקף כ-3.96 מיליארד דולר, נוגע להספקה בשיתוף Diehl Defence ולהקמת תשתית ייצור בגרמניה. ההתקשרויות נפרשות על פני ארבע ועשר שנים, בהתאמה. מדובר בהכנסה שתוכר לאורך תקופת הביצוע, ולא בתזרים חד-פעמי; התוכנית גם מעבירה חלק מהייצור והידע לגרמניה."
+        }
+      ],
+      "source_ids": [
+        "elbit_official",
+        "israel_mod_elbit"
+      ],
+      "significance": "העסקה מחזקת את מעמדה של התעשייה הביטחונית הישראלית באירופה, אך תלויה בביצוע רב-שנתי."
+    },
+    {
+      "id": "clutch-palo-alto",
+      "title": "פאלו אלטו נטוורקס רוכשת את Clutch Security הישראלית; השווי מוערך בחצי מיליארד דולר",
+      "category": "טכנולוגיה",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "פאלו אלטו נטוורקס הודיעה על רכישת חברת הסייבר הישראלית Clutch Security, שפיתחה כלים לזיהוי ולניהול של סוכני בינה מלאכותית הפועלים בארגונים. הטכנולוגיה ממפה את הזהויות הדיגיטליות של סוכנים ומסייעת לזהות שימוש לא מורשה בסביבות ענן, SaaS ומכשירי קצה."
+        },
+        {
+          "type": "paragraph",
+          "text": "החברות לא פרסמו את תנאי העסקה. גלובס מציין כי הערכות בענף מציבות את שוויה סביב 500 מיליון דולר, אך אין להתייחס לסכום כאל מחיר רכישה מאושר. לאחר השלמת העסקה צפויה הטכנולוגיה להשתלב בפלטפורמת Prisma AIRS של פאלו אלטו."
+        }
+      ],
+      "source_ids": [
+        "globes_clutch"
+      ],
+      "significance": "העסקה משקפת התרחבות של תחום אבטחת סוכני AI; השווי המדווח אינו נתון רשמי."
+    },
+    {
+      "id": "icl-china-potash",
+      "title": "ICL חתמה על הסכם אשלג לסין בהיקף בסיסי של 279 מיליון דולר",
+      "category": "חברות",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "ICL תספק ללקוחות בסין 785 אלף טונות אשלג במהלך 2027 במחיר של 355 דולר לטונה, בעסקה שהיקפה הבסיסי כ-279 מיליון דולר. בהסכם נכללה אופציה הדדית לתוספת של 330 אלף טונות, שעשויה להגדיל את התמורה בכ-117 מיליון דולר נוספים."
+        },
+        {
+          "type": "paragraph",
+          "text": "הדיווח לבורסה מאשר את הכמות ואת המחיר. לפי גלובס, תנאי המשלוח מטילים על ICL את האחריות להובלה הימית מישראל לסין, ולכן החברה נושאת גם בחשיפה לעלויות ביטוח והובלה ולסיכוני השיט בים האדום ובבאב אל-מנדב."
+        }
+      ],
+      "source_ids": [
+        "icl_sec",
+        "globes_icl"
+      ],
+      "significance": "עלויות ההובלה והאופציה הן גורמים מרכזיים ברווחיות הסופית."
+    },
+    {
+      "id": "enlight-germany",
+      "title": "אנלייט רוכשת 90% מיזמית אנרגיה גרמנית תמורת 370 מיליון אירו",
+      "category": "אנרגיה",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "אנלייט אנרגיה מתחדשת הודיעה על רכישת 90% מחברת EEF הגרמנית תמורת 370 מיליון אירו. מתוך הסכום, כ-70 מיליון אירו מיועדים לרכישת המניות וכ-300 מיליון אירו הם הלוואות בעלים לפרויקטים שהחברה הישראלית תיקח על עצמה."
+        },
+        {
+          "type": "paragraph",
+          "text": "ל-EEF כ-85 מגה-ואט פרויקטים בהפעלה מסחרית, 314 מגה-ואט בבנייה או לקראת בנייה וצבר פיתוח נוסף של כ-2.1 גיגה-ואט. המייסדים ישמרו 10% וימשיכו לנהל את הפעילות. חלק ניכר מהשווי קשור לפרויקטים שטרם הגיעו להפעלה."
+        }
+      ],
+      "source_ids": [
+        "globes_enlight"
+      ],
+      "significance": "ההתרחבות לאירופה מגדילה את צבר הפרויקטים וגם את צורכי המימון וסיכון הביצוע."
+    },
+    {
+      "id": "boi-activity-index",
+      "title": "מדד הפעילות של בנק ישראל עלה ב-0.4% בנובמבר",
+      "category": "ישראל",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "מדד הפעילות החודשי של בנק ישראל עלה ב-0.4% בנובמבר, קצב הגבוה ממגמת הצמיחה ארוכת הטווח שהבנק מעריך בכ-0.3% בחודש. המדד משקף ממוצע של קצב הצמיחה החודשי המשוער בשלושת החודשים ספטמבר עד נובמבר, ולא נתון תוצר חודשי שנמדד ישירות."
+        },
+        {
+          "type": "paragraph",
+          "text": "רכישות בכרטיסי אשראי, יצוא סחורות ובפרט יצוא תעשייתי, יבוא מוצרי צריכה ותשומות ייצור תרמו לעלייה. מנגד, נתוני הייצור התעשייתי וההכנסות בענפי המסחר והשירותים מיתנו אותה. המדד עשוי להתעדכן עם קבלת נתונים נוספים."
+        }
+      ],
+      "source_ids": [
+        "boi_activity"
+      ],
+      "significance": "המדד מצביע על התרחבות הפעילות, אך אינו מחליף את נתוני החשבונאות הלאומית."
+    },
+    {
+      "id": "israel-iip",
+      "title": "הנכסים של תושבי ישראל בחו״ל חצו טריליון דולר; העודף החיצוני נותר 322 מיליארד",
+      "category": "ישראל",
+      "type": "analysis",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "נכסי תושבי ישראל בחו״ל הסתכמו בסוף ספטמבר בכ-1.025 טריליון דולר, לאחר עלייה של כ-11 מיליארד דולר ברבעון השלישי, לפי נתוני בנק ישראל. במקביל, התחייבויות המשק כלפי חו״ל גדלו בכ-11 מיליארד דולר לכ-702 מיליארד דולר."
+        },
+        {
+          "type": "paragraph",
+          "text": "העודף של הנכסים על ההתחייבויות נותר כ-322 מיליארד דולר. החוב החיצוני הגולמי ירד לכ-185 מיליארד דולר, ויחסו לתוצר הדולרי ירד ל-25.3%. הנתונים מלמדים על כרית נכסים חיצונית משמעותית, אך אינם מבטלים את סיכוני התקציב והחוב הממשלתי."
+        }
+      ],
+      "source_ids": [
+        "boi_iip"
+      ],
+      "significance": "המאזן החיצוני החיובי הוא גורם חוסן, אך אינו זהה למצב החוב הציבורי."
+    },
+    {
+      "id": "boj-rate-hike",
+      "title": "בנק יפן העלה את הריבית ל-1.5% — שיא של 31 שנה",
+      "category": "שווקים",
+      "type": "news",
+      "importance": 5,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "הבנק המרכזי של יפן העלה את הריבית הקצרה ב-0.25 נקודת אחוז ל-1.5%, בהחלטה שהתקבלה ברוב של שבעה מול שני מתנגדים. זו הרמה הגבוהה ביותר מאז אמצע שנות התשעים, והיא משקפת ניסיון לנרמל מדיניות לאחר שנים של ריבית אפסית."
+        },
+        {
+          "type": "paragraph",
+          "text": "הבנק ציין כי הכלכלה מתאוששת במתינות וכי הביקוש הקשור לבינה מלאכותית תומך בפעילות, לצד לחצי מחירים ואנרגיה. הין נותר חלש סביב 161 ין לדולר לפני מסיבת העיתונאים של הנגיד קאזואו אואדה. השוק יתמקד ברמזים לקצב העלאות הריבית ב-2027."
+        }
+      ],
+      "source_ids": [
+        "boj_decision",
+        "reuters_boj"
+      ],
+      "significance": "העלאת הריבית עשויה להשפיע על עסקאות מימון ביין ועל זרימות הון גלובליות."
+    },
+    {
+      "id": "ecb-december-hike",
+      "title": "ה-ECB העלה את הריבית ל-2.75% על רקע התמשכות זעזוע האנרגיה",
+      "category": "שווקים",
+      "type": "news",
+      "importance": 5,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "הבנק המרכזי האירופי העלה ב-17 בדצמבר את שלוש הריביות המרכזיות ברבע נקודת אחוז. ריבית הפיקדונות תעמוד על 2.75%, ריבית המימון המרכזי על 2.90% וריבית ההלוואה השולית על 3.15%, החל ב-23 בדצמבר."
+        },
+        {
+          "type": "paragraph",
+          "text": "הבנק הסביר כי התייקרות האנרגיה שהחלה במרץ מתבררת כממושכת מהצפוי ומגבירה את לחצי האינפלציה בטווח הקצר. תחזיות הצוות עודכנו לאינפלציה ממוצעת של 3.1% ב-2026 וב-2027, 2.3% ב-2028 ו-2% ב-2029. הבנק לא התחייב למסלול ריבית מסוים."
+        }
+      ],
+      "source_ids": [
+        "ecb_decision"
+      ],
+      "significance": "ההחלטה מייקרת את המימון באירופה ומחדדת את הפער בין מדיניות הבנקים המרכזיים."
+    },
+    {
+      "id": "boe-holds-rate",
+      "title": "בנק אנגליה הותיר את הריבית על 4% בהחלטה צמודה של 5 מול 4",
+      "category": "עולם",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "הוועדה המוניטרית של בנק אנגליה החליטה להותיר את הריבית על 4%, אך ההצבעה הסתיימה ברוב דחוק של חמישה מול ארבעה. ארבעה חברים תמכו בהעלאה ל-4.25%, על רקע אינפלציה שנתית של 3.6% בנובמבר."
+        },
+        {
+          "type": "paragraph",
+          "text": "הבנק מעריך שהאינפלציה עשויה לעלות לכ-4% באמצע 2027 בשל התייקרות האנרגיה. עם זאת, חברי הרוב סברו שהעלאה נוספת מיד לאחר ההעלאה בנובמבר אינה מוצדקת. הבנק ציין כי העלאה כבר בפברואר אפשרית."
+        }
+      ],
+      "source_ids": [
+        "boe_decision"
+      ],
+      "significance": "הפיצול בוועדה מדגים את המתח בין האטה בפעילות לבין חשש מהתבססות האינפלציה."
+    },
+    {
+      "id": "micron-ai-demand",
+      "title": "מיקרון צופה הכנסות של 68 מיליארד דולר ברבעון הבא, אך מזהירה מפגיעה בחלק משווקי השבבים",
+      "category": "טכנולוגיה",
+      "type": "analysis",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "מיקרון צופה הכנסות של 68 מיליארד דולר, פלוס או מינוס 1.5 מיליארד, ברבעון הפיסקלי השני — מעט מעל תחזית האנליסטים. החברה נהנית מביקוש חזק לזיכרונות HBM המשמשים מאיצי AI, ולדבריה אספקת HBM לשנת 2027 כבר נמכרה מראש."
+        },
+        {
+          "type": "paragraph",
+          "text": "לצד זאת, החברה הזהירה כי מגבלות יצוא, רגולציה ומימון של מרכזי נתונים וחולשה בביקוש הצרכני בסין מכבידים על חלק משוקי הזיכרון. מנייתה ירדה ביותר מ-6% במסחר המאוחר. הציפיות הגבוהות עשויות להאפיל על תוצאות חזקות גם בענף הנהנה מהשקעות AI."
+        }
+      ],
+      "source_ids": [
+        "reuters_micron",
+        "micron_ir"
+      ],
+      "significance": "הביקוש ל-AI נותר מנוע צמיחה, אך התלות בשווקים ובציפיות משקיעים מגדילה תנודתיות."
+    },
+    {
+      "id": "oil-risk-premium",
+      "title": "המתיחות סביב מכליות במזרח התיכון מחזירה פרמיית סיכון למחירי הנפט",
+      "category": "אנרגיה",
+      "type": "news",
+      "importance": 5,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "מחירי הנפט נסוגו מעט במסחר המוקדם ביום שישי, אך נפט ברנט ו-WTI היו בדרך לעלייה שבועית של יותר מ-5%. ברנט נסחר סביב 89.5 דולר לחבית ו-WTI סביב 81.3 דולר, לאחר עליות חדות בימים רביעי וחמישי."
+        },
+        {
+          "type": "paragraph",
+          "text": "Reuters דיווח כי תקיפות על מכליות באזור והחשש לפגיעה בנתיבי האספקה החזירו לשוק פרמיית סיכון גיאופוליטית. בשלב זה לא דווח על שיבוש מהותי בזרימת הנפט במצר הורמוז. העלייה במחיר משקפת בעיקר תמחור סיכון ולא בהכרח מחסור פיזי שכבר התממש."
+        }
+      ],
+      "source_ids": [
+        "reuters_oil"
+      ],
+      "significance": "יש להבחין בין חשש לשיבוש באספקה לבין שיבוש בפועל."
+    },
+    {
+      "id": "uk-auto-output",
+      "title": "ייצור כלי הרכב בבריטניה צנח ב-16.1% בנובמבר",
+      "category": "עולם",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "ייצור כלי הרכב בבריטניה ירד ב-16.1% בנובמבר לעומת החודש המקביל אשתקד, ל-55,369 כלי רכב, וסיים רצף של שלושה חודשי צמיחה. ייצור המכוניות לבדו נפל ב-17.4% ל-52,176 יחידות — הרמה הנמוכה ביותר לחודש נובמבר מאז 1952."
+        },
+        {
+          "type": "paragraph",
+          "text": "ארגון התעשייה SMMT ייחס את הירידה להשבתה זמנית במפעל מרכזי ולירידה ביצוא. משלוחי המכוניות לאיחוד האירופי ירדו ב-13.4%. כלי רכב מחושמלים היו 46.9% מהייצור, אך גם תפוקתם ירדה. התעשייה מזהירה כי כללי מקור חדשים באירופה עלולים להוסיף לחץ מ-2027."
+        }
+      ],
+      "source_ids": [
+        "reuters_uk_auto",
+        "smmt_auto"
+      ],
+      "significance": "התעשייה הבריטית מתמודדת עם ביקוש חיצוני חלש ועם שינויי רגולציה."
+    },
+    {
+      "id": "uk-ma-boom",
+      "title": "שווי העסקאות בחברות בריטיות עלה ב-53% והגיע ל-562 מיליארד דולר",
+      "category": "עולם",
+      "type": "analysis",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "שווי עסקאות המיזוגים והרכישות שבהן מעורבות חברות בריטיות הגיע ל-562 מיליארד דולר עד אמצע דצמבר, עלייה של 53% לעומת 2025 — הרמה הגבוהה ביותר מאז 2021, לפי נתונים שצוטטו ב-Reuters. בעולם כולו עלה שווי העסקאות ב-19% ל-5.1 טריליון דולר."
+        },
+        {
+          "type": "paragraph",
+          "text": "רוכשים אמריקאים היו אחראים ל-57% משווי העסקאות הנכנסות לבריטניה. בנקאים מציינים כי חברות בריטיות נסחרות לעיתים בתמחור נמוך יחסית למקבילותיהן בארה״ב. הנתונים מצטברים עד אמצע החודש ואינם מבטיחים שהקצב יימשך ב-2027."
+        }
+      ],
+      "source_ids": [
+        "reuters_uk_ma"
+      ],
+      "significance": "היקף העסקאות מעיד על חזרת תיאבון לרכישות גדולות, לצד פערי תמחור בין שווקים."
+    },
+    {
+      "id": "uk-consumer-confidence",
+      "title": "אמון הצרכנים בבריטניה נותר חלש לקראת חג המולד",
+      "category": "צרכנות",
+      "type": "news",
+      "importance": 3,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "מדד אמון הצרכנים של GfK בבריטניה נותר בדצמבר ברמה של מינוס 22, ללא שינוי מנובמבר ומתחת לתחזית לשיפור קל למינוס 21. רכיב הנכונות לרכישות גדולות ירד בשתי נקודות למינוס 19."
+        },
+        {
+          "type": "paragraph",
+          "text": "הסקר מצביע על משקי בית שבוחנים בזהירות הוצאות גדולות ונעזרים בחסכונות כדי להתמודד עם אינפלציה וריבית גבוהות. האינפלציה השנתית עמדה בנובמבר על 3.6%, ותעריפי האנרגיה המפוקחים צפויים לעלות בינואר. הנתון אינו מדד ישיר לצריכה בפועל, אך מאותת על זהירות צרכנית."
+        }
+      ],
+      "source_ids": [
+        "reuters_uk_conf"
+      ],
+      "significance": "חולשה באמון הצרכנים עלולה להכביד על הקמעונאות בתקופת החגים."
+    }
+  ],
+  "briefs": [
+    {
+      "id": "brief-carrefour",
+      "title": "קבוצת ספיר במגעים לרכישת השליטה בקרפור ישראל",
+      "summary": "אלקטרה מוצרי צריכה מנהלת מגעים למכירת מניות לפי שווי חברה של כ-700 מיליון שקל לפני הכסף; העסקה טרם הושלמה ותידרש בחינת רשות התחרות.",
+      "category": "חברות",
+      "url": "https://en.globes.co.il/en/article-electra-consumer-products-in-talks-to-sell-carrefour-israel-stake-1001567929",
+      "source_ids": [
+        "globes_carrefour"
+      ]
+    },
+    {
+      "id": "brief-rafael",
+      "title": "חברת הבת הגרמנית של רפאל זכתה בהזמנה למוקשים נגד טנקים בהיקף 1.4 מיליארד אירו",
+      "summary": "ההזמנה ל-DND נכללת בחבילת רכש גרמנית רחבה; לפי גלובס, האספקה צפויה להתחיל ב-2028.",
+      "category": "חברות",
+      "url": "https://en.globes.co.il/en/article-rafaels-german-unit-wins-14b-anti-tank-mine-deal-1001567897",
+      "source_ids": [
+        "globes_rafael"
+      ]
+    },
+    {
+      "id": "brief-uk-pmi",
+      "title": "מדד מנהלי הרכש בבריטניה ירד ל-50.5 בדצמבר",
+      "summary": "המדד המשולב ירד מ-53.4 בנובמבר, קרוב לסף 50 המפריד בין התרחבות להתכווצות.",
+      "category": "מאקרו",
+      "url": "https://www.reuters.com/world/uk/uk-private-sector-growth-slows-crawl-december-pmi-shows-2026-12-16/",
+      "source_ids": [
+        "reuters_uk_pmi"
+      ]
+    },
+    {
+      "id": "brief-germany-ifo",
+      "title": "מדד האקלים העסקי בגרמניה עלה לשיא של שלוש שנים",
+      "summary": "מדד Ifo עלה בדצמבר ל-90.7 לעומת 90.6 בנובמבר, אך הציפיות למחצית הראשונה של 2027 נחלשו.",
+      "category": "עולם",
+      "url": "https://www.reuters.com/markets/europe/german-ifo-business-sentiment-rises-eighth-consecutive-month-2026-12-17/",
+      "source_ids": [
+        "reuters_ifo"
+      ]
+    },
+    {
+      "id": "brief-china-truce",
+      "title": "סין הודיעה שהיא פועלת להארכת הפסקת האש המסחרית עם ארה״ב",
+      "summary": "ההבנות אמורות לפוג בינואר; בייג׳ינג לא מסרה פרטים על הארכה והמחלוקות סביב שבבים ומינרלים נדירים נותרו בעינן.",
+      "category": "סחר",
+      "url": "https://apnews.com/article/china-us-trade-truce-4dc825c0b0ee818de07c81272f585936",
+      "source_ids": [
+        "ap_china_truce"
+      ]
+    },
+    {
+      "id": "brief-sembcorp",
+      "title": "Sembcorp תקים בסינגפור תחנות כוח בגז בהשקעה של עד 1.92 מיליארד דולר",
+      "summary": "שתי יחידות בהספק כולל של כ-1 גיגה-ואט מתוכננות לפעול ב-2030; החברה חתמה גם על הסכם חשמל ארוך טווח עם Micron.",
+      "category": "אנרגיה",
+      "url": "https://www.sembcorp.com/sg/news-and-insights/news/2026/sembcorp-strengthens-singapore-portfolio-with-new-power-investments-and-long-term-power-purchase-agreements/",
+      "source_ids": [
+        "sembcorp_ir"
+      ]
+    },
+    {
+      "id": "brief-italy-tax",
+      "title": "איטליה מצמצמת את תחולת מס היציאה שתוכנן לבעלי נכסים פיננסיים",
+      "summary": "טיוטת תיקון מעלה את הסף ומגבילה את המס למעבר ליעדים ברשימה שחורה מחוץ לאזור הכלכלי האירופי; ההליך התקציבי טרם הושלם.",
+      "category": "מדיניות",
+      "url": "https://www.marketscreener.com/news/italy-moves-closer-to-softening-exit-tax-on-wealthy-moving-abroad-ce7850dddd8ffe2d",
+      "source_ids": [
+        "reuters_italy_tax"
+      ]
+    },
+    {
+      "id": "brief-home-prices",
+      "title": "מחירי הדירות החדשות בישראל ירדו בכ-2.3% בשלושת החודשים האחרונים",
+      "summary": "הנתון מבוסס על חיבור נתוני הלמ״ס האחרונים, לפי גלובס; מדובר במחירי דירות חדשות ולא במדד כלל מחירי הדירות.",
+      "category": "נדלן",
+      "url": "https://en.globes.co.il/en/article-new-home-prices-falling-fast-1001567890",
+      "source_ids": [
+        "globes_home_prices"
+      ]
+    },
+    {
+      "id": "brief-micron-ny",
+      "title": "מיקרון תשקיע 25 מיליארד דולר במתקן אריזה מתקדם בניו יורק",
+      "summary": "המתקן לייצור אריזות זיכרון HBM צפוי להתחיל לפעול ב-2031 וליצור כ-18 אלף משרות, לפי דיווח החברה.",
+      "category": "טכנולוגיה",
+      "url": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/",
+      "source_ids": [
+        "reuters_micron"
+      ]
+    },
+    {
+      "id": "brief-global-stocks",
+      "title": "מניות אסיה עלו לאחר זינוק בוול סטריט, אך החוזים על נאסד״ק נחלשו",
+      "summary": "המשקיעים הגיבו לעליות במניות השבבים ולתחזית של Micron; מדדי אסיה נסחרו במגמה מעורבת.",
+      "category": "שווקים",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+      "source_ids": [
+        "reuters_markets"
+      ]
+    },
+    {
+      "id": "brief-boj-dissent",
+      "title": "שני חברים בבנק יפן התנגדו להעלאת הריבית",
+      "summary": "ההחלטה להעלות את הריבית ל-1.5% התקבלה ברוב של 7 מול 2; הוויכוח יתמקד בקצב ההמשך ב-2027.",
+      "category": "שווקים",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "source_ids": [
+        "boj_decision"
+      ]
+    }
+  ],
+  "watchlist": [
+    "18 בדצמבר: מסיבת העיתונאים של נגיד הבנק המרכזי של יפן — רמזים לקצב הריבית ב-2027.",
+    "23 בדצמבר: כניסת הריביות החדשות של ה-ECB לתוקף.",
+    "ינואר 2027: תום מועד ההבנות המסחריות בין ארה״ב לסין, אם לא יוארכו.",
+    "2027: התקדמות עסקת אנלייט-EEF והשלמת בדיקת הרגולטורים לעסקת קרפור ישראל."
+  ],
+  "source_registry": [
+    {
+      "id": "elbit_official",
+      "name": "אלביט מערכות",
+      "url": "https://www.elbitsystems.com/he/news/elbit-systems-awarded-contracts-totaling-approximately-5-billion-supply-surface-surface",
+      "kind": "primary",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "israel_mod_elbit",
+      "name": "משרד הביטחון",
+      "url": "https://www.gov.il/en/pages/israel-mod-and-elbit-systems-sign-landmark-deal-to-supply-precision-surface-to-surface-missiles-and-training-missiles-to-the-german-armed-forces-17-dec-2026",
+      "kind": "primary",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "globes_clutch",
+      "name": "גלובס",
+      "url": "https://en.globes.co.il/en/article-palo-alto-networks-1001568060",
+      "kind": "media",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "globes_icl",
+      "name": "גלובס",
+      "url": "https://en.globes.co.il/en/article-icl-takes-on-shipping-risks-in-chinese-potash-deal-1001567935",
+      "kind": "media",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "icl_sec",
+      "name": "ICL — דיווח SEC",
+      "url": "https://www.stocktitan.net/sec-filings/ICL/6-k-icl-group-ltd-current-report-foreign-issuer-06117404d8bc.html",
+      "kind": "primary",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "globes_enlight",
+      "name": "גלובס",
+      "url": "https://en.globes.co.il/en/article-enlight-acquires-german-renewables-developer-for-370m-1001567916",
+      "kind": "media",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "boi_activity",
+      "name": "בנק ישראל",
+      "url": "https://www.boi.org.il/en/communication-and-publications/press-releases/16-12-26b/",
+      "kind": "primary",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "boi_iip",
+      "name": "בנק ישראל",
+      "url": "https://www.boi.org.il/en/communication-and-publications/press-releases/16-12-26e/",
+      "kind": "primary",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "boj_decision",
+      "name": "הבנק המרכזי של יפן",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "kind": "primary",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "reuters_boj",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/",
+      "kind": "media",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "ecb_decision",
+      "name": "הבנק המרכזי האירופי",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "kind": "primary",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "boe_decision",
+      "name": "בנק אנגליה",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026?type=content",
+      "kind": "primary",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "reuters_micron",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/",
+      "kind": "media",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "micron_ir",
+      "name": "Micron",
+      "url": "https://investors.micron.com/",
+      "kind": "primary",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "reuters_oil",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
+      "kind": "media",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "reuters_uk_auto",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/uk/uk-auto-production-ends-three-month-growth-run-shipments-fall-smmt-data-shows-2026-12-18/",
+      "kind": "media",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "smmt_auto",
+      "name": "SMMT",
+      "url": "https://www.smmt.co.uk/vehicle-production-falls-in-november-as-perfect-storm-looms-for-industry/",
+      "kind": "primary",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "reuters_uk_ma",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/uk-dealmaking-highest-since-2021-multibillion-dollar-foreign-takeovers-2026-12-18/",
+      "kind": "media",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "reuters_uk_conf",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/uk/uk-consumer-sentiment-stays-soft-run-up-christmas-2026-12-18/",
+      "kind": "media",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "globes_carrefour",
+      "name": "גלובס",
+      "url": "https://en.globes.co.il/en/article-electra-consumer-products-in-talks-to-sell-carrefour-israel-stake-1001567929",
+      "kind": "media",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "globes_rafael",
+      "name": "גלובס",
+      "url": "https://en.globes.co.il/en/article-rafaels-german-unit-wins-14b-anti-tank-mine-deal-1001567897",
+      "kind": "media",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "reuters_uk_pmi",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/uk/uk-private-sector-growth-slows-crawl-december-pmi-shows-2026-12-16/",
+      "kind": "media",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "reuters_ifo",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/markets/europe/german-ifo-business-sentiment-rises-eighth-consecutive-month-2026-12-17/",
+      "kind": "media",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "ap_china_truce",
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/china-us-trade-truce-4dc825c0b0ee818de07c81272f585936",
+      "kind": "media",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "sembcorp_ir",
+      "name": "Sembcorp",
+      "url": "https://www.sembcorp.com/sg/news-and-insights/news/2026/sembcorp-strengthens-singapore-portfolio-with-new-power-investments-and-long-term-power-purchase-agreements/",
+      "kind": "primary",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "reuters_italy_tax",
+      "name": "Reuters",
+      "url": "https://www.marketscreener.com/news/italy-moves-closer-to-softening-exit-tax-on-wealthy-moving-abroad-ce7850dddd8ffe2d",
+      "kind": "media",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "globes_home_prices",
+      "name": "גלובס",
+      "url": "https://en.globes.co.il/en/article-new-home-prices-falling-fast-1001567890",
+      "kind": "media",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    },
+    {
+      "id": "reuters_markets",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+      "kind": "media",
+      "checked_at": "2026-12-18T08:21:13+02:00"
+    }
+  ],
+  "editor_note": "מהדורת 18.12.2026, נערכת בשעה 08:21 שעון ישראל. נכללו 14 כתבות ו-11 מבזקים. מקורות ראשוניים שימשו לאימות הודעות אלביט, ICL, בנק ישראל, הבנקים המרכזיים, SMMT ו-Sembcorp; דיווחי Reuters וגלובס שימשו להקשר ולהצלבה. הערכת שווי רכישת Clutch Security (כ-500 מיליון דולר) אינה מחיר רשמי שפרסמו הצדדים. מדד הפעילות של בנק ישראל הוא אומדן ממוצע לשלושה חודשים. מחירי הנפט מתייחסים למסחר המוקדם ביום 18 בדצמבר. שווי עסקאות ה-M&A הבריטיות הוא נתון מצטבר עד אמצע דצמבר. לא נכללה תמונת שוק מלאה ללא נתוני מסחר מסונכרנים ומאומתים. הקובץ editorial/SOURCES.md אינו קיים; מאגר המקורות שנקרא הוא editorial/sources.json."
+}
