@@ -2,6 +2,14 @@
   "schema_version": "1.0",
   "editions": [
     {
+      "date": "2026-12-18",
+      "title": "הון | מהדורת הכלכלה",
+      "url": "data/editions/2026-12-18.json",
+      "featured_story_id": "elbit-germany-contracts",
+      "story_count": 14,
+      "brief_count": 11
+    },
+    {
       "date": "2026-12-17",
       "title": "הון | מהדורת הכלכלה",
       "url": "data/editions/2026-12-17.json",
