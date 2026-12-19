@@ -2,6 +2,14 @@
   "schema_version": "1.0",
   "editions": [
     {
+      "date": "2026-12-19",
+      "title": "הון | מהדורת הכלכלה",
+      "url": "data/editions/2026-12-19.json",
+      "featured_story_id": "us-export-blacklist-47",
+      "story_count": 11,
+      "brief_count": 9
+    },
+    {
       "date": "2026-12-18",
       "title": "הון | מהדורת הכלכלה",
       "url": "data/editions/2026-12-18.json",
