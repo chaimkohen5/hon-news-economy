@@ -1,0 +1,480 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-19",
+  "updated_at": "2026-12-19T08:16:29+02:00",
+  "status": "published",
+  "title": "הון | מהדורת הכלכלה",
+  "subtitle": "ההתפתחויות הכלכליות החשובות בישראל ובעולם",
+  "featured_story_id": "us-export-blacklist-47",
+  "stories": [
+    {
+      "id": "us-export-blacklist-47",
+      "title": "ארה״ב הוסיפה 47 חברות לרשימה השחורה בשל חשש להסטת שבבי AI",
+      "category": "טכנולוגיה",
+      "type": "news",
+      "importance": 5,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "משרד המסחר האמריקאי הוסיף 47 חברות מסין וממדינות נוספות לרשימת הישויות שעליהן חלות מגבלות יצוא, בטענה לסיכון להסטת שבבים ושרתים מתקדמים למשתמשים שאינם מורשים. בין החברות נכללת יחידה אינדונזית של ספקית הענן Megaspeed. ההחלטה פורסמה ב-18 בדצמבר ונכנסה לתוקף באותו יום."
+        },
+        {
+          "type": "paragraph",
+          "text": "המהלך מרחיב את מאמצי וושינגטון למנוע שימוש עקיף במחשוב מתקדם שמקורו בארה״ב, לרבות דרך מרכזי נתונים בדרום-מזרח אסיה. חברות ברשימה מוגבלות בקבלת טכנולוגיה אמריקאית מתקדמת. ההחלטה אינה מוכיחה כשלעצמה שכל חברה ביצעה עבירה; היא משקפת הערכת סיכון של הממשל."
+        }
+      ],
+      "source_ids": [
+        "reuters_export_list",
+        "federal_register_export"
+      ],
+      "significance": "ההגבלות ממחישות שהמאבק על שבבי AI מתרחב מעבר ליצוא הישיר לסין."
+    },
+    {
+      "id": "big-megaor-montenegro-datacenter",
+      "title": "מגה אור וביג מקדמות מרכז נתונים במונטנגרו בהשקעה מוערכת של 2.4 מיליארד אירו",
+      "category": "חברות",
+      "type": "news",
+      "importance": 5,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "מגה אור וביג חתמו על הסכם לשיתוף פעולה בפרויקט מרכז נתונים סמוך לפודגוריצה, בהספק מתוכנן של עד 240 מגה-ואט ובהשקעה כוללת מוערכת של כ-2.4 מיליארד אירו. חברת הפרויקט התקשרה ברכישת קרקע בשטח של כ-158 דונם וזכויות הולכת חשמל בהספק 300 מגה-ואט תמורת 50 מיליון אירו."
+        },
+        {
+          "type": "paragraph",
+          "text": "העסקה והפרויקט כפופים לתנאים ולאישורים, וההשקעה הכוללת היא אומדן עתידי ולא הוצאה שכבר בוצעה. חלוקת התמורה מדגישה את חשיבות זמינות החשמל: 30 מיליון אירו מיוחסים לזכויות ההולכה ו-20 מיליון אירו לקרקע. שתי החברות מתכננות להחזיק בפרויקט בחלקים שווים, בכפוף לאישורים."
+        }
+      ],
+      "source_ids": [
+        "megaor_filing",
+        "big_filing"
+      ],
+      "significance": "הפרויקט מציב את חברות הנדל״ן הישראליות בתחרות על תשתיות מחשוב עתירות חשמל."
+    },
+    {
+      "id": "energix-poland-datacenter",
+      "title": "אנרג׳יקס קיבלה אישור חיבור לרשת בפולין למרכז נתונים של 300 מגה-ואט",
+      "category": "אנרגיה",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "אנרג׳יקס דיווחה כי קיבלה תשובה חיובית ממנהל רשת החשמל בפולין לבקשת חיבור מרכז נתונים מתוכנן בהספק 300 מגה-ואט במתחם באני. מועד החיבור האחרון שנקבע הוא 2031, והחברה מסרה כי היא פועלת להקדמתו ל-2029."
+        },
+        {
+          "type": "paragraph",
+          "text": "במקביל קיבלה החברה אישור להגדלת קיבולת החיבור למתקני אגירה בהיקף של כ-1.4 ג׳יגה-ואט-שעה, שמתוכם 900 מגה-ואט-שעה צפויים להתחבר ב-2027. החברה חתמה גם על אופציה לרכישת הקרקע בכ-40 מיליון שקל. אישור חיבור אינו שקול להקמת מרכז נתונים או לחוזה אספקת חשמל סופי."
+        }
+      ],
+      "source_ids": [
+        "energix_filing",
+        "energix_secondary"
+      ],
+      "significance": "החיבור לרשת הוא תנאי תשתיתי מרכזי, אך לוחות הזמנים וההשקעה עדיין תלויים בהשלמות."
+    },
+    {
+      "id": "germany-christmas-retail",
+      "title": "הצרכנים בגרמניה מצמצמים קניות לחג למרות חזרת המשק לצמיחה",
+      "category": "צרכנות",
+      "type": "analysis",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "עונת הקניות לחג המולד בגרמניה חלשה מהציפיות: שלושה רבעים מהקמעונאים דיווחו על פחות מבקרים לעומת השנה שעברה, ו-72% אינם מרוצים מהפעילות, לפי סקר איגוד הקמעונאות הגרמני שצוטט ב-Reuters. הצריכה הפרטית גדלה ב-0.1% בלבד ברבעון השלישי לעומת הרבעון הקודם."
+        },
+        {
+          "type": "paragraph",
+          "text": "ההתאוששות במדדי העסקים טרם חלחלה למשקי הבית. עלויות מזון ואנרגיה, אי-ודאות תעסוקתית ושחיקה בכוח הקנייה מעודדות חיסכון. הפער בין סקרי עסקים משופרים לבין חולשת הצריכה חשוב במיוחד בגרמניה, שבה הוצאות משקי הבית הן רכיב מרכזי בתוצר."
+        }
+      ],
+      "source_ids": [
+        "reuters_germany_retail"
+      ],
+      "significance": "חולשת הצריכה עלולה להגביל את ההתאוששות הכלכלית גם כאשר מדדי הפעילות העסקית משתפרים."
+    },
+    {
+      "id": "uk-retail-november",
+      "title": "המכירות הקמעונאיות בבריטניה עלו בנובמבר, אך המגמה התלת-חודשית נותרה חלשה",
+      "category": "צרכנות",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "היקף המכירות הקמעונאיות בבריטניה עלה ב-0.3% בנובמבר לעומת אוקטובר, בניגוד לתחזית לירידה של 0.2%, לפי הלשכה הבריטית לסטטיסטיקה. העלייה נתמכה בהתאוששות במכירות הדלק, בהשקות משחקי מחשב ובהנחות בלאק פריידיי."
+        },
+        {
+          "type": "paragraph",
+          "text": "עם זאת, בשלושת החודשים עד נובמבר עלו המכירות ב-0.1% בלבד, והיקף המכירות ללא דלק ירד לראשונה מאז התקופה שהסתיימה בינואר. משקי הבית צפויים להתמודד בינואר עם עלייה של 26% בתעריפי האנרגיה המפוקחים. לכן הנתון החודשי החיובי אינו מעיד עדיין על התאוששות רחבה בצריכה."
+        }
+      ],
+      "source_ids": [
+        "ons_uk_retail",
+        "reuters_uk_retail"
+      ],
+      "significance": "הנתון החודשי החיובי מסתיר חולשה במגמה הרחבה יותר ובהוצאות שאינן דלק."
+    },
+    {
+      "id": "japan-core-inflation-november",
+      "title": "האינפלציה הבסיסית ביפן האיצה ל-2.6% בנובמבר",
+      "category": "עולם",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "מדד המחירים לצרכן ביפן, בניכוי מזון טרי, עלה בנובמבר ב-2.6% לעומת שנה קודם לכן, לעומת 2.2% באוקטובר. זו האצה חודשית שלישית ברציפות, והמדד נותר מעל יעד האינפלציה של 2% של הבנק המרכזי."
+        },
+        {
+          "type": "paragraph",
+          "text": "מדד המנכה גם אנרגיה נותר בעלייה שנתית של 2.2%, נתון שמצביע על לחץ מחירים שאינו נובע רק מתנודות אנרגיה. התייקרות היבוא והיחלשות הין מוסיפות ללחץ. הנתונים פורסמו לקראת החלטת הריבית של הבנק המרכזי ב-18 בדצמבר; הם מספקים הקשר להידוק המדיניות, אך אינם כשלעצמם החלטת ריבית."
+        }
+      ],
+      "source_ids": [
+        "reuters_japan_cpi"
+      ],
+      "significance": "התמשכות האינפלציה מעל היעד מקשה על הבנק המרכזי לשוב למדיניות מוניטרית מרחיבה."
+    },
+    {
+      "id": "china-us-trade-truce",
+      "title": "בייג׳ינג אישרה כי היא פועלת להארכת הפסקת האש המסחרית עם ארה״ב",
+      "category": "סחר",
+      "type": "news",
+      "importance": 5,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "סין הודיעה כי צוותי הסחר שלה ושל ארה״ב פועלים להאריך את ההבנות המסחריות שאמורות לפוג בינואר. זו הייתה האישור הרשמי הראשון מצד בייג׳ינג לאחר שנשיא ארה״ב דונלד טראמפ אמר בשבוע שעבר כי ההפוגה תוארך."
+        },
+        {
+          "type": "paragraph",
+          "text": "ההבנות הקפיאו חלק מהמכסים הגבוהים והפחיתו את הסיכון להסלמה במלחמת הסחר, אך לא פתרו מחלוקות יסוד סביב מינרלים נדירים, שבבים וטכנולוגיות מתקדמות. סין לא מסרה פרטים על משך ההארכה או תנאיה, ולכן אין לראות בהודעה הסכם חדש שכבר נחתם."
+        }
+      ],
+      "source_ids": [
+        "ap_china_truce"
+      ],
+      "significance": "המשך ההפוגה עשוי למנוע זעזוע בסחר העולמי, אך המחלוקות הטכנולוגיות נותרו פתוחות."
+    },
+    {
+      "id": "us-tariff-refunds-small-importers",
+      "title": "הממשל בארה״ב הסכים לקדם החזרי מכסים ליבואנים קטנים בהיקף אפשרי של עד 30 מיליארד דולר",
+      "category": "מדיניות",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "ממשל טראמפ הסכים להתחיל לטפל בהחזרים אפשריים של מכסים ששילמו יבואנים קטנים, במסגרת הליך ייצוגי המתנהל בבית משפט פדרלי במנהטן. לפי דיווח Reuters, ההסדר עשוי לאפשר החזרים של עד 30 מיליארד דולר ליבואנים שלא נכללו בסבב החזרים קודם."
+        },
+        {
+          "type": "paragraph",
+          "text": "המהלך נוגע למכסים שבית המשפט העליון קבע כי נגבו שלא כדין. הסכום הוא אומדן מרבי ולא היקף תשלומים שאושר או הועבר בפועל. ההחזרים עשויים להקל על תזרים המזומנים של יבואנים קטנים, אך גם להוסיף עלות פיסקלית וליצור תקדים לגבי טיפול בתביעות נוספות."
+        }
+      ],
+      "source_ids": [
+        "reuters_tariff_refunds"
+      ],
+      "significance": "ההסדר עשוי להפוך חלק מעלויות המכסים שהוטלו על עסקים קטנים בחזרה לנזילות."
+    },
+    {
+      "id": "us-doj-export-controls-probe",
+      "title": "משרד המשפטים האמריקאי ביקש לתשאל בכיר במשרד המסחר בפרשת הברחת שבבי AI",
+      "category": "טכנולוגיה",
+      "type": "news",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "משרד המשפטים האמריקאי ביקש לראיין את ג׳פרי קסלר, הבכיר במשרד המסחר האחראי על בקרת יצוא, במסגרת בדיקה הנוגעת לחשדות להברחת שבבי Nvidia לסין, לפי Reuters. תחילה לא השיב קסלר לפנייה שנעשתה מחוץ לערוצים הרגילים; בהמשך התקיימה פגישה לאחר תיאום מסודר."
+        },
+        {
+          "type": "paragraph",
+          "text": "הפרשה מעמיקה את הביקורת בקונגרס על אכיפת מגבלות היצוא ועל אופן הטיפול בפניות Nvidia. לפי הדיווח, משרד המסחר הכחיש מדיניות חריגה שלפיה הנהלת המשרד צריכה לאשר מראש פניות לחברה. עצם קיום הבדיקה אינו מעיד על אשמה של קסלר או של גורם אחר."
+        }
+      ],
+      "source_ids": [
+        "reuters_doj_export"
+      ],
+      "significance": "החקירה נוגעת לא רק להברחת שבבים אלא גם לאמינות מנגנון הפיקוח על יצוא טכנולוגי."
+    },
+    {
+      "id": "china-ipo-applications-collapse",
+      "title": "מספר בקשות ההנפקה בסין צנח במחצית השנייה של 2026 על רקע הידוק הפיקוח",
+      "category": "שווקים",
+      "type": "analysis",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "בבורסות סין התקבלו 15 בקשות להנפקה ראשונית בלבד במחצית השנייה של 2026, לעומת 242 במחצית הראשונה — ירידה של 94%, לפי Financial Times. במקביל, 96 חברות ויתרו השנה על ניסיונות ההנפקה, מהן 59 במחצית השנייה."
+        },
+        {
+          "type": "paragraph",
+          "text": "הירידה משקפת מדיניות רגולטורית שמבקשת לצמצם היצע מניות ולייצב שוק חלש, לצד סינון מחמיר של מועמדות להנפקה. לפי הדיווח, הרשויות ביקשו מהבנקים להגיש רק מועמדות חזקות ובהמשך עצרו הגשות חדשות. מאחר שהכתבה המלאה ב-FT מוגבלת למנויים, הפרטים כאן נשענים על המידע הזמין בתקציר הפתוח ולא על גישה לתוכן החסום."
+        }
+      ],
+      "source_ids": [
+        "ft_china_ipo"
+      ],
+      "significance": "הקפאת צינור ההנפקות מעידה על העדפת יציבות שוק על פני גיוס הון מהיר."
+    },
+    {
+      "id": "global-markets-fourth-month-decline",
+      "title": "קרנות ושווקים נערכים לסוף שנה תנודתי אחרי רצף ירידות בשווקים העולמיים",
+      "category": "שווקים",
+      "type": "analysis",
+      "importance": 4,
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "מדד המניות העולמי MSCI All-Country World היה בסוף השבוע במסלול לירידה חודשית רביעית ברציפות, אף שנרשמה התאוששות של יומיים במניות הטכנולוגיה בארה״ב ובחלק משוקי אסיה ואירופה. לפי סקירת השווקים של קרן המטבע הבינלאומית מ-18 בדצמבר, התנודתיות נותרה גבוהה וה-VIX לא ירד מתחת ל-20 מאז 3 בדצמבר."
+        },
+        {
+          "type": "paragraph",
+          "text": "המשקיעים מתמודדים עם שילוב של ריבית גבוהה יותר, חששות מהתשואה על השקעות AI, עלויות אנרגיה וסיכונים גיאופוליטיים. לקראת תקופת החגים, ירידה בנזילות עלולה להעצים תנועות מחירים. זו תמונת מצב של הסיכונים ולא תחזית ודאית לירידות נוספות."
+        }
+      ],
+      "source_ids": [
+        "imf_global_markets",
+        "reuters_week_ahead"
+      ],
+      "significance": "המסחר הדליל לקראת החגים עלול להגדיל תנודתיות גם ללא שינוי חד בנתוני היסוד."
+    }
+  ],
+  "briefs": [
+    {
+      "id": "brief-china-lpr",
+      "title": "השווקים בסין מצפים שהריבית על ההלוואות תישאר ללא שינוי",
+      "summary": "סקר Reuters מצא שכל 26 המשתתפים צופים שהריבית לשנה תישאר 3% ולחמש שנים 3.5% בהחלטה הקרובה; זו תחזית שוק, לא החלטה שפורסמה.",
+      "category": "מאקרו",
+      "url": "https://www.investing.com/news/economy-news/china-seen-holding-lending-rates-for-19th-month-as-fed-tightening-looms-5094246",
+      "source_ids": [
+        "reuters_china_lpr"
+      ]
+    },
+    {
+      "id": "brief-uk-retail-survey",
+      "title": "אמון הצרכנים בבריטניה נותר חלש למרות העלייה במכירות בנובמבר",
+      "summary": "סקר הצרכנים הצביע על נכונות נמוכה יותר לרכישות גדולות ועל הסתמכות על חסכונות; הנתונים החודשיים אינם משנים את התמונה הזהירה.",
+      "category": "צרכנות",
+      "url": "https://www.reuters.com/business/retail-consumer/uk-retail-sales-show-surprise-rise-november-ons-says-2026-12-18/",
+      "source_ids": [
+        "reuters_uk_retail"
+      ]
+    },
+    {
+      "id": "brief-japan-boj-vote",
+      "title": "העלאת הריבית ביפן עברה ברוב של 7 מול 2",
+      "summary": "שני חברי הנהלת הבנק המרכזי העדיפו להמתין ולבחון את השפעת העלאות הריבית הקודמות; הריבית הגיעה לכ-1.5%.",
+      "category": "ריבית",
+      "url": "https://apnews.com/article/655a56fd3df89ad97fb37e604f8f859c",
+      "source_ids": [
+        "ap_boj"
+      ]
+    },
+    {
+      "id": "brief-israel-market-week",
+      "title": "ת״א סיכמה שבוע חיובי, עם עליות במדדי הדגל",
+      "summary": "ת״א 35 עלה ביום שישי בכ-0.1% ובשבוע בכ-2.7%; ת״א 125 הוסיף כ-2.2% בשבוע, לפי סקירת המסחר.",
+      "category": "שווקים",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001568033&from_mail=newsletter1308+2026-12-18",
+      "source_ids": [
+        "globes_ta_week"
+      ]
+    },
+    {
+      "id": "brief-germany-sentiment",
+      "title": "הציפיות של משקי הבית בגרמניה נחלשו לקראת ינואר",
+      "summary": "סקר NIM/GfK מצא ירידה בציפיות ההכנסה וברצון לקנות לצד עלייה בנטייה לחסוך, על רקע מחירי מזון ואנרגיה.",
+      "category": "צרכנות",
+      "url": "https://www.reuters.com/business/retail-consumer/inflation-wary-germans-keep-wallets-shut-christmas-hit-retailers-2026-12-18/",
+      "source_ids": [
+        "reuters_germany_retail"
+      ]
+    },
+    {
+      "id": "brief-us-refunds",
+      "title": "הסדר אפשרי להחזרי מכסים עשוי להגיע לעד 30 מיליארד דולר",
+      "summary": "הממשל הסכים לקדם טיפול בהחזרים ליבואנים קטנים במסגרת הליך ייצוגי; הסכום הוא אומדן מרבי ולא תשלום שאושר.",
+      "category": "מדיניות",
+      "url": "https://www.streetinsider.com/Reuters/Feds%2BCook%2Bsees%2Bfurther%2Binflationary%2Bpressures%2Bahead%C2%A0/x",
+      "source_ids": [
+        "reuters_tariff_refunds"
+      ]
+    },
+    {
+      "id": "brief-energy-poland",
+      "title": "אנרג׳יקס תוכל לחבר מתקני אגירה של 1.4 ג׳יגה-ואט-שעה בפולין",
+      "summary": "החברה מסרה כי 900 מגה-ואט-שעה מתוכם צפויים להתחבר ב-2027; אישור חיבור לדאטה סנטר נפרד נקבע ל-2031.",
+      "category": "אנרגיה",
+      "url": "https://il.investing.com/news/global-filings/article-93CH-1061456",
+      "source_ids": [
+        "energix_filing"
+      ]
+    },
+    {
+      "id": "brief-us-chip-tracking",
+      "title": "משרד המסחר האמריקאי מתכנן דרישות מעקב חדשות לשבבי AI",
+      "summary": "המהלך נועד לצמצם הסטת שבבים למשתמשי קצה שאינם מורשים, לאחר חקירות סביב העברת שבבים לסין.",
+      "category": "טכנולוגיה",
+      "url": "https://www.reuters.com/world/us-adds-47-entities-including-megaspeed-indonesia-trade-blacklist-2026-12-18/",
+      "source_ids": [
+        "reuters_export_list"
+      ]
+    },
+    {
+      "id": "brief-global-volatility",
+      "title": "קרן המטבע: התנודתיות בשווקים נותרה גבוהה לקראת סוף השנה",
+      "summary": "בסקירת 18 בדצמבר צוין כי מדד VIX לא ירד מתחת ל-20 מאז 3 בדצמבר, וכי מדד המניות העולמי בדרך לירידה חודשית רביעית ברציפות.",
+      "category": "שווקים",
+      "url": "https://www.imfconnect.org/content/dam/imf/News%20and%20Generic%20Content/GMM/archive/GMM%20December%2018%2C%202026.pdf",
+      "source_ids": [
+        "imf_global_markets"
+      ]
+    }
+  ],
+  "watchlist": [
+    "ינואר 2027: מועד פקיעת ההבנות המסחריות בין ארה״ב לסין, אם לא יוארכו.",
+    "22 בינואר 2027: פרסום נתוני המכירות הקמעונאיות בבריטניה לדצמבר.",
+    "2027: מעקב אחר לוחות הזמנים לחיבור פרויקטי מרכזי הנתונים בפולין ובמונטנגרו."
+  ],
+  "source_registry": [
+    {
+      "id": "reuters_export_list",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/us-adds-47-entities-including-megaspeed-indonesia-trade-blacklist-2026-12-18/",
+      "kind": "media",
+      "checked_at": "2026-12-19T08:16:29+02:00"
+    },
+    {
+      "id": "federal_register_export",
+      "name": "U.S. Federal Register",
+      "url": "https://public-inspection.federalregister.gov/2026-26009.pdf?source=email#page=1",
+      "kind": "primary",
+      "checked_at": "2026-12-19T08:16:29+02:00"
+    },
+    {
+      "id": "megaor_filing",
+      "name": "Mega Or / Investing.com filing reproduction",
+      "url": "https://il.investing.com/news/global-filings/article-93CH-1061445",
+      "kind": "media",
+      "checked_at": "2026-12-19T08:16:29+02:00"
+    },
+    {
+      "id": "big_filing",
+      "name": "BIG / Globes market report",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001568033&from_mail=newsletter1308+2026-12-18",
+      "kind": "media",
+      "checked_at": "2026-12-19T08:16:29+02:00"
+    },
+    {
+      "id": "energix_filing",
+      "name": "Energix / Investing.com filing reproduction",
+      "url": "https://il.investing.com/news/global-filings/article-93CH-1061456",
+      "kind": "media",
+      "checked_at": "2026-12-19T08:16:29+02:00"
+    },
+    {
+      "id": "energix_secondary",
+      "name": "We INvest",
+      "url": "https://weinvest.co.il/archives/2103659",
+      "kind": "media",
+      "checked_at": "2026-12-19T08:16:29+02:00"
+    },
+    {
+      "id": "reuters_germany_retail",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/inflation-wary-germans-keep-wallets-shut-christmas-hit-retailers-2026-12-18/",
+      "kind": "media",
+      "checked_at": "2026-12-19T08:16:29+02:00"
+    },
+    {
+      "id": "ons_uk_retail",
+      "name": "UK Office for National Statistics",
+      "url": "https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/november2026",
+      "kind": "primary",
+      "checked_at": "2026-12-19T08:16:29+02:00"
+    },
+    {
+      "id": "reuters_uk_retail",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/uk-retail-sales-show-surprise-rise-november-ons-says-2026-12-18/",
+      "kind": "media",
+      "checked_at": "2026-12-19T08:16:29+02:00"
+    },
+    {
+      "id": "reuters_japan_cpi",
+      "name": "Reuters via Investing.com",
+      "url": "https://www.investing.com/news/economy-news/japans-core-consumer-inflation-jumps-in-november-5093916",
+      "kind": "media",
+      "checked_at": "2026-12-19T08:16:29+02:00"
+    },
+    {
+      "id": "ap_china_truce",
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/4dc825c0b0ee818de07c81272f585936",
+      "kind": "media",
+      "checked_at": "2026-12-19T08:16:29+02:00"
+    },
+    {
+      "id": "reuters_tariff_refunds",
+      "name": "Reuters via StreetInsider",
+      "url": "https://www.streetinsider.com/Reuters/Feds%2BCook%2Bsees%2Bfurther%2Binflationary%2Bpressures%2Bahead%C2%A0/x",
+      "kind": "media",
+      "checked_at": "2026-12-19T08:16:29+02:00"
+    },
+    {
+      "id": "reuters_doj_export",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/us/us-justice-department-sought-question-lutnick-lieutenant-over-role-nvidia-chip-2026-12-18/",
+      "kind": "media",
+      "checked_at": "2026-12-19T08:16:29+02:00"
+    },
+    {
+      "id": "ft_china_ipo",
+      "name": "Financial Times",
+      "url": "https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e",
+      "kind": "media",
+      "checked_at": "2026-12-19T08:16:29+02:00"
+    },
+    {
+      "id": "imf_global_markets",
+      "name": "International Monetary Fund",
+      "url": "https://www.imfconnect.org/content/dam/imf/News%20and%20Generic%20Content/GMM/archive/GMM%20December%2018%2C%202026.pdf",
+      "kind": "institution",
+      "checked_at": "2026-12-19T08:16:29+02:00"
+    },
+    {
+      "id": "reuters_week_ahead",
+      "name": "Reuters via Investing.com",
+      "url": "https://www.investing.com/news/economy-news/take-five-festive-cheer-or-time-for-a-liedown-5094604",
+      "kind": "media",
+      "checked_at": "2026-12-19T08:16:29+02:00"
+    },
+    {
+      "id": "reuters_china_lpr",
+      "name": "Reuters via Investing.com",
+      "url": "https://www.investing.com/news/economy-news/china-seen-holding-lending-rates-for-19th-month-as-fed-tightening-looms-5094246",
+      "kind": "media",
+      "checked_at": "2026-12-19T08:16:29+02:00"
+    },
+    {
+      "id": "ap_boj",
+      "name": "Associated Press",
+      "url": "https://apnews.com/article/655a56fd3df89ad97fb37e604f8f859c",
+      "kind": "media",
+      "checked_at": "2026-12-19T08:16:29+02:00"
+    },
+    {
+      "id": "globes_ta_week",
+      "name": "גלובס",
+      "url": "https://www.globes.co.il/news/article.aspx?did=1001568033&from_mail=newsletter1308+2026-12-18",
+      "kind": "media",
+      "checked_at": "2026-12-19T08:16:29+02:00"
+    }
+  ],
+  "editor_note": "מהדורת 19.12.2026. הסריקה התמקדה בפרסומים מ-18–19 בדצמבר ובאירועים מאוחרים בעלי משמעות. פורסמו 11 כתבות מלאות ו-9 מבזקים; לא נמצאו די סיפורים נוספים שעברו את רף האיכות והאימות כדי להצדיק מילוי מכסה. פרטי פרויקטי התשתית בישראל מבוססים על דיווחי החברות כפי שהובאו באתרי דיווחי שוק; הפרויקטים כפופים לתנאים ואישורים. נתוני ההנפקות בסין נשענים על תקציר גלוי של FT; תוכן המנויים לא נעקף. לא צורפה תמונת שוק מספרית משום שלא אומתו יחד ערכים, יחידות וזמני עדכון אחידים."
+}
