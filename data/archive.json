@@ -2,6 +2,14 @@
   "schema_version": "1.0",
   "editions": [
     {
+      "date": "2026-12-21",
+      "title": "הון | מהדורת הכלכלה",
+      "url": "data/editions/2026-12-21.json",
+      "featured_story_id": "israel-budget-deficit-2027",
+      "story_count": 12,
+      "brief_count": 10
+    },
+    {
       "date": "2026-12-20",
       "title": "הון | מהדורת הכלכלה",
       "url": "data/editions/2026-12-20.json",
