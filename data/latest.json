@@ -142,32 +142,6 @@
       "next_watch": "נתוני התוצר החודשיים הבאים וסקרי הפעילות בתחילת 2027."
     },
     {
-      "id": "uk_business_confidence",
-      "title": "הביטחון העסקי בבריטניה התחזק בדצמבר לקראת 2027",
-      "category": "עולם",
-      "type": "news",
-      "importance": 3,
-      "body": [
-        {
-          "type": "paragraph",
-          "text": "מדד הביטחון העסקי של Lloyds עלה בדצמבר בשתי נקודות ל-46%, מעל הממוצע ארוך הטווח, לפי סקר שפורסם ב-23 בדצמבר. החברות שהשתתפו בסקר הביעו אופטימיות רבה יותר לגבי סיכויי הכלכלה הבריטית בשנה הבאה."
-        },
-        {
-          "type": "paragraph",
-          "text": "הסקר מצא גם שחלק קטן יותר מהחברות מתכנן להעלות מחירים, נתון שעשוי להצביע על התמתנות מסוימת בלחצי המחירים מצד עסקים. עם זאת, מדובר בסקר ציפיות ולא במדד תפוקה או בתוצר בפועל."
-        },
-        {
-          "type": "paragraph",
-          "text": "השיפור בסנטימנט מגיע לצד עדכון כלפי מטה של צמיחת הרבעון השלישי ונתוני פעילות חלשים יותר באוקטובר. הפער בין סקרים לנתוני פעילות מחייב להמתין לפרסומים נוספים לפני שמסיקים שההאטה הבריטית הסתיימה."
-        }
-      ],
-      "source_ids": [
-        "reuters_uk_conf"
-      ],
-      "significance": "הסקר מציע סימן חיובי לקראת 2027, אך אינו מבטל את סימני ההאטה בנתוני הפעילות.",
-      "next_watch": "האם השיפור בסקרים יתבטא בהשקעות, בגיוס עובדים ובפעילות בפועל."
-    },
-    {
       "id": "germany_tax_revenue",
       "title": "הכנסות המס בגרמניה עלו בנובמבר, אך הגבייה המצטברת כמעט לא צמחה",
       "category": "עולם",
@@ -515,23 +489,33 @@
       ]
     },
     {
-      "id": "brief_asml_capacity",
-      "title": "ASML מתכננת להרחיב ב-30% את כושר ייצור מערכות DUV בשנה הבאה",
-      "summary": "החברה ההולנדית אמרה כי הצבעת הקונגרס האמריקאי אינה משנה מיידית את פעילותה, והיא בוחנת את השלכות החוק על מכירות ושירות בסין.",
+      "id": "brief_spacex_recovery",
+      "title": "SpaceX השלימה לראשונה שחזור של שני שלבי טיל מסלולי באותה משימה",
+      "summary": "Starship חזרה למגדל השיגור בטקסס ונלכדה בזרועותיו הרובוטיות לאחר שהמאיץ עשה זאת יום קודם. ההישג עשוי לקדם שימוש חוזר ולהפחית עלויות שיגור, אך נדרשות עוד אבני דרך לפני הפעלה תדירה.",
       "category": "טכנולוגיה",
-      "url": "https://live.euronext.com/en/financial-news/asml-continue-expansion-plans-despite-us-match-act",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/",
       "source_ids": [
-        "reuters_asml"
+        "spacex_reuters"
       ]
     },
     {
-      "id": "brief_ukraine_imf",
-      "title": "קרן המטבע אישרה לאוקראינה מימון נוסף של כ-1.6 מיליארד דולר",
-      "summary": "ההעברה מביאה את התשלומים המצטברים במסגרת התוכנית לכ-3.9 מיליארד דולר. הקרן הזהירה כי נדרש טיפול נוסף בחוב ובפערי המימון.",
-      "category": "עולם",
-      "url": "https://www.reuters.com/world/europe/imf-approves-16-billion-ukraine-russian-attacks-strain-economy-2026-12-22/",
+      "id": "brief_europe_car_registrations",
+      "title": "רישומי כלי הרכב החדשים באירופה עלו בנובמבר ב-7.3%; נתח היצרניות הסיניות גדל",
+      "summary": "לפי נתוני ACEA, כלי רכב חשמליים והיברידיים תמכו בשוק בעוד רישומי בנזין ודיזל ירדו. נתח המותגים הסיניים עלה ל-15.2% לעומת 9.4% שנה קודם לכן.",
+      "category": "חברות",
+      "url": "https://live.euronext.com/en/financial-news/europes-november-car-registrations-rise-chinese-automakers-gain-market-share",
       "source_ids": [
-        "imf_ukraine"
+        "acea_reuters"
+      ]
+    },
+    {
+      "id": "brief_wall_street_ai",
+      "title": "וול סטריט נסוגה על רקע חששות מהגבלות שבבים ומהסלמה במזרח התיכון",
+      "summary": "הנאסד״ק ירד ב-1.1% ביום שלישי, S&P 500 איבד 0.4% והדאו נותר כמעט ללא שינוי. מניות השבבים הובילו את הירידות, בעוד שמחירי הנפט עלו ביותר מ-3%.",
+      "category": "שווקים",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/",
+      "source_ids": [
+        "wallstreet_reuters"
       ]
     }
   ],
@@ -778,6 +762,33 @@
       "published_at": "2026-12-22T00:00:00+00:00",
       "checked_at": "2026-12-23T08:14:00+02:00",
       "note": "מבוסס על דיווח FT; Reuters ציינה שלא אימתה עצמאית."
+    },
+    {
+      "id": "spacex_reuters",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-aims-cap-starship-flight-with-unprecedented-rocket-recovery-2026-12-22/",
+      "kind": "media",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "checked_at": "2026-12-23T08:14:00+02:00",
+      "note": "השלמת שחזור מלא של שני שלבי Starship; הישג ניסויי ולא שירות מסחרי."
+    },
+    {
+      "id": "acea_reuters",
+      "name": "Reuters / Euronext",
+      "url": "https://live.euronext.com/en/financial-news/europes-november-car-registrations-rise-chinese-automakers-gain-market-share",
+      "kind": "media",
+      "published_at": "2026-12-22T06:04:00+01:00",
+      "checked_at": "2026-12-23T08:14:00+02:00",
+      "note": "נתוני ACEA לרישומי רכב בנובמבר."
+    },
+    {
+      "id": "wallstreet_reuters",
+      "name": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-22/",
+      "kind": "media",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "checked_at": "2026-12-23T08:14:00+02:00",
+      "note": "סיכום סגירת וול סטריט ביום שלישי, 22 בדצמבר."
     }
   ],
   "editor_note": "מהדורת 23 בדצמבר 2026. חלון הסריקה התמקד בפרסומים מ-22–23 בדצמבר. נתוני שוק נקודתיים הושמטו כאשר לא ניתן היה לאמת זמן ומקור מלאים. הכתבה על שינוי ארוך הטווח בשוק האנרגיה מבוססת על תקציר Reuters לראיון FT; כתבת FT עצמה לא הייתה נגישה במלואה. דיווח RAC מבוסס על Sky News ולא אומת עצמאית בידי Reuters. פריטי סין על זימון יצרניות השבבים מבוססים על FT, ו-Reuters ציינה שלא אימתה עצמאית."
