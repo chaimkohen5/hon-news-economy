@@ -2,6 +2,14 @@
   "schema_version": "1.0",
   "editions": [
     {
+      "date": "2026-12-25",
+      "title": "הון | מהדורת הכלכלה",
+      "url": "data/editions/2026-12-25.json",
+      "featured_story_id": "strauss_fritolay_control",
+      "story_count": 8,
+      "brief_count": 5
+    },
+    {
       "date": "2026-12-24",
       "title": "הון | מהדורת הכלכלה",
       "url": "data/editions/2026-12-24.json",
