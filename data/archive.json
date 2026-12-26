@@ -2,6 +2,14 @@
   "schema_version": "1.0",
   "editions": [
     {
+      "date": "2026-12-26",
+      "title": "הון | מהדורת הכלכלה",
+      "url": "data/editions/2026-12-26.json",
+      "featured_story_id": "hapoalim_ai_efficiency_2026",
+      "story_count": 5,
+      "brief_count": 4
+    },
+    {
       "date": "2026-12-25",
       "title": "הון | מהדורת הכלכלה",
       "url": "data/editions/2026-12-25.json",
