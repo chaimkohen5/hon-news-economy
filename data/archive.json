@@ -2,6 +2,14 @@
   "schema_version": "1.0",
   "editions": [
     {
+      "date": "2026-12-27",
+      "title": "הון | מהדורת הכלכלה",
+      "url": "data/editions/2026-12-27.json",
+      "featured_story_id": "cal_ipo_2026",
+      "story_count": 11,
+      "brief_count": 5
+    },
+    {
       "date": "2026-12-26",
       "title": "הון | מהדורת הכלכלה",
       "url": "data/editions/2026-12-26.json",
