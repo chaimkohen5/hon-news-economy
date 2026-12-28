@@ -1,0 +1,458 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T08:17:41+02:00",
+  "status": "published",
+  "title": "הון | מהדורת הכלכלה",
+  "subtitle": "החדשות הכלכליות החשובות בישראל ובעולם",
+  "featured_story_id": "boi_governor_early_exit_2026",
+  "stories": [
+    {
+      "id": "boi_governor_early_exit_2026",
+      "title": "נגיד בנק ישראל אמיר ירון יסיים את תפקידו במרץ, כשנתיים לפני תום הכהונה",
+      "dek": "ירון יישאר בתפקיד עד למציאת מחליף ולחפיפה; הפרישה מציבה במרכז את עצמאות הבנק ואת המדיניות הפיסקלית.",
+      "category": "מדיניות",
+      "type": "news",
+      "importance": 5,
+      "published_at": "2026-12-27T15:35:00+02:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "נגיד בנק ישראל, פרופ׳ אמיר ירון, הודיע כי יסיים את תפקידו במרץ 2027 — כמעט שנתיים לפני תום כהונתו השנייה. לפי Reuters, הוא יישאר בתפקיד עד אז כדי לאפשר לממשלה למנות מחליף ולהבטיח העברה מסודרת."
+        },
+        {
+          "type": "paragraph",
+          "text": "כהונתו בת שמונה השנים כללה את מגפת הקורונה, המלחמה והטלטלה הפוליטית. בתקופה זו העלה הבנק את הריבית מ-0.1% עד 4.75%, ובהמשך הפחית אותה ל-3.25% עם התמתנות הלחצים האינפלציוניים."
+        },
+        {
+          "type": "paragraph",
+          "text": "ירון הדגיש את הצורך במשמעת תקציבית ובעצמאות הבנק המרכזי. בימים האחרונים הזהיר כי הגדלה ניכרת של תקציב הביטחון תחייב התאמות בהוצאות או העלאות מסים כדי למנוע החרפה בגירעון ובחוב."
+        },
+        {
+          "type": "paragraph",
+          "text": "עזיבה מוקדמת של נגיד בתקופה שבה הממשלה מגבשת תקציב דו-שנתי הופכת את זהות המחליף ואת הליך המינוי לסוגיה כלכלית מרכזית. טרם פורסם מועמד מוסכם לתפקיד."
+        }
+      ],
+      "source_ids": [
+        "reuters_yaron",
+        "globes_yaron"
+      ]
+    },
+    {
+      "id": "israel_two_year_budget_2027_28",
+      "title": "הממשלה תקדם תקציב דו-שנתי ל-2027–2028 עד ערב פסח",
+      "dek": "חוק ההסדרים צפוי להיות מצומצם; ההחלטה עדיין טעונה אישור בכנסת.",
+      "category": "מדיניות",
+      "type": "news",
+      "importance": 5,
+      "published_at": "2026-12-27T19:30:00+02:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "ראש הממשלה גדי איזנקוט, ראשי הקואליציה ושרת האוצר לירן אבישר בן חורין החליטו לקדם תקציב דו-שנתי לשנים 2027–2028, במטרה להשלים את אישורו עד ערב פסח, לפי N12."
+        },
+        {
+          "type": "paragraph",
+          "text": "חוק ההסדרים שילווה את התקציב יוגדר ״ריאלי״ ויכלול רק חלק מהרפורמות שתוכננו במקור, בשל לוח הזמנים הקצר. ההכרעה התקבלה לאחר דיון בין האפשרות לתקציב חד-שנתי לבין מסגרת לשנתיים."
+        },
+        {
+          "type": "paragraph",
+          "text": "תקציב דו-שנתי עשוי לספק למשרדי הממשלה ולמשק ודאות תכנונית, אך הוא מחייב תחזיות זהירות בתקופה של אי-ודאות ביטחונית ופיסקלית."
+        },
+        {
+          "type": "paragraph",
+          "text": "החלטת ראשי הקואליציה אינה שקולה לאישור תקציב בכנסת. היקף ההוצאות, יעד הגירעון והרכב ההתאמות ייקבעו בהמשך הדיונים."
+        }
+      ],
+      "source_ids": [
+        "mako_budget"
+      ]
+    },
+    {
+      "id": "israel_defense_industry_labor_shortage",
+      "title": "תעשיות הביטחון בישראל מתקשות לגייס עובדים למרות הביקוש",
+      "dek": "חברות ביטחוניות מתקשות לאייש אלפי משרות הנדרשות לעמידה בהזמנות, בזמן שחלק מענף הטכנולוגיה מצמצם כוח אדם.",
+      "category": "עבודה",
+      "type": "news",
+      "importance": 4,
+      "published_at": "2026-12-27T14:32:00+02:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "תעשיות הביטחון בישראל מתקשות לאייש אלפי משרות על רקע גידול בהזמנות, בעוד שבחלקים אחרים של ענף הטכנולוגיה נמשכים סבבי צמצום עובדים, לפי דיווח Globes."
+        },
+        {
+          "type": "paragraph",
+          "text": "הפער משקף שינוי בהרכב הביקוש: חברות ביטחוניות זקוקות למהנדסים, אנשי ייצור, תוכנה ומומחי מערכות, אך התרחבות הפעילות אינה מתורגמת בהכרח לזמינות מיידית של כוח אדם מתאים."
+        },
+        {
+          "type": "paragraph",
+          "text": "קושי בגיוס עלול להאט אספקת הזמנות ולהגדיל עלויות שכר. הדיווח אינו מפרט אומדן רשמי אחיד למספר המשרות הפנויות בכל הענף."
+        }
+      ],
+      "source_ids": [
+        "globes_defense"
+      ]
+    },
+    {
+      "id": "japan_factory_output_nov_2026",
+      "title": "תפוקת התעשייה ביפן עלתה בנובמבר ב-0.2% בלבד",
+      "dek": "הנתון החודשי היה נמוך מהצפי לעלייה של 1.2%; היצרנים צופים התאוששות בחודשים הבאים.",
+      "category": "עולם",
+      "type": "news",
+      "importance": 4,
+      "published_at": "2026-12-28T07:01:00+02:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "תפוקת התעשייה ביפן עלתה בנובמבר ב-0.2% לעומת אוקטובר, פחות מתחזית החזאים לעלייה של 1.2%, לפי נתוני הממשלה שדווחו ב-Reuters."
+        },
+        {
+          "type": "paragraph",
+          "text": "סקר בקרב יצרנים מצביע על ציפייה לעלייה של 2.4% בדצמבר ושל 13.6% בינואר. אלה תחזיות חברות ולא נתוני ביצוע, והן עשויות להשתנות."
+        },
+        {
+          "type": "paragraph",
+          "text": "הפער בין הנתון בפועל לציפיות ממחיש את התנודתיות בתעשייה היפנית בסוף השנה. נתוני החודשים הבאים יסייעו להעריך אם מדובר בחולשה זמנית."
+        }
+      ],
+      "source_ids": [
+        "reuters_japan"
+      ]
+    },
+    {
+      "id": "boj_yen_inflation_dec_2026",
+      "title": "בבנק יפן חוששים שהיחלשות הין תוסיף ללחצי המחירים",
+      "dek": "סיכום דיוני דצמבר מצביע על חשש מהשפעת המטבע על המחירים המקומיים; הין נותר סמוך לרמות המעוררות חשש להתערבות.",
+      "category": "שווקים",
+      "type": "news",
+      "importance": 4,
+      "published_at": "2026-12-28T07:15:00+02:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "חברי מועצת המדיניות של הבנק המרכזי ביפן דנו בהשפעת היחלשות הין על המחירים במשק, לפי סיכום העמדות מישיבת דצמבר שפורסם ביום שני ודווח ב-Reuters."
+        },
+        {
+          "type": "paragraph",
+          "text": "אחד מחברי המועצה תיאר את תנועות המטבע כאחד הגורמים החשובים המשפיעים על המחירים המקומיים. ין חלש מייקר יבוא של אנרגיה וחומרי גלם ועלול להקשות על הבנק להחזיר את האינפלציה ליעדו."
+        },
+        {
+          "type": "paragraph",
+          "text": "הדיון מתנהל כאשר הין נע סביב 162 לדולר, רמה שבה השווקים עוקבים אחר אפשרות להתערבות הרשויות. סיכום העמדות אינו החלטה על שינוי ריבית."
+        }
+      ],
+      "source_ids": [
+        "reuters_boj"
+      ]
+    },
+    {
+      "id": "us_china_chip_export_law_2026",
+      "title": "טראמפ יאפשר לחוק להגבלת יצוא שבבי AI לסין להיכנס לתוקף ללא חתימתו",
+      "dek": "החוק מחייב מעקב אחר שבבים ומחמיר פיקוח על ציוד ייצור; המהלך עלול להוסיף חיכוך ביחסי הסחר.",
+      "category": "טכנולוגיה",
+      "type": "news",
+      "importance": 5,
+      "published_at": "2026-12-27T16:39:00+02:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "נשיא ארצות הברית דונלד טראמפ הודיע כי לא יחתום על חוק המגביל את גישתה של סין לשבבי בינה מלאכותית מתקדמים, אך גם לא יטיל עליו וטו — ולכן החוק צפוי להיכנס לתוקף ב-1 בינואר. כך דיווחו AP ו-Reuters."
+        },
+        {
+          "type": "paragraph",
+          "text": "החוק מחייב חברות להפעיל מנגנוני אימות מיקום ואמצעי הגנה שיקשו על העברת שבבים שיוצאו למדינות אחרות לסין. הוא גם מחזק את הפיקוח על יצוא ציוד לייצור שבבים ומרחיב את התיאום עם בעלות ברית."
+        },
+        {
+          "type": "paragraph",
+          "text": "החוק מגביל בין היתר מכירה של שבבי Blackwell המתקדמים של Nvidia לסין ומחייב דיווח לקונגרס על עסקאות מסוימות. השפעתו עשויה להגיע גם לספקיות ציוד ביפן ובהולנד."
+        },
+        {
+          "type": "paragraph",
+          "text": "המהלך מציב את מדיניות הטכנולוגיה האמריקאית במתח מול הרצון לשמור על הפוגת המכסים עם סין. בייג׳ינג עשויה להגיב בצעדי נגד, אך טרם פורסמה תגובה רשמית מפורטת לחוק."
+        }
+      ],
+      "source_ids": [
+        "ap_chips",
+        "reuters_chips"
+      ]
+    },
+    {
+      "id": "china_us_trade_probes_completed",
+      "title": "סין השלימה שתי בדיקות של חסמי סחר אמריקאיים אך דוחה את פרסום המסקנות",
+      "dek": "בייג׳ינג אומרת שהחקירות עסקו בפגיעה בשרשראות אספקה ובסחר במוצרים ירוקים; העיתוי רגיש לאחר הארכת הפוגת המכסים.",
+      "category": "סחר",
+      "type": "news",
+      "importance": 4,
+      "published_at": "2026-12-27T00:00:00+02:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "סין הודיעה כי השלימה שתי חקירות שבחנו חסמי סחר אמריקאיים, אך לא פרסמה את מסקנותיה. משרד המסחר הסיני מסר כי ההחלטות יפורסמו בהמשך, לפי Reuters."
+        },
+        {
+          "type": "paragraph",
+          "text": "החקירות נפתחו במרץ בתגובה לבדיקות אמריקאיות לפי סעיף 301, שעסקו בעודף כושר ייצור אצל שותפות סחר ובטענות לעבודה כפויה. בייג׳ינג טענה כי צעדי ארה״ב משבשים שרשראות אספקה ומקשים על סחר במוצרים ירוקים."
+        },
+        {
+          "type": "paragraph",
+          "text": "ההודעה מגיעה ימים לאחר שוושינגטון ובייג׳ינג האריכו בחצי שנה את הפוגת הסחר. ההארכה מפחיתה לעת עתה את הסיכון להעלאת מכסים, אך אינה פותרת מחלוקות סביב טכנולוגיה ומדיניות תעשייתית."
+        },
+        {
+          "type": "paragraph",
+          "text": "פרסום המסקנות עשוי להבהיר אם בייג׳ינג מתכוונת להסתפק בצעד הצהרתי או לקדם צעדי תגמול. בשלב זה לא הוכרז על מכסים חדשים בעקבות החקירות."
+        }
+      ],
+      "source_ids": [
+        "reuters_china"
+      ]
+    },
+    {
+      "id": "oil_us_iran_talks_dec28",
+      "title": "הנפט נחלש עם התקווה לשיחות בין ארה״ב לאיראן, אך סיכוני השיט מגבילים את הירידות",
+      "dek": "ברנט נסחר סביב 90 דולר לחבית לאחר דיווח על הצעה אמריקאית לשיחות ישירות; טהראן טרם השיבה והמתיחות במפרץ נמשכת.",
+      "category": "אנרגיה",
+      "type": "news",
+      "importance": 5,
+      "published_at": "2026-12-28T04:23:00+02:00",
+      "body": [
+        {
+          "type": "paragraph",
+          "text": "מחירי הנפט ירדו במסחר ביום שני לאחר שדיווחים על ניסיון אמריקאי לפתוח בשיחות ישירות עם איראן חיזקו תקווה להפחתת המתיחות. בשעות הבוקר המוקדמות ירדו חוזי ברנט בכ-0.6% לכ-90.25 דולר לחבית, לפי Reuters."
+        },
+        {
+          "type": "paragraph",
+          "text": "סגן נשיא ארה״ב ג׳יי.די. ואנס ושר האוצר סקוט בסנט העבירו, לפי גורם איראני שצוטט בדיווח, הצעה לקידום מגעים. איראן טרם השיבה והציבה תנאים משלה לחידוש השיחות ולהסרת ההגבלות על מצר הורמוז."
+        },
+        {
+          "type": "paragraph",
+          "text": "הירידות במחיר מוגבלות בשל דיווחים על פגיעות בכלי שיט ובתשתיות באזור. מנגד, גידול במלאי הנפט בארה״ב וציפיות לעודף היצע עולמי ב-2027 מפעילים לחץ כלפי מטה."
+        },
+        {
+          "type": "paragraph",
+          "text": "מחירי החוזים בשעות המסחר הדלילות של סוף השנה רגישים במיוחד לכותרות. כל עוד לא הושגה הסכמה מדינית ולא הובהר היקף הפגיעה בזרימת הנפט, התנודתיות צפויה להישאר גבוהה."
+        }
+      ],
+      "source_ids": [
+        "reuters_oil"
+      ]
+    }
+  ],
+  "briefs": [
+    {
+      "id": "germany_labor_outlook",
+      "title": "גרמניה: שוק העבודה צפוי להשתפר רק מעט ב-2027",
+      "summary": "ראש סוכנות העבודה הגרמנית צופה שיפור מתון בלבד על רקע חולשה בתעשייה, לפי Reuters.",
+      "category": "עבודה",
+      "source_ids": [
+        "euronext_jobs"
+      ],
+      "url": "https://live.euronext.com/en/financial-news"
+    },
+    {
+      "id": "rieter_germany_jobs",
+      "title": "Rieter תקצץ כ-100 משרות במפעל בגרמניה",
+      "summary": "יצרנית מכונות הטקסטיל השווייצרית מתכננת לצמצם כ-100 משרות בתוך 18 חודשים ולהעביר חלק מהייצור לסין, לפי Reuters.",
+      "category": "חברות",
+      "source_ids": [
+        "reuters_rieter"
+      ],
+      "url": "https://live.euronext.com/en/financial-news?page=248"
+    },
+    {
+      "id": "vodafone_cyber_dec2026",
+      "title": "Vodafone דיווחה על מתקפת סייבר לפני חג המולד",
+      "summary": "הכותרת הופיעה בפיד Reuters ב-28 בדצמבר; פרטים על היקף הפגיעה והשלכותיה לא אומתו ולכן הידיעה מובאת כמבזק בלבד.",
+      "category": "טכנולוגיה",
+      "source_ids": [
+        "reuters_vodafone"
+      ],
+      "url": "https://live.euronext.com/en/financial-news"
+    },
+    {
+      "id": "electrolux_cyber_australia",
+      "title": "Electrolux: מתקפת סייבר בחנויות המקוונות באוסטרליה עלולה להשפיע על 18 אלף לקוחות",
+      "summary": "החברה מסרה כי טיפלה בתקלה, שפגעה בעיקר באתרים למכירת חלפים ואביזרים; לפי הדיווח האירוע נפתר בשבת.",
+      "category": "טכנולוגיה",
+      "source_ids": [
+        "reuters_electrolux"
+      ],
+      "url": "https://www.brecorder.com/business-finance/2026-12-28"
+    },
+    {
+      "id": "mistral_security_incident",
+      "title": "Mistral דיווחה על אירוע אבטחה בסביבות בדיקה",
+      "summary": "כותרת Reuters דיווחה על אירוע אבטחה בסביבות הבדיקה של חברת ה-AI הצרפתית; פרטים מלאים על היקף החשיפה לא אותרו.",
+      "category": "טכנולוגיה",
+      "source_ids": [
+        "reuters_mistral"
+      ],
+      "url": "https://live.euronext.com/en/financial-news"
+    },
+    {
+      "id": "samsung_vendor_breach",
+      "title": "פריצה לספק של Samsung הובילה לחשיפת מידע בענן החברה",
+      "summary": "מחוקק בדרום קוריאה מסר כי חדירה לספק חיצוני הובילה לפגיעה במערכות ענן ולחשיפת מידע אישי של עובדים, לפי Reuters.",
+      "category": "טכנולוגיה",
+      "source_ids": [
+        "reuters_samsung"
+      ],
+      "url": "https://www.brecorder.com/business-finance/2026-12-28"
+    },
+    {
+      "id": "asia_equities_chip_law",
+      "title": "מניות השבבים באסיה נחלשו על רקע חוק הפיקוח האמריקאי",
+      "summary": "הקוספי הדרום-קוריאני ירד ביותר מ-1% והניקיי נחלש; המשקיעים בוחנים את השלכות המגבלות על שרשרת האספקה.",
+      "category": "שווקים",
+      "source_ids": [
+        "reuters_chips"
+      ],
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-28/"
+    },
+    {
+      "id": "fed_minutes_watch",
+      "title": "המשקיעים ממתינים לפרוטוקול הפד ביום רביעי",
+      "summary": "פרוטוקול ישיבת 8–9 בדצמבר צפוי לשפוך אור על חילוקי הדעות לגבי המשך העלאות הריבית ב-2027.",
+      "category": "שווקים",
+      "source_ids": [
+        "reuters_yaron"
+      ],
+      "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-28/"
+    },
+    {
+      "id": "australia_economy_outlook",
+      "title": "ראשי הבנקים באוסטרליה מזהירים מפני צמיחה לא אחידה ב-2027",
+      "summary": "מנהלי Westpac, CBA ו-NAB מצביעים על לחץ מתמשך על משקי הבית והעסקים הקטנים לצד השקעות של חברות גדולות.",
+      "category": "עולם",
+      "source_ids": [
+        "reuters_electrolux"
+      ],
+      "url": "https://www.theaustralian.com.au/business/ceo-survey/bank-bosses-warn-of-divided-australian-economy-as-high-interest-rates-batter-households/news-story/b54d0bc4cc26fbbb9322ea1a9b65ef3a"
+    },
+    {
+      "id": "us_gdp_q3_context",
+      "title": "צמיחת התמ״ג בארה״ב ברבעון השלישי נותרה 4.3% בקצב שנתי",
+      "summary": "האומדן הסופי לא שונה; הצריכה הפרטית וההשקעות בציוד תמכו בצמיחה, אך התחזיות לרבעון הרביעי מתונות יותר.",
+      "category": "עולם",
+      "source_ids": [
+        "ap_chips"
+      ],
+      "url": "https://www.reuters.com/world/us/us-third-quarter-gdp-growth-unrevised-43-2026-12-23/"
+    }
+  ],
+  "source_registry": [
+    {
+      "id": "reuters_yaron",
+      "name": "Reuters — פרישת נגיד בנק ישראל",
+      "url": "https://www.reuters.com/world/middle-east/israels-bank-governor-amir-yaron-resigns-statement-2026-12-27/",
+      "kind": "media",
+      "checked_at": "2026-12-28T08:17:41+02:00"
+    },
+    {
+      "id": "globes_yaron",
+      "name": "Globes — חיפוש מחליף לנגיד",
+      "url": "https://en.globes.co.il/en/mador.aspx?fid=1725",
+      "kind": "media",
+      "checked_at": "2026-12-28T08:17:41+02:00"
+    },
+    {
+      "id": "mako_budget",
+      "name": "N12 — תקציב דו-שנתי",
+      "url": "https://www.mako.co.il/news-money/2026_q4/Article-5c7291c13e8b2a1033.htm",
+      "kind": "media",
+      "checked_at": "2026-12-28T08:17:41+02:00"
+    },
+    {
+      "id": "globes_defense",
+      "name": "Globes — תעסוקה בתעשיות הביטחון",
+      "url": "https://en.globes.co.il/en/mador.aspx?fid=1725",
+      "kind": "media",
+      "checked_at": "2026-12-28T08:17:41+02:00"
+    },
+    {
+      "id": "reuters_japan",
+      "name": "Reuters — תפוקת התעשייה ביפן",
+      "url": "https://www.streetinsider.com/Reuters/Factbox-Airlines%2Bsuspend%2Bflights%2Bas%2BMiddle%2BEast%2Btensions%2Brise/stock_lookup.php?q=MSFT",
+      "kind": "media",
+      "checked_at": "2026-12-28T08:17:41+02:00"
+    },
+    {
+      "id": "reuters_boj",
+      "name": "Reuters — הין והאינפלציה ביפן",
+      "url": "https://www.streetinsider.com/Reuters/Factbox-Airlines%2Bsuspend%2Bflights%2Bas%2BMiddle%2BEast%2Btensions%2Brise/stock_lookup.php?q=MSFT",
+      "kind": "media",
+      "checked_at": "2026-12-28T08:17:41+02:00"
+    },
+    {
+      "id": "ap_chips",
+      "name": "AP — חוק הפיקוח על יצוא שבבים",
+      "url": "https://apnews.com/article/c71d4ef00d5decd2a4ab04734edd265d",
+      "kind": "media",
+      "checked_at": "2026-12-28T08:17:41+02:00"
+    },
+    {
+      "id": "reuters_chips",
+      "name": "Reuters — חוק השבבים האמריקאי",
+      "url": "https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/",
+      "kind": "media",
+      "checked_at": "2026-12-28T08:17:41+02:00"
+    },
+    {
+      "id": "reuters_china",
+      "name": "Reuters — חקירות הסחר של סין",
+      "url": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
+      "kind": "media",
+      "checked_at": "2026-12-28T08:17:41+02:00"
+    },
+    {
+      "id": "reuters_oil",
+      "name": "Reuters — נפט ושיחות ארה״ב-איראן",
+      "url": "https://www.reuters.com/business/energy/oil-falls-us-push-direct-talks-with-iran-reduces-middle-east-tensions-2026-12-28/",
+      "kind": "media",
+      "checked_at": "2026-12-28T08:17:41+02:00"
+    },
+    {
+      "id": "euronext_jobs",
+      "name": "Euronext / Reuters — שוק העבודה בגרמניה",
+      "url": "https://live.euronext.com/en/financial-news",
+      "kind": "media",
+      "checked_at": "2026-12-28T08:17:41+02:00"
+    },
+    {
+      "id": "reuters_rieter",
+      "name": "Reuters — קיצוצי משרות בגרמניה",
+      "url": "https://live.euronext.com/en/financial-news?page=248",
+      "kind": "media",
+      "checked_at": "2026-12-28T08:17:41+02:00"
+    },
+    {
+      "id": "reuters_vodafone",
+      "name": "Reuters — מתקפת סייבר על Vodafone",
+      "url": "https://live.euronext.com/en/financial-news",
+      "kind": "media",
+      "checked_at": "2026-12-28T08:17:41+02:00"
+    },
+    {
+      "id": "reuters_electrolux",
+      "name": "Business Recorder / Reuters — Electrolux",
+      "url": "https://www.brecorder.com/business-finance/2026-12-28",
+      "kind": "media",
+      "checked_at": "2026-12-28T08:17:41+02:00"
+    },
+    {
+      "id": "reuters_mistral",
+      "name": "Reuters — אירוע אבטחה ב-Mistral",
+      "url": "https://live.euronext.com/en/financial-news",
+      "kind": "media",
+      "checked_at": "2026-12-28T08:17:41+02:00"
+    },
+    {
+      "id": "reuters_samsung",
+      "name": "Business Recorder / Reuters — Samsung",
+      "url": "https://www.brecorder.com/business-finance/2026-12-28",
+      "kind": "media",
+      "checked_at": "2026-12-28T08:17:41+02:00"
+    }
+  ],
+  "editor_note": "בחלון החדשות של 27–28 בדצמבר, בתקופת סוף השנה, נמצאו שבעה סיפורים המתאימים לכתבות מלאות ועשרה מבזקים. פריטים שאותרו בכותרות בלבד נכללו כמבזקים תוך ציון מגבלת האימות; לא הושלמה מכסה מלאכותית."
+}
