@@ -315,7 +315,7 @@
       "summary": "פרוטוקול ישיבת 8–9 בדצמבר צפוי לשפוך אור על חילוקי הדעות לגבי המשך העלאות הריבית ב-2027.",
       "category": "שווקים",
       "source_ids": [
-        "reuters_yaron"
+        "reuters_fed_minutes"
       ],
       "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-28/"
     },
@@ -325,7 +325,7 @@
       "summary": "מנהלי Westpac, CBA ו-NAB מצביעים על לחץ מתמשך על משקי הבית והעסקים הקטנים לצד השקעות של חברות גדולות.",
       "category": "עולם",
       "source_ids": [
-        "reuters_electrolux"
+        "australia_outlook"
       ],
       "url": "https://www.theaustralian.com.au/business/ceo-survey/bank-bosses-warn-of-divided-australian-economy-as-high-interest-rates-batter-households/news-story/b54d0bc4cc26fbbb9322ea1a9b65ef3a"
     },
@@ -452,7 +452,23 @@
       "url": "https://www.brecorder.com/business-finance/2026-12-28",
       "kind": "media",
       "checked_at": "2026-12-28T08:17:41+02:00"
+    },
+    {
+      "id": "reuters_fed_minutes",
+      "name": "Reuters — לקראת פרסום פרוטוקול הפד",
+      "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-28/",
+      "kind": "media",
+      "published_at": "2026-12-28T00:00:00+02:00",
+      "checked_at": "2026-12-28T08:17:41+02:00"
+    },
+    {
+      "id": "australia_outlook",
+      "name": "The Australian — תחזית מנהלי הבנקים לאוסטרליה",
+      "url": "https://www.theaustralian.com.au/business/ceo-survey/bank-bosses-warn-of-divided-australian-economy-as-high-interest-rates-batter-households/news-story/b54d0bc4cc26fbbb9322ea1a9b65ef3a",
+      "kind": "media",
+      "published_at": "2026-12-28T00:00:00+02:00",
+      "checked_at": "2026-12-28T08:17:41+02:00"
     }
   ],
-  "editor_note": "בחלון החדשות של 27–28 בדצמבר, בתקופת סוף השנה, נמצאו שבעה סיפורים המתאימים לכתבות מלאות ועשרה מבזקים. פריטים שאותרו בכותרות בלבד נכללו כמבזקים תוך ציון מגבלת האימות; לא הושלמה מכסה מלאכותית."
+  "editor_note": "בחלון החדשות של 27–28 בדצמבר, בתקופת סוף השנה, נמצאו שמונה סיפורים המתאימים לכתבות מלאות ועשרה מבזקים. פריטים שאותרו בכותרות בלבד נכללו כמבזקים תוך ציון מגבלת האימות; לא הושלמה מכסה מלאכותית."
 }
