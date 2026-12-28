@@ -2,6 +2,14 @@
   "schema_version": "1.0",
   "editions": [
     {
+      "date": "2026-12-28",
+      "title": "הון | מהדורת הכלכלה",
+      "url": "data/editions/2026-12-28.json",
+      "featured_story_id": "boi_governor_early_exit_2026",
+      "story_count": 8,
+      "brief_count": 10
+    },
+    {
       "date": "2026-12-27",
       "title": "הון | מהדורת הכלכלה",
       "url": "data/editions/2026-12-27.json",
