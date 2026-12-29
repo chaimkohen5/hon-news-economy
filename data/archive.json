@@ -2,6 +2,14 @@
   "schema_version": "1.0",
   "editions": [
     {
+      "date": "2026-12-29",
+      "title": "הון | מהדורת הכלכלה",
+      "url": "data/editions/2026-12-29.json",
+      "featured_story_id": "boi_private_debt_q3_2026",
+      "story_count": 6,
+      "brief_count": 5
+    },
+    {
       "date": "2026-12-28",
       "title": "הון | מהדורת הכלכלה",
       "url": "data/editions/2026-12-28.json",
