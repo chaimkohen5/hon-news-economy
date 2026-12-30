@@ -137,7 +137,7 @@
       "id": "discount_cal_sale_timetable",
       "title": "דיסקונט קצב למתמודדים על כאל פחות מחודש להגשת הצעות מחייבות",
       "dek": "הצעות לא מחייבות נקבעו ל-13 בינואר והצעות מחייבות ל-28 בינואר; הבנק מנסה להשלים מכירה לפני חובת מכירת השליטה באפריל 2027.",
-      "category": "פיננסים",
+      "category": "חברות",
       "type": "news",
       "importance": 4,
       "published_at": "2026-12-30T06:00:00+02:00",
@@ -527,7 +527,7 @@
       "source_ids": [
         "mcdonalds_investment"
       ],
-      "url": "https://en.globes.co.il/en/news/default.aspx?fid=1725"
+      "url": "https://en.globes.co.il/en/article-rappaport-to-invest-nis-100m-in-mcdonalds-israel-makeover-1001569404"
     },
     {
       "id": "shufersal_hyper_neto",
@@ -537,7 +537,7 @@
       "source_ids": [
         "shufersal_hyperneto"
       ],
-      "url": "https://en.globes.co.il/en/news/default.aspx?fid=1725"
+      "url": "https://en.globes.co.il/en/article-shufersal-opens-first-two-branches-in-revived-hyper-neto-chain-1001569412"
     },
     {
       "id": "shekel_dollar_332",
@@ -550,14 +550,14 @@
       "url": "https://www.calcalist.co.il/market/article/liznikicw"
     },
     {
-      "id": "koi_founders_brief",
-      "title": "שניים ממייסדי Koi עזבו את פאלו אלטו שמונה חודשים לאחר הרכישה",
-      "summary": "המייסדים עמית אסרף ואיתי קרוק עזבו על רקע ארגון מחדש; המייסד השלישי נותר בחברה.",
-      "category": "טכנולוגיה",
+      "id": "israel_minimum_tax_implementation",
+      "title": "תקנות מס החברות המינימלי אושרו; שיעור של 15% יחול על קבוצות רב-לאומיות גדולות",
+      "summary": "התקנות משלימות את יישום החוק על קבוצות עם מחזור עולמי של 750 מיליון אירו ומעלה; הכללים יחולו על דוחות שנת 2026.",
+      "category": "מדיניות",
       "source_ids": [
-        "koi_founders_exit"
+        "minimum_tax"
       ],
-      "url": "https://en.globes.co.il/en/article-two-koi-founders-leave-palo-alto-8-months-after-acquisition-1001569369"
+      "url": "https://en.globes.co.il/en/article-minimum-corporate-tax-rate-takes-effect-in-israel-1001569255"
     }
   ],
   "source_registry": [
@@ -771,7 +771,7 @@
     {
       "id": "minimum_tax",
       "name": "גלובס — מס חברות מינימלי בישראל",
-      "url": "https://en.globes.co.il/en/news/default.aspx?fid=1725",
+      "url": "https://en.globes.co.il/en/article-minimum-corporate-tax-rate-takes-effect-in-israel-1001569255",
       "kind": "media",
       "published_at": "2026-12-28T16:30:00+02:00",
       "checked_at": "2026-12-30T08:50:00+02:00",
@@ -780,7 +780,7 @@
     {
       "id": "mcdonalds_investment",
       "name": "גלובס — השקעה בשדרוג מקדונלד׳ס ישראל",
-      "url": "https://en.globes.co.il/en/news/default.aspx?fid=1725",
+      "url": "https://en.globes.co.il/en/article-rappaport-to-invest-nis-100m-in-mcdonalds-israel-makeover-1001569404",
       "kind": "media",
       "published_at": "2026-12-29T14:58:00+02:00",
       "checked_at": "2026-12-30T08:50:00+02:00",
@@ -789,7 +789,7 @@
     {
       "id": "shufersal_hyperneto",
       "name": "גלובס — פתיחת סניפי היפר נטו",
-      "url": "https://en.globes.co.il/en/news/default.aspx?fid=1725",
+      "url": "https://en.globes.co.il/en/article-shufersal-opens-first-two-branches-in-revived-hyper-neto-chain-1001569412",
       "kind": "media",
       "published_at": "2026-12-29T16:00:00+02:00",
       "checked_at": "2026-12-30T08:50:00+02:00",
