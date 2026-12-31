@@ -307,16 +307,6 @@
       "url": "https://www.calcalistech.com/ctechnews/category/44807"
     },
     {
-      "id": "flydubai_fares",
-      "title": "הצטמצמות התחרות בקו לדובאי מייקרת את הטיסות",
-      "summary": "Flydubai חזרה לפעול בישראל בהיקף מצומצם, בעוד חברות ישראליות ממתינות לאישורי ביטחון לחידוש הקו.",
-      "category": "צרכנות",
-      "source_ids": [
-        "globes_flydubai"
-      ],
-      "url": "https://en.globes.co.il/en/mador.aspx?fid=2"
-    },
-    {
       "id": "germany_merZ",
       "title": "קנצלר גרמניה הזהיר מפני אתגרי התעשייה וקרא לאמון ברפורמות",
       "summary": "פרידריך מרץ התייחס לאובדן משרות, סגירת מפעלים וקשיים בתעשיית הרכב, והבטיח לקדם רפורמות ברווחה ובבריאות.",
@@ -485,19 +475,10 @@
     {
       "id": "globes_carrefour",
       "name": "CTech — דיווח על מחלוקת קרפור",
-      "url": "https://www.calcalistech.com/ctechnews/category/44807",
+      "url": "https://www.calcalist.co.il/shopping/article/bk4sk00wmqg",
       "kind": "media",
       "checked_at": "2026-12-31T08:05:30+02:00",
       "note": "דיווח ענפי; החברה הישראלית חלקה על חלק מהטענות.",
-      "published_at": "2026-12-31T08:05:30+02:00"
-    },
-    {
-      "id": "globes_flydubai",
-      "name": "גלובס — מחירי הטיסות לדובאי",
-      "url": "https://en.globes.co.il/en/mador.aspx?fid=2",
-      "kind": "media",
-      "checked_at": "2026-12-31T08:05:30+02:00",
-      "note": "דיווח מדור חדשות מ-30 בדצמבר.",
       "published_at": "2026-12-31T08:05:30+02:00"
     },
     {
