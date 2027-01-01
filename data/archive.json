@@ -2,6 +2,14 @@
   "schema_version": "1.0",
   "editions": [
     {
+      "date": "2027-01-01",
+      "title": "הון | מהדורת הכלכלה",
+      "url": "data/editions/2027-01-01.json",
+      "featured_story_id": "israel_costs_jan2027",
+      "story_count": 13,
+      "brief_count": 8
+    },
+    {
       "date": "2026-12-31",
       "title": "הון | מהדורת הכלכלה",
       "url": "data/editions/2026-12-31.json",
