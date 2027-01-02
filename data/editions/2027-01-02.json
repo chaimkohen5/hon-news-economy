@@ -264,7 +264,7 @@
       "summary": "משרד המסחר הסיני הודיע כי יפרסם צעדי נגד במועד שייקבע, לאחר חתימת החוק האמריקאי המגביל מכירת כלי רכב מחוברים מסין.",
       "category": "סחר",
       "source_ids": [
-        "reuters_china_pmi"
+        "xinhua_china_auto_law"
       ],
       "url": "https://www.cnfin.com/hb-lb/detail/20270102/4516828_1.html"
     },
@@ -437,6 +437,14 @@
       "url": "https://apnews.com/article/336451e25b4884a601ec0e85366b7543",
       "kind": "media",
       "published_at": "2027-01-01T00:00:00+02:00",
+      "checked_at": "2027-01-02T08:13:00+02:00"
+    },
+    {
+      "id": "xinhua_china_auto_law",
+      "name": "Xinhua — תגובת משרד המסחר הסיני לחוק הרכב האמריקאי",
+      "url": "https://www.cnfin.com/hb-lb/detail/20270102/4516828_1.html",
+      "kind": "media",
+      "published_at": "2027-01-02T08:39:00+02:00",
       "checked_at": "2027-01-02T08:13:00+02:00"
     }
   ],
