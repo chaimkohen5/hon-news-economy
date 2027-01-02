@@ -2,6 +2,14 @@
   "schema_version": "1.0",
   "editions": [
     {
+      "date": "2027-01-02",
+      "title": "הון | מהדורת הכלכלה",
+      "url": "data/editions/2027-01-02.json",
+      "featured_story_id": "iran_strikes_oil_market_2027",
+      "story_count": 9,
+      "brief_count": 5
+    },
+    {
       "date": "2027-01-01",
       "title": "הון | מהדורת הכלכלה",
       "url": "data/editions/2027-01-01.json",
